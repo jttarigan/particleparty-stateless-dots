@@ -1,0 +1,1 @@
+done capture x6p-fld-diamond-d128-orig-r0.png validation-errors 0

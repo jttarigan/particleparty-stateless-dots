@@ -1,0 +1,21 @@
+#version 450
+// integrate.comp — method compute (Dots.metal: dotIntegrate). One thread per dot steps its PPDotState in place.
+// Workgroup size 256 = the Metal threadgroup width (min(maxTotalThreadsPerThreadgroup, 256)); a specialization
+// constant so a device can be checked at another size.
+#include "common.glsl"
+layout(std430, set = 0, binding = 5) buffer States { PPDotState states[]; };
+layout(std430, set = 0, binding = 6) readonly buffer Ranges { PPDotRange ranges[]; };
+layout(local_size_x_id = 0) in;
+
+void main() {
+    uint gid = gl_GlobalInvocationID.x;
+    uint ei = gid / P.maxDots, dot = gid % P.maxDots;
+    if (ei >= P.entityCount) return;
+    PPDotRange r = ranges[ei];
+    if (dot >= r.count) return;
+    PPEntity e = entities[ei];
+    if (e.kind == PP_KIND_PLAYER && dot == 0u) return;   // the orb is drawn from the record
+    PPDotState s = states[r.first + dot];
+    pp_dot_step(s, e, dot, r.gen, P);
+    states[r.first + dot] = s;
+}

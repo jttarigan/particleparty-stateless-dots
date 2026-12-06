@@ -1,0 +1,186 @@
+# 2026-11-28T10:43:30Z serial adb-<serial>._adb-tls-connect._tcp
+ro.product.manufacturer=samsung
+ro.product.model=SM-A566B
+ro.product.marketname=
+ro.soc.model=s5e8855
+ro.build.fingerprint=samsung/a56xnaxx/a56x:15/AP3A.240905.015.A2/A566BXXU1AYB7_OLM1AYB7:user/release-keys
+ro.build.version.release=15
+ro.build.version.sdk=35
+## battery
+Current Battery Service state:
+  AC powered: true
+  USB powered: false
+  Wireless powered: false
+  Dock powered: false
+  Max charging current: 0
+  Max charging voltage: 0
+  Charge counter: 5000000
+  status: 5
+  health: 2
+  present: true
+  level: 100
+  scale: 100
+  voltage: 4405
+  temperature: 350
+  technology: Li-ion
+  Charging state: 0
+  Charging policy: 0
+  batteryMiscEvent: 65536
+  batteryCurrentEvent: 1073741824
+  mSecPlugTypeSummary: 1
+  LED Charging: true
+  LED Low Battery: true
+  current now: -7000
+  charge counter: 5000000
+  Adaptive Fast Charging Settings: true
+  Super Fast Charging Settings: false
+FEATURE_WIRELESS_FAST_CHARGER_CONTROL: true
+  mWasUsedWirelessFastChargerPreviously: false
+  mWirelessFastChargingSettingsEnable: true
+LLB CAL: null
+LLB MAN: null
+SEC_FEATURE_BATTERY_FULL_CAPACITY: true
+  mFullCapacityEnable: false
+FEATURE_HICCUP_CONTROL: true
+FEATURE_SUPPORTED_DAILY_BOARD: false
+SEC_FEATURE_BATTERY_LIFE_EXTENDER: false
+SEC_FEATURE_USE_WIRELESS_POWER_SHARING: false
+ mProtectBatteryMode: 0
+ mProtectionThreshold: 80
+ mMaximumProtectionThreshold: 80
+ mLtcHighThreshold: 95
+ mLtcHighSocDuration: 10080
+ mLtcReleaseThreshold: 75
+[Not Battery Adaptive Protect Mode]
+  FEATURE_SAVE_BATTERY_CYCLE: true
+  FEATURE_FULL_BATTERY_CYCLE: true
+  battery IcAuthenticationResults: [false]
+  battery FirstUseDate: [20250327]
+  mSavedBatteryAsoc: [99]
+  mSavedBatteryUsage: [32837]
+  mSavedFullStatusDuration: [57183]
+
+[EventLogBuffer]
+02-13 19:59:58.323  android.intent.action.ACTION_POWER_DISCONNECTED
+11-28 06:32:35.047  Sending ACTION_POPUP_BATTERY_DETERIORATION : 1
+11-28 06:38:57.476  android.intent.action.ACTION_POWER_CONNECTED
+11-28 08:21:03.666  android.intent.action.ACTION_POWER_DISCONNECTED
+11-28 17:04:15.823  android.intent.action.ACTION_POWER_CONNECTED
+
+[SleepChargingLogBuffer]
+
+[BattInfoLogBuffer]
+01-03 17:01:48.380  mBatteryType:0 ,mBatteryCount:1
+02-13 19:59:57.629  Final IcAuthenticationResults:[false]
+02-13 19:59:57.630  [SS][BattInfo]QrData efsValue:GH43-05258A+DL1Y209BS+01631N    
+02-13 19:59:57.631  [SS][BattInfo]FirstUseDateData efsValue:20250327    
+02-13 19:59:57.634  [SS][BattInfo]AsocData efsValue:99    
+02-13 19:59:57.640  [SS][BattInfo]AsocData efsValue:99    
+02-13 19:59:57.645  [SS][BattInfo]DischargeLevelData efsValue:32837    
+02-13 19:59:57.650  [SS][BattInfo]FullStatusUsageData efsValue:57042    
+
+[BattActionChangedLogBuffer]
+11-28 14:09:47.966  Sending ACTION_BATTERY_CHANGED: level:94, status:3, health:2, remain:0, ac:false, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:0, charger_type:0, voltage:4313, temperature:315, online:1, charging_status:0, cycle_count:0, current_avg:-88000, ps:false, hvc:false, current_event:0x40000000, mcc:0, mcv:0, cc:4750000, present:true, scale:100, technology:Li-ion, protection:0
+11-28 14:32:14.134  Sending ACTION_BATTERY_CHANGED: level:93, status:3, health:2, remain:0, ac:false, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:0, charger_type:0, voltage:4308, temperature:316, online:1, charging_status:0, cycle_count:0, current_avg:-85000, ps:false, hvc:false, current_event:0x40000000, mcc:0, mcv:0, cc:4700000, present:true, scale:100, technology:Li-ion, protection:0
+11-28 15:50:08.113  Sending ACTION_BATTERY_CHANGED: level:92, status:3, health:2, remain:0, ac:false, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:0, charger_type:0, voltage:4302, temperature:309, online:1, charging_status:0, cycle_count:0, current_avg:-32000, ps:false, hvc:false, current_event:0x40000000, mcc:0, mcv:0, cc:4650000, present:true, scale:100, technology:Li-ion, protection:0
+11-28 17:02:08.172  Sending ACTION_BATTERY_CHANGED: level:91, status:3, health:2, remain:0, ac:false, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:0, charger_type:0, voltage:4280, temperature:318, online:1, charging_status:0, cycle_count:0, current_avg:-151000, ps:false, hvc:false, current_event:0x40000000, mcc:0, mcv:0, cc:4600000, present:true, scale:100, technology:Li-ion, protection:0
+11-28 17:04:15.810  Sending ACTION_BATTERY_CHANGED: level:91, status:2, health:2, remain:1446, ac:true, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:1, charger_type:4, voltage:4274, temperature:321, online:38, charging_status:0, cycle_count:0, current_avg:-209000, ps:false, hvc:true, current_event:0x40020004, mcc:0, mcv:0, cc:4590000, present:true, scale:100, technology:Li-ion, protection:0
+11-28 17:04:16.965  Sending ACTION_BATTERY_CHANGED: level:91, status:2, health:2, remain:1446, ac:true, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:1, charger_type:4, voltage:4274, temperature:321, online:38, charging_status:0, cycle_count:0, current_avg:-352000, ps:false, hvc:true, current_event:0x40000004, mcc:0, mcv:0, cc:4590000, present:true, scale:100, technology:Li-ion, protection:0
+11-28 17:04:25.934  Sending ACTION_BATTERY_CHANGED: level:91, status:2, health:2, remain:1446, ac:true, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:1, charger_type:4, voltage:4424, temperature:323, online:38, charging_status:0, cycle_count:0, current_avg:1478000, ps:false, hvc:true, current_event:0x40000004, mcc:0, mcv:0, cc:4590000, present:true, scale:100, technology:Li-ion, protection:0
+11-28 17:04:36.076  Sending ACTION_BATTERY_CHANGED: level:91, status:2, health:2, remain:1446, ac:true, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:1, charger_type:4, voltage:4421, temperature:324, online:38, charging_status:0, cycle_count:0, current_avg:2189000, ps:false, hvc:true, current_event:0x40000000, mcc:0, mcv:0, cc:4590000, present:true, scale:100, technology:Li-ion, protection:0
+11-28 17:05:26.745  Sending ACTION_BATTERY_CHANGED: level:92, status:2, health:2, remain:1431, ac:true, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:1, charger_type:4, voltage:4420, temperature:325, online:38, charging_status:0, cycle_count:0, current_avg:1937000, ps:false, hvc:true, current_event:0x40000000, mcc:0, mcv:0, cc:4595000, present:true, scale:100, technology:Li-ion, protection:0
+11-28 17:07:28.537  Sending ACTION_BATTERY_CHANGED: level:93, status:2, health:2, remain:1355, ac:true, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:1, charger_type:4, voltage:4417, temperature:327, online:38, charging_status:0, cycle_count:0, current_avg:1517000, ps:false, hvc:true, current_event:0x40000000, mcc:0, mcv:0, cc:4645000, present:true, scale:100, technology:Li-ion, protection:0
+11-28 17:09:20.014  Sending ACTION_BATTERY_CHANGED: level:94, status:2, health:2, remain:1252, ac:true, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:1, charger_type:4, voltage:4409, temperature:329, online:38, charging_status:0, cycle_count:0, current_avg:1325000, ps:false, hvc:true, current_event:0x40000000, mcc:0, mcv:0, cc:4695000, present:true, scale:100, technology:Li-ion, protection:0
+11-28 17:11:31.730  Sending ACTION_BATTERY_CHANGED: level:95, status:2, health:2, remain:1150, ac:true, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:1, charger_type:4, voltage:4420, temperature:332, online:38, charging_status:0, cycle_count:0, current_avg:1182000, ps:false, hvc:true, current_event:0x40000000, mcc:0, mcv:0, cc:4745000, present:true, scale:100, technology:Li-ion, protection:0
+11-28 17:14:03.703  Sending ACTION_BATTERY_CHANGED: level:96, status:2, health:2, remain:1012, ac:true, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:1, charger_type:4, voltage:4420, temperature:334, online:38, charging_status:0, cycle_count:0, current_avg:1003000, ps:false, hvc:true, current_event:0x40000000, mcc:0, mcv:0, cc:4795000, present:true, scale:100, technology:Li-ion, protection:0
+11-28 17:17:06.059  Sending ACTION_BATTERY_CHANGED: level:97, status:2, health:2, remain:874, ac:true, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:1, charger_type:4, voltage:4416, temperature:337, online:38, charging_status:0, cycle_count:0, current_avg:797000, ps:false, hvc:true, current_event:0x40000000, mcc:0, mcv:0, cc:4845000, present:true, scale:100, technology:Li-ion, protection:0
+11-28 17:20:18.740  Sending ACTION_BATTERY_CHANGED: level:98, status:2, health:2, remain:573, ac:true, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:1, charger_type:4, voltage:4423, temperature:340, online:38, charging_status:0, cycle_count:0, current_avg:701000, ps:false, hvc:true, current_event:0x40000000, mcc:0, mcv:0, cc:4895000, present:true, scale:100, technology:Li-ion, protection:0
+11-28 17:23:21.379  Sending ACTION_BATTERY_CHANGED: level:99, status:2, health:2, remain:273, ac:true, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:1, charger_type:4, voltage:4421, temperature:341, online:38, charging_status:0, cycle_count:0, current_avg:609000, ps:false, hvc:true, current_event:0x40000000, mcc:0, mcv:0, cc:4945000, present:true, scale:100, technology:Li-ion, protection:0
+11-28 17:24:09.813  Sending ACTION_BATTERY_CHANGED: level:99, status:2, health:2, remain:230, ac:true, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:1, charger_type:4, voltage:4426, temperature:342, online:38, charging_status:0, cycle_count:0, current_avg:614000, ps:false, hvc:true, current_event:0x40020004, mcc:0, mcv:0, cc:4955000, present:true, scale:100, technology:Li-ion, protection:0
+11-28 17:24:12.071  Sending ACTION_BATTERY_CHANGED: level:99, status:2, health:2, remain:230, ac:true, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:1, charger_type:4, voltage:4422, temperature:342, online:38, charging_status:0, cycle_count:0, current_avg:619000, ps:false, hvc:true, current_event:0x40000000, mcc:0, mcv:0, cc:4960000, present:true, scale:100, technology:Li-ion, protection:0
+11-28 17:27:03.682  Sending ACTION_BATTERY_CHANGED: level:100, status:2, health:2, remain:0, ac:true, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:1, charger_type:4, voltage:4422, temperature:342, online:38, charging_status:0, cycle_count:0, current_avg:493000, ps:false, hvc:true, current_event:0x40000000, mcc:0, mcv:0, cc:4990000, present:true, scale:100, technology:Li-ion, protection:0
+11-28 17:27:13.773  Sending ACTION_BATTERY_CHANGED: level:100, status:5, health:2, remain:0, ac:true, usb:false, wireless:false, pogo:false, misc:0x10000, charge_type:1, charger_type:4, voltage:4423, temperature:342, online:38, charging_status:0, cycle_count:0, current_avg:489000, ps:false, hvc:true, current_event:0x40000000, mcc:0, mcv:0, cc:5000000, present:true, scale:100, technology:Li-ion, protection:0
+
+mBatteryChangedConditionCounts:[5, 1, 1, 19, 4, 6, 8, 0, 0, 4, 3, 0, 3, 0, 0, 1, 8, 4, 0, 0, 0, 1]
+BatteryInfoBackUp
+  mSavedBatteryMaxTemp: 900
+  mSavedBatteryMaxCurrent: 6645000
+  mSavedBatteryBsoh: 100.00
+## thermal
+IsStatusOverride: false
+ThermalEventListeners:
+	callbacks: 3
+	killed: false
+	broadcasts count: -1
+ThermalStatusListeners:
+	callbacks: 5
+	killed: false
+	broadcasts count: -1
+Thermal Status: 0
+Cached temperatures:
+	Temperature{mValue=0.0, mType=2, mName=SUBBAT, mStatus=0}
+	Temperature{mValue=30.8, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=24.4, mType=5, mName=PA, mStatus=0}
+	Temperature{mValue=24.0, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=24.6, mType=4, mName=USB, mStatus=0}
+	Temperature{mValue=26.7, mType=3, mName=SKIN, mStatus=0}
+HAL Ready: true
+HAL connection:
+	ThermalHAL AIDL 2  connected: yes
+Current temperatures from HAL:
+	Temperature{mValue=37.5, mType=0, mName=AP, mStatus=0}
+	Temperature{mValue=35.0, mType=2, mName=BAT, mStatus=0}
+	Temperature{mValue=37.7, mType=5, mName=PA, mStatus=0}
+	Temperature{mValue=37.0, mType=3, mName=SKIN, mStatus=0}
+## power
+  mWakefulness=Awake
+  mIsPowered=true
+  mBatteryLevel=100
+  mStayOn=true
+  mBatteryLevelLow=false
+  mHoldingDisplaySuspendBlocker=true
+  mScreenOffTimeoutSetting=600000
+  mStayOnWhilePluggedInSetting=15
+  mIsPowered=true
+  mBatteryLevel=100
+## display
+  mMinimumBrightnessCurve=[(0.0, 0.0), (2000.0, 50.0), (4000.0, 90.0)]
+  DisplayDeviceInfo{"Layar Built-In": uniqueId="local:4633128672291735943", 1080 x 2340, modeId 2, renderFrameRate 60.0, defaultModeId 1, userPreferredModeId -1, supportedModes [{id=1, width=1080, height=2340, fps=120.00001, vsync=120.00001, synthetic=false, alternativeRefreshRates=[60.0], supportedHdrTypes=[2, 3, 4]}, {id=2, width=1080, height=2340, fps=60.0, vsync=60.0, synthetic=false, alternativeRefreshRates=[120.00001], supportedHdrTypes=[2, 3, 4]}], colorMode 0, supportedColorModes [0, 7, 9], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[2, 3, 4], mMaxLuminance=450.0, mMaxAverageLuminance=120.0, mMinLuminance=5.0E-4}, allmSupported false, gameContentTypeSupported false, density 450, 386.366 x 388.47 dpi, appVsyncOff 0, presDeadline 17666667, cutout DisplayCutout{insets=Rect(0, 92 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(505, 0 - 575, 92), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1080 displayHeight=2340 physicalDisplayWidth=1080 physicalDisplayHeight=2340 density={2.8125} cutoutSpec={M 0,0 M 0, 8.177777777777778 a 12.26666666666667,12.26666666666667 0 1,0 0,24.53333333333333 a 12.26666666666667,12.26666666666667 0 1,0 0,-24.53333333333333 Z @dp} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}} sideOverrides={}}, touch INTERNAL, rotation 0, type INTERNAL, address {port=135, model=0x404c2dfae6a049}, deviceProductInfo DeviceProductInfo{name=samsung lcd  , manufacturerPnpId=SAM, productId=0, modelYear=null, manufactureDate=ManufactureDate{week=16, year=2020}, connectionToSinkType=0}, state ON, committedState ON, frameRateOverride , brightnessMinimum 0.0, brightnessMaximum 1.0, brightnessDefault 0.5019608, hdrSdrRatio NaN, roundedCorners RoundedCorners{[RoundedCorner{position=TopLeft, radius=118, center=Point(118, 118)}, RoundedCorner{position=TopRight, radius=118, center=Point(962, 118)}, RoundedCorner{position=BottomRight, radius=118, center=Point(962, 2222)}, RoundedCorner{position=BottomLeft, radius=118, center=Point(118, 2222)}]}, FLAG_ALLOWED_TO_BE_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_TRUSTED, installOrientation 0, displayShape DisplayShape{ spec=-311912193 displayWidth=1080 displayHeight=2340 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+    mBrightnessState=0.2
+    mActiveSfDisplayMode=DisplayMode{id=1, width=1080, height=2340, xDpi=386.366, yDpi=388.47, peakRefreshRate=60.0, vsyncRate=60.0, appVsyncOffsetNanos=0, presentationDeadlineNanos=17666667, supportedHdrTypes=[2, 3, 4], group=0}
+    mActiveRenderFrameRate=60.0
+    mDisplayDeviceConfig=DisplayDeviceConfig{mLoadedFrom=<config.xml>, mBacklightMinimum=0.0, mBacklightMaximum=3.4, mBrightnessDefault=0.5019608, mQuirks=null, mIsHighBrightnessModeEnabled=true
+    mBrightnessRampFastDecrease=0.7058824, mBrightnessRampFastIncrease=0.7058824, mBrightnessRampSlowDecrease=0.23529412, mBrightnessRampSlowIncrease=0.23529412, mBrightnessRampSlowDecreaseIdle=NaN, mBrightnessRampSlowIncreaseIdle=NaN, mBrightnessRampDecreaseMaxMillis=0, mBrightnessRampIncreaseMaxMillis=0, mBrightnessRampDecreaseMaxIdleMillis=0, mBrightnessRampIncreaseMaxIdleMillis=0
+    mAmbientLightSensor=SensorData{type= , name= , refreshRateRange: [0.0, Infinity], supportedModes=[]}, mScreenOffBrightnessSensor=null, mProximitySensor=SensorData{type= null, name= null, refreshRateRange: [0.0, Infinity], supportedModes=[]}, mTempSensor=SensorData{type= SKIN, name= null, refreshRateRange: [0.0, Infinity], supportedModes=[]}, mRefreshRateLimitations= [], mDensityMapping= null, mAutoBrightnessBrighteningLightDebounce= -1, mAutoBrightnessDarkeningLightDebounce= -1, mAutoBrightnessBrighteningLightDebounceIdle= -1, mAutoBrightnessDarkeningLightDebounceIdle= -1, mDisplayBrightnessMapping= mBrightnessLevelsNits= [11.0, 15.0, 22.0, 26.0, 31.0, 35.0, 46.0, 62.0, 79.0, 88.0, 93.0, 99.0, 111.0, 130.0, 200.0, 400.0, 600.0, 800.0, 1000.0, 1200.0, 1400.0, 1600.0, 1700.0, 1700.0, 1700.0, 1700.0, 1700.0], mBrightnessLevelsLuxMap= {default_normal=[0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 10.0, 15.0, 20.0, 25.0, 50.0, 100.0, 300.0, 500.0, 1000.0, 2000.0, 3000.0, 4000.0, 5000.0, 6000.0, 7000.0, 8000.0, 9000.0, 10000.0, 12000.0, 50000.0, 999999.0]}, mBrightnessLevelsMap= {default_normal=[0.023529414, 0.023529414, 0.023529414, 0.043137256, 0.30980393, 0.37254903, 0.5529412, 0.7176471, 0.78431374, 0.85882354, 1.0000001, 1.0000001, 1.0000001]}, mDdcAutoBrightnessAvailable= true, mAutoBrightnessAvailable= true
+## settings
+system screen_off_timeout=600000
+global stay_on_while_plugged_in=15
+system screen_brightness=51
+system screen_brightness_mode=1
+global low_power=0
+## game
+com.josta.particleparty interventions: 
+ No intervention found for package com.josta.particleparty
+## app
+    versionName=0.1.0
+    lastUpdateTime=2026-11-28 17:02:45
+    pkgFlags=[ ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+apk_md5=3d3cf190dd95019b03ffe119e4246a91
+## top
+Tasks: 678 total,   9 running, 669 sleeping,   0 stopped,   0 zombie
+  Mem:    11403M total,    10295M used,     1107M free,        4M buffers
+ Swap:     4095M total,      974M used,     3121M free,     5857M cached
+800%cpu  13%user   0%nice  47%sys 727%idle   0%iow  10%irq   3%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+17925 shell        20   0  12G 4.7M 3.5M R 46.6   0.0   0:00.08 top -b -n 1 -m 12
+ 1143 system       18  -2  26G 525M 265M S  6.6   4.6  25:39.01 system_server
+  170 root         RT   0    0    0    0 S  6.6   0.0   3:03.94 [pagov]
+14904 root         20   0    0    0    0 I  3.3   0.0   0:05.20 [kworker/u16:2-hip4_work]
+12135 root         20   0    0    0    0 I  3.3   0.0   0:01.87 [kworker/2:1-five_wq]
+ 1770 network_stack 20  0  16G 117M  69M S  3.3   1.0   0:31.95 com.android.networkstack.process
+  841 system       -3  -8  13G  48M  29M S  3.3   0.4   1:39.32 surfaceflinger
+  766 system       20   0  12G 5.1M 4.3M S  3.3   0.0   0:37.60 android.hardware.sensors-service.multihal
+  528 root         20   0  12G 3.0M 2.8M S  3.3   0.0   0:08.43 iod
+17620 system       20   0  16G 116M  66M S  0.0   1.0   0:00.33 com.samsung.euicc
+17387 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/1:0H-kblockd]
+17370 root          0 -20    0    0    0 I  0.0   0.0   0:00.00 [kworker/2:2H]

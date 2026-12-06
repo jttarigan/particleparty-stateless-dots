@@ -1,0 +1,10 @@
+--------- beginning of main
+11-29 05:49:34.799 13308 13321 D vulkan  : searching for layers in '/data/app/~~GJOyIakDsklMbg0OYi1NDg==/com.josta.particleparty-kmu3bUTN7m604GM2U0a4uQ==/lib/arm64'
+11-29 05:49:34.799 13308 13321 D vulkan  : searching for layers in '/data/app/~~GJOyIakDsklMbg0OYi1NDg==/com.josta.particleparty-kmu3bUTN7m604GM2U0a4uQ==/base.apk!/lib/arm64-v8a'
+11-29 05:49:34.809 13308 13324 I ParticleParty: launch args: --bench 20261128T224931Z-a56-assemble-stateless-r0 --label a56-assemble-stateless-r0 --method stateless --phase assemble --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000 
+11-29 05:49:34.809 13308 13324 I ParticleParty: device samsung SM-A566B (soc s5e8855) | Android 15 (API 35) AP3A.240905.015.A2.A566BXXU1AYB7 | build 32b8559-dirty 20261128T0035Z
+11-29 05:49:35.083 13308 13325 I ParticleParty: bench a56-assemble-stateless-r0: 2 runs, method stateless, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device samsung SM-A566B (soc s5e8855), gpu Samsung Xclipse 540, driver Samsung Proprietary driver Driver version: 24.0.458, git hash: 03b3cb6cd1 
+11-29 05:49:39.462 13308 13325 I ParticleParty: run   1/2 (#1) stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 10.690 p95 12.754 ms  cpu 0.542  sim 0.026  wall 12.322 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.783 tempC=32.0
+11-29 05:49:43.004 13308 13325 I ParticleParty: run   2/2 (#0) stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 5.655 p95 6.325 ms  cpu 0.228  sim 0.008  wall 6.848 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.783 tempC=32.0
+11-29 05:49:43.006 13308 13325 I ParticleParty: summary: /storage/emulated/0/Android/data/com.josta.particleparty/files/bench/20261128T224931Z-a56-assemble-stateless-r0/summary.csv
+11-29 05:49:43.040 13308 13324 I ParticleParty: exit 0

@@ -1,0 +1,45 @@
+# Eval 3 equivalence, x6p
+
+- scenes: 6, fields: 27 captures / 180 enemies
+- max per-enemy |IoU diff| 0.4234; min scene lit IoU 0.9991
+- verdict: FAIL (40 problems)
+  - x6p-fld-diamond-d32 e2: |IoU diff| 0.1987
+  - x6p-fld-diamond-d32 e2: recognition differs
+  - x6p-fld-diamond-d32 e3: |IoU diff| 0.1328
+  - x6p-fld-diamond-d128 e0: |IoU diff| 0.0403
+  - x6p-fld-diamond-d128 e1: |IoU diff| 0.0234
+  - x6p-fld-diamond-d128 e2: |IoU diff| 0.4234
+  - x6p-fld-diamond-d128 e2: recognition differs
+  - x6p-fld-diamond-d128 e3: |IoU diff| 0.0943
+  - x6p-fld-diamond-d128 e4: |IoU diff| 0.3208
+  - x6p-fld-diamond-d128 e4: recognition differs
+  - x6p-fld-diamond-d128 e6: |IoU diff| 0.3757
+  - x6p-fld-diamond-d128 e6: recognition differs
+  - x6p-fld-diamond-d128 e7: |IoU diff| 0.0599
+  - x6p-fld-diamond-d512 e0: |IoU diff| 0.2150
+  - x6p-fld-diamond-d512 e1: |IoU diff| 0.0316
+  - x6p-fld-diamond-d512 e2: |IoU diff| 0.2350
+  - x6p-fld-diamond-d512 e3: |IoU diff| 0.0746
+  - x6p-fld-diamond-d512 e4: |IoU diff| 0.0633
+  - x6p-fld-diamond-d512 e6: |IoU diff| 0.2213
+  - x6p-fld-diamond-d512 e7: |IoU diff| 0.0986
+  - x6p-fld-cross-d32 e0: |IoU diff| 0.1930
+  - x6p-fld-cross-d32 e1: |IoU diff| 0.1265
+  - x6p-fld-cross-d32 e1: recognition differs
+  - x6p-fld-cross-d32 e2: |IoU diff| 0.1717
+  - x6p-fld-cross-d32 e3: |IoU diff| 0.1958
+  - x6p-fld-cross-d32 e4: |IoU diff| 0.0889
+  - x6p-fld-cross-d32 e5: |IoU diff| 0.3097
+  - x6p-fld-cross-d512 e1: |IoU diff| 0.0186
+  - x6p-fld-cross-d512 e6: |IoU diff| 0.2895
+  - x6p-fld-cross-d512 e7: |IoU diff| 0.0907
+  - x6p-fld-dart-d512 e0: |IoU diff| 0.0682
+  - x6p-fld-dart-d512 e1: |IoU diff| 0.0682
+  - x6p-fld-dart-d512 e2: |IoU diff| 0.1221
+  - x6p-fld-dart-d512 e4: |IoU diff| 0.3959
+  - x6p-fld-dart-d512 e4: recognition differs
+  - x6p-fld-dart-d512 e5: |IoU diff| 0.1576
+  - x6p-fld-dart-d512 e6: |IoU diff| 0.2585
+  - x6p-fld-dart-d512 e6: recognition differs
+  - x6p-fld-dart-d512 e7: |IoU diff| 0.1197
+  - x6p-fld-dart-d512 e7: recognition differs

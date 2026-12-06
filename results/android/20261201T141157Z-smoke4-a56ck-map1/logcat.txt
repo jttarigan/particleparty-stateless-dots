@@ -1,0 +1,11 @@
+--------- beginning of main
+12-01 21:12:01.144 32211 32226 D vulkan  : searching for layers in '/data/app/~~lqMBdxC--xiZpuKUUlYsaA==/com.josta.particleparty-nRfNPzA830MRb8sKBETAzw==/lib/arm64'
+12-01 21:12:01.144 32211 32226 D vulkan  : searching for layers in '/data/app/~~lqMBdxC--xiZpuKUUlYsaA==/com.josta.particleparty-nRfNPzA830MRb8sKBETAzw==/base.apk!/lib/arm64-v8a'
+12-01 21:12:01.155 32211 32229 I ParticleParty: launch args: --bench 20261201T141157Z-smoke4-a56ck-map1 --label smoke4-a56ck-map1 --method cpu --threads 1 --dots 2000 --bloom 1 --frames 30 --min-ms 0 
+12-01 21:12:01.155 32211 32229 I ParticleParty: device samsung SM-A566B (soc s5e8855) | Android 15 (API 35) AP3A.240905.015.A2.A566BXXU1AYB7 | build 80bb530 20261201T1409Z
+12-01 21:12:01.156 32211 32229 I ParticleParty: lifecycle: RESUME during the run at 79876754 ms
+12-01 21:12:01.211 32211 32229 I ParticleParty: lifecycle: GAINED_FOCUS during the run at 79876808 ms
+12-01 21:12:01.444 32211 32230 I ParticleParty: bench smoke4-a56ck-map1: 1 runs, method cpu, passes of 30 frames until 0 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device samsung SM-A566B (soc s5e8855), gpu Samsung Xclipse 540, driver Samsung Proprietary driver Driver version: 24.0.458, git hash: 03b3cb6cd1 
+12-01 21:12:02.263 32211 32230 I ParticleParty: run   1/1 (#0) cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 4.071 p95 4.097 ms  cpu 5.001  sim 0.002  wall 10.426 ms/frame  (1 passes)  thermal=none battery=0.79 charging lowPower=0 headroom=0.830 tempC=35.1
+12-01 21:12:02.263 32211 32230 I ParticleParty: summary: /storage/emulated/0/Android/data/com.josta.particleparty/files/bench/20261201T141157Z-smoke4-a56ck-map1/summary.csv
+12-01 21:12:02.314 32211 32229 I ParticleParty: exit 0

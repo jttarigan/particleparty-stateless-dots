@@ -1,0 +1,18 @@
+[18:31:27 WIB] a56 resume chain: e2 e1t cap (PERFETTO=0)
+runner nice 0 (Mac side; the timings are taken on the phone)
+[18:31:27 WIB] series a56 e2 on serial-<redacted>, deadline 2026-11-28 20:15 WIB (1795871727)
+apk: want ParticleParty.apk 3d3cf190dd95019b03ffe119e4246a91, installed 3d3cf190dd95019b03ffe119e4246a91
+screen: stay_on_while_plugged_in=15 screen_off_timeout=600000 ms
+gate ok: battery 100 %, thermal 0
+[18:31:29 WIB] bench a56-flow-stateless-r0: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T113129Z-a56-flow-stateless-r0: done 14 -> results/android/20261128T113129Z-a56-flow-stateless-r0
+gate ok: battery 100 %, thermal 0
+[18:33:12 WIB] bench a56-flow-compute-r0: --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T113312Z-a56-flow-compute-r0: done 14 -> results/android/20261128T113312Z-a56-flow-compute-r0
+gate ok: battery 100 %, thermal 0
+[18:34:54 WIB] bench a56-flow-cpu-r0: --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T113454Z-a56-flow-cpu-r0: done 14 -> results/android/20261128T113454Z-a56-flow-cpu-r0
+gate ok: battery 100 %, thermal 0
+[18:37:49 WIB] bench a56-flow-cpu1-r0: --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 101 --cooldown-ms 2000
+[18:43:06 WIB] interrupted
+[18:43:08 WIB] series end (e2)

@@ -1,0 +1,4 @@
+[2026-10-28T11:32:01.715400+00:00] xcrun devicectl device process launch --terminate-existing --device <udid-ipadmini6> com.josta.particleparty --bench ipmini6-entities --entities 40,100,400,1000 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 40000 --label ipmini6-entities_r0
+[2026-10-28T11:32:31.597420+00:00] xcrun devicectl device process launch --terminate-existing --device <udid-ipadmini6> com.josta.particleparty --bench ipmini6-entities --entities 40,100,400,1000 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 40000 --label ipmini6-entities_r1
+pull Documents/bench/ipmini6-entities -> results/bench/20261028T113201Z-ipmini6-entities: rc 0 
+pull Documents/logs -> results/bench/20261028T113201Z-ipmini6-entities/logs: rc 0 

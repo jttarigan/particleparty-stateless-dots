@@ -1,0 +1,20 @@
+--------- beginning of main
+12-01 21:20:46.396  5544  5557 D vulkan  : searching for layers in '/data/app/~~lqMBdxC--xiZpuKUUlYsaA==/com.josta.particleparty-nRfNPzA830MRb8sKBETAzw==/lib/arm64'
+12-01 21:20:46.396  5544  5557 D vulkan  : searching for layers in '/data/app/~~lqMBdxC--xiZpuKUUlYsaA==/com.josta.particleparty-nRfNPzA830MRb8sKBETAzw==/base.apk!/lib/arm64-v8a'
+12-01 21:20:46.406  5544  5560 I ParticleParty: launch args: --bench 20261201T142042Z-a56ck-cpuck-heappin1-r0 --label a56ck-cpuck-heappin1-r0 --method cpu --threads 1 --set cpuHeap=1 --set cpuPin=7 --dots 2000,10000,40000,102400 --bloom 1 --repeat 1 --shuffle 401 --cooldown-ms 2000 
+12-01 21:20:46.406  5544  5560 I ParticleParty: device samsung SM-A566B (soc s5e8855) | Android 15 (API 35) AP3A.240905.015.A2.A566BXXU1AYB7 | build 80bb530 20261201T1409Z
+12-01 21:20:46.408  5544  5560 I ParticleParty: lifecycle: RESUME during the run at 80402005 ms
+12-01 21:20:46.457  5544  5560 I ParticleParty: lifecycle: GAINED_FOCUS during the run at 80402054 ms
+12-01 21:20:46.681  5544  5561 I ParticleParty: bench a56ck-cpuck-heappin1-r0: 4 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device samsung SM-A566B (soc s5e8855), gpu Samsung Xclipse 540, driver Samsung Proprietary driver Driver version: 24.0.458, git hash: 03b3cb6cd1 
+12-01 21:20:53.476  5544  5561 I ParticleParty: run   1/4 (#0) cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 4.911 p95 5.390 ms  cpu 8.508  sim 0.002  wall 14.218 ms/frame  (1 passes)  thermal=none battery=0.88 charging lowPower=0 headroom=0.820 tempC=35.3
+12-01 21:21:04.504  5544  5561 I ParticleParty: run   2/4 (#1) cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 4.980 p95 5.110 ms  cpu 21.953  sim 0.003  wall 27.308 ms/frame  (1 passes)  thermal=none battery=0.88 charging lowPower=0 headroom=0.817 tempC=35.3
+12-01 21:21:24.772  2561  5830 D vulkan  : searching for layers in '/data/app/~~p1gs92Uf61yJ15qJ7DBJTg==/com.google.android.googlequicksearchbox-cjfVrOsY4RR4JkfZs92eNQ==/lib/arm64'
+12-01 21:21:24.774  2561  5830 D vulkan  : searching for layers in '/data/app/~~p1gs92Uf61yJ15qJ7DBJTg==/com.google.android.googlequicksearchbox-cjfVrOsY4RR4JkfZs92eNQ==/base.apk!/lib/arm64-v8a'
+12-01 21:21:24.785  2561  5830 D vulkan  : searching for layers in '/data/app/~~p1gs92Uf61yJ15qJ7DBJTg==/com.google.android.googlequicksearchbox-cjfVrOsY4RR4JkfZs92eNQ==/split_config.xxhdpi.apk!/lib/arm64-v8a'
+12-01 21:21:24.785  2561  5830 D vulkan  : searching for layers in '/data/app/~~p1gs92Uf61yJ15qJ7DBJTg==/com.google.android.googlequicksearchbox-cjfVrOsY4RR4JkfZs92eNQ==/split_lens_ondevice_engine_play_ml_module.apk!/lib/arm64-v8a'
+12-01 21:21:24.786  2561  5830 D vulkan  : searching for layers in '/data/app/~~p1gs92Uf61yJ15qJ7DBJTg==/com.google.android.googlequicksearchbox-cjfVrOsY4RR4JkfZs92eNQ==/split_tclib_native_feature_module.apk!/lib/arm64-v8a'
+12-01 21:21:24.813  2561  5830 I vulkan  : CreateInfoWrapper::FilterExtension: already have 'VK_KHR_external_fence_fd'.
+12-01 21:22:10.459  5544  5561 I ParticleParty: run   3/4 (#3) cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 7.714 p95 9.401 ms  cpu 190.774  sim 0.005  wall 193.486 ms/frame  (1 passes)  thermal=none battery=0.89 charging lowPower=0 headroom=0.827 tempC=35.2
+12-01 21:22:38.480  5544  5561 I ParticleParty: run   4/4 (#2) cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 6.762 p95 7.234 ms  cpu 72.403  sim 0.005  wall 78.458 ms/frame  (1 passes)  thermal=none battery=0.90 charging lowPower=0 headroom=0.827 tempC=35.0
+12-01 21:22:38.480  5544  5561 I ParticleParty: summary: /storage/emulated/0/Android/data/com.josta.particleparty/files/bench/20261201T142042Z-a56ck-cpuck-heappin1-r0/summary.csv
+12-01 21:22:38.498  5544  5560 I ParticleParty: exit 0

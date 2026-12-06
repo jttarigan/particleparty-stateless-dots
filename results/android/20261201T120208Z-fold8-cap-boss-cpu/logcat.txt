@@ -1,0 +1,18 @@
+--------- beginning of main
+12-01 19:02:11.159 12735 12757 D vulkan  : searching for layers in '/data/app/~~Q1tFn8EAQNephsFIpjMc_A==/com.josta.particleparty-6LOJbvkESOEk6KGdGf-Tsw==/lib/arm64'
+12-01 19:02:11.162 12735 12757 D vulkan  : added global layer 'VK_LAYER_KHRONOS_validation' from library '/data/app/~~Q1tFn8EAQNephsFIpjMc_A==/com.josta.particleparty-6LOJbvkESOEk6KGdGf-Tsw==/lib/arm64/libVkLayer_khronos_validation.so'
+12-01 19:02:11.162 12735 12757 D vulkan  : searching for layers in '/data/app/~~Q1tFn8EAQNephsFIpjMc_A==/com.josta.particleparty-6LOJbvkESOEk6KGdGf-Tsw==/base.apk!/lib/arm64-v8a'
+12-01 19:02:11.174 12735 12760 I ParticleParty: launch args: --capture 20261201T120208Z-fold8-cap-boss-cpu/fold8-cap-boss-cpu.png --scene boss --tick 240 --method cpu --warm 60 --validate 
+12-01 19:02:11.174 12735 12760 I ParticleParty: device samsung SM-F971B (soc SM8850) | Android 17 (API 37) CP2A.260605.016.F971BXXS2AZH7 | build 87d0220 20261201T1020Z
+12-01 19:02:11.177 12735 12760 I ParticleParty: lifecycle: RESUME during the run at 1476697523 ms
+12-01 19:02:11.180 12735 12761 I vulkan  : Loaded layer VK_LAYER_KHRONOS_validation
+12-01 19:02:11.236 12735 12760 I ParticleParty: lifecycle: GAINED_FOCUS during the run at 1476697581 ms
+12-01 19:02:11.695 12735 12761 I ParticleParty: capture fold8-cap-boss-cpu.png
+12-01 19:02:11.695 12735 12761 I ParticleParty: core 0.1.0 device samsung SM-F971B (soc SM8850) os Android 17 (API 37) CP2A.260605.016.F971BXXS2AZH7
+12-01 19:02:11.695 12735 12761 I ParticleParty: seed 12345 mode 0 tick 240 warm 60 method cpu simTime 4 size 1170x2532
+12-01 19:02:11.695 12735 12761 I ParticleParty: entities 3 dots 1929 stateHash d39ecbda88d07ad8
+12-01 19:02:11.695 12735 12761 I ParticleParty: score 0 absorbed 0 ammo 80 motes 0 enemies 2 hp 1
+12-01 19:02:11.695 12735 12761 I ParticleParty: simMs 139.92 gpuMs 1.485
+12-01 19:02:11.695 12735 12761 I ParticleParty: gpu Adreno (TM) 840 driver Qualcomm Technologies Inc. Adreno Vulkan Driver Driver Build: 2e66171171, I1fac26e44e, 1777575019 Date: 05/01/26 Compiler Version: E031.50.19.27 Driver Branch:   vulkan 1.4.295 build 87d0220 20261201T1020Z
+12-01 19:02:11.695 12735 12761 I ParticleParty: knobs dotScale=1.0 dotSize=0.034 intensity=1.5 trailDt=0.03 trailScale=0.25 scatterRadius=8.0 assembleDuration=0.9 delaySpread=2.0 swirl=0.6 flowMul=1.0 deviation=0.35 helixMul=1.2 helixSpeedMul=1.0 hitRadius=0.4 hitPush=0.9 burstSpeed=4.0 deathSpread=0.8 deathDecay=2.8 deathLinger=2.0 wander=0.6 shotBias=0.5 hitDirMix=0.7 hitFlinch=0.15 hitFlash=1.5 stray=0.15 strayDist=0.8 absorbRange=2.6 absorbRate=8.0 destroyFraction=0.3 moteSpeed=11.0 hitKnock=6.0 moteLif
+12-01 19:02:11.736 12735 12760 I ParticleParty: exit 0

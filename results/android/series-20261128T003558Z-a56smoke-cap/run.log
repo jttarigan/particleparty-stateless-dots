@@ -1,0 +1,105 @@
+runner nice 5 (Mac side; the timings are taken on the phone)
+[07:35:58 WIB] series a56smoke cap on serial-<redacted>, deadline 2026-11-28 08:00 WIB (1795827658)
+apk: want ParticleParty-validation.apk 68496d328411902a73adeeb7437bbf43, installed 68496d328411902a73adeeb7437bbf43
+screen: stay_on_while_plugged_in=15 screen_off_timeout=600000 ms
+gate ok: battery 100 %, thermal 0
+[07:35:59 WIB] capture a56smoke-cap-grid-stateless: --scene grid --tick 240 --method stateless --validate
+20261128T003559Z-a56smoke-cap-grid-stateless: done capture a56smoke-cap-grid-stateless.png validation-errors 0 -> results/android/20261128T003559Z-a56smoke-cap-grid-stateless
+gate ok: battery 100 %, thermal 0
+[07:36:19 WIB] capture a56smoke-cap-boss-stateless: --scene boss --tick 240 --method stateless --validate
+20261128T003619Z-a56smoke-cap-boss-stateless: done capture a56smoke-cap-boss-stateless.png validation-errors 0 -> results/android/20261128T003619Z-a56smoke-cap-boss-stateless
+gate ok: battery 100 %, thermal 0
+[07:36:41 WIB] capture a56smoke-cap-grid-compute: --scene grid --tick 240 --method compute --warm 60 --validate
+20261128T003641Z-a56smoke-cap-grid-compute: done capture a56smoke-cap-grid-compute.png validation-errors 0 -> results/android/20261128T003641Z-a56smoke-cap-grid-compute
+gate ok: battery 100 %, thermal 0
+[07:37:04 WIB] capture a56smoke-cap-boss-compute: --scene boss --tick 240 --method compute --warm 60 --validate
+20261128T003704Z-a56smoke-cap-boss-compute: done capture a56smoke-cap-boss-compute.png validation-errors 0 -> results/android/20261128T003704Z-a56smoke-cap-boss-compute
+gate ok: battery 100 %, thermal 0
+[07:37:26 WIB] capture a56smoke-cap-grid-cpu: --scene grid --tick 240 --method cpu --warm 60 --validate
+20261128T003726Z-a56smoke-cap-grid-cpu: done capture a56smoke-cap-grid-cpu.png validation-errors 0 -> results/android/20261128T003726Z-a56smoke-cap-grid-cpu
+gate ok: battery 100 %, thermal 0
+[07:37:49 WIB] capture a56smoke-cap-boss-cpu: --scene boss --tick 240 --method cpu --warm 60 --validate
+20261128T003749Z-a56smoke-cap-boss-cpu: done capture a56smoke-cap-boss-cpu.png validation-errors 0 -> results/android/20261128T003749Z-a56smoke-cap-boss-cpu
+gate ok: battery 100 %, thermal 0
+[07:38:12 WIB] capture a56smoke-fld-ring-d32: --field 8 --shape ring --scale 0.6 --dots-per-entity 32 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T003812Z-a56smoke-fld-ring-d32: done capture a56smoke-fld-ring-d32.png validation-errors 0 -> results/android/20261128T003812Z-a56smoke-fld-ring-d32
+gate ok: battery 100 %, thermal 0
+[07:38:34 WIB] capture a56smoke-fld-ring-d128: --field 8 --shape ring --scale 0.6 --dots-per-entity 128 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T003834Z-a56smoke-fld-ring-d128: done capture a56smoke-fld-ring-d128.png validation-errors 0 -> results/android/20261128T003834Z-a56smoke-fld-ring-d128
+gate ok: battery 100 %, thermal 0
+[07:38:57 WIB] capture a56smoke-fld-ring-d512: --field 8 --shape ring --scale 0.6 --dots-per-entity 512 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T003857Z-a56smoke-fld-ring-d512: done capture a56smoke-fld-ring-d512.png validation-errors 0 -> results/android/20261128T003857Z-a56smoke-fld-ring-d512
+gate ok: battery 100 %, thermal 0
+[07:39:21 WIB] capture a56smoke-fld-disc-d32: --field 8 --shape disc --scale 0.6 --dots-per-entity 32 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T003921Z-a56smoke-fld-disc-d32: done capture a56smoke-fld-disc-d32.png validation-errors 0 -> results/android/20261128T003921Z-a56smoke-fld-disc-d32
+gate ok: battery 100 %, thermal 0
+[07:39:44 WIB] capture a56smoke-fld-disc-d128: --field 8 --shape disc --scale 0.6 --dots-per-entity 128 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T003944Z-a56smoke-fld-disc-d128: done capture a56smoke-fld-disc-d128.png validation-errors 0 -> results/android/20261128T003944Z-a56smoke-fld-disc-d128
+gate ok: battery 100 %, thermal 0
+[07:40:05 WIB] capture a56smoke-fld-disc-d512: --field 8 --shape disc --scale 0.6 --dots-per-entity 512 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004005Z-a56smoke-fld-disc-d512: done capture a56smoke-fld-disc-d512.png validation-errors 0 -> results/android/20261128T004005Z-a56smoke-fld-disc-d512
+gate ok: battery 100 %, thermal 0
+[07:40:28 WIB] capture a56smoke-fld-tri-d32: --field 8 --shape tri --scale 0.6 --dots-per-entity 32 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004028Z-a56smoke-fld-tri-d32: done capture a56smoke-fld-tri-d32.png validation-errors 0 -> results/android/20261128T004028Z-a56smoke-fld-tri-d32
+gate ok: battery 100 %, thermal 0
+[07:40:51 WIB] capture a56smoke-fld-tri-d128: --field 8 --shape tri --scale 0.6 --dots-per-entity 128 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004051Z-a56smoke-fld-tri-d128: done capture a56smoke-fld-tri-d128.png validation-errors 0 -> results/android/20261128T004051Z-a56smoke-fld-tri-d128
+gate ok: battery 100 %, thermal 0
+[07:41:14 WIB] capture a56smoke-fld-tri-d512: --field 8 --shape tri --scale 0.6 --dots-per-entity 512 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004114Z-a56smoke-fld-tri-d512: done capture a56smoke-fld-tri-d512.png validation-errors 0 -> results/android/20261128T004114Z-a56smoke-fld-tri-d512
+gate ok: battery 100 %, thermal 0
+[07:41:36 WIB] capture a56smoke-fld-square-d32: --field 8 --shape square --scale 0.6 --dots-per-entity 32 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004136Z-a56smoke-fld-square-d32: done capture a56smoke-fld-square-d32.png validation-errors 0 -> results/android/20261128T004136Z-a56smoke-fld-square-d32
+gate ok: battery 100 %, thermal 0
+[07:41:59 WIB] capture a56smoke-fld-square-d128: --field 8 --shape square --scale 0.6 --dots-per-entity 128 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004159Z-a56smoke-fld-square-d128: done capture a56smoke-fld-square-d128.png validation-errors 0 -> results/android/20261128T004159Z-a56smoke-fld-square-d128
+gate ok: battery 100 %, thermal 0
+[07:42:21 WIB] capture a56smoke-fld-square-d512: --field 8 --shape square --scale 0.6 --dots-per-entity 512 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004221Z-a56smoke-fld-square-d512: done capture a56smoke-fld-square-d512.png validation-errors 0 -> results/android/20261128T004221Z-a56smoke-fld-square-d512
+gate ok: battery 100 %, thermal 0
+[07:42:44 WIB] capture a56smoke-fld-diamond-d32: --field 8 --shape diamond --scale 0.6 --dots-per-entity 32 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004244Z-a56smoke-fld-diamond-d32: done capture a56smoke-fld-diamond-d32.png validation-errors 0 -> results/android/20261128T004244Z-a56smoke-fld-diamond-d32
+gate ok: battery 100 %, thermal 0
+[07:43:07 WIB] capture a56smoke-fld-diamond-d128: --field 8 --shape diamond --scale 0.6 --dots-per-entity 128 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004307Z-a56smoke-fld-diamond-d128: done capture a56smoke-fld-diamond-d128.png validation-errors 0 -> results/android/20261128T004307Z-a56smoke-fld-diamond-d128
+gate ok: battery 100 %, thermal 0
+[07:43:29 WIB] capture a56smoke-fld-diamond-d512: --field 8 --shape diamond --scale 0.6 --dots-per-entity 512 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004329Z-a56smoke-fld-diamond-d512: done capture a56smoke-fld-diamond-d512.png validation-errors 0 -> results/android/20261128T004329Z-a56smoke-fld-diamond-d512
+gate ok: battery 100 %, thermal 0
+[07:43:52 WIB] capture a56smoke-fld-cross-d32: --field 8 --shape cross --scale 0.6 --dots-per-entity 32 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004352Z-a56smoke-fld-cross-d32: done capture a56smoke-fld-cross-d32.png validation-errors 0 -> results/android/20261128T004352Z-a56smoke-fld-cross-d32
+gate ok: battery 100 %, thermal 0
+[07:44:15 WIB] capture a56smoke-fld-cross-d128: --field 8 --shape cross --scale 0.6 --dots-per-entity 128 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004415Z-a56smoke-fld-cross-d128: done capture a56smoke-fld-cross-d128.png validation-errors 0 -> results/android/20261128T004415Z-a56smoke-fld-cross-d128
+gate ok: battery 100 %, thermal 0
+[07:44:39 WIB] capture a56smoke-fld-cross-d512: --field 8 --shape cross --scale 0.6 --dots-per-entity 512 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004439Z-a56smoke-fld-cross-d512: done capture a56smoke-fld-cross-d512.png validation-errors 0 -> results/android/20261128T004439Z-a56smoke-fld-cross-d512
+gate ok: battery 100 %, thermal 0
+[07:45:02 WIB] capture a56smoke-fld-dart-d32: --field 8 --shape dart --scale 0.6 --dots-per-entity 32 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004503Z-a56smoke-fld-dart-d32: done capture a56smoke-fld-dart-d32.png validation-errors 0 -> results/android/20261128T004503Z-a56smoke-fld-dart-d32
+gate ok: battery 100 %, thermal 0
+[07:45:25 WIB] capture a56smoke-fld-dart-d128: --field 8 --shape dart --scale 0.6 --dots-per-entity 128 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004525Z-a56smoke-fld-dart-d128: done capture a56smoke-fld-dart-d128.png validation-errors 0 -> results/android/20261128T004525Z-a56smoke-fld-dart-d128
+gate ok: battery 100 %, thermal 0
+[07:45:47 WIB] capture a56smoke-fld-dart-d512: --field 8 --shape dart --scale 0.6 --dots-per-entity 512 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004547Z-a56smoke-fld-dart-d512: done capture a56smoke-fld-dart-d512.png validation-errors 0 -> results/android/20261128T004547Z-a56smoke-fld-dart-d512
+gate ok: battery 100 %, thermal 0
+[07:46:10 WIB] capture a56smoke-fld-mandala-d32: --field 2 --shape mandala --scale 2.1 --dots-per-entity 32 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004610Z-a56smoke-fld-mandala-d32: done capture a56smoke-fld-mandala-d32.png validation-errors 0 -> results/android/20261128T004610Z-a56smoke-fld-mandala-d32
+gate ok: battery 100 %, thermal 0
+[07:46:33 WIB] capture a56smoke-fld-mandala-d128: --field 2 --shape mandala --scale 2.1 --dots-per-entity 128 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004633Z-a56smoke-fld-mandala-d128: done capture a56smoke-fld-mandala-d128.png validation-errors 0 -> results/android/20261128T004633Z-a56smoke-fld-mandala-d128
+gate ok: battery 100 %, thermal 0
+[07:46:56 WIB] capture a56smoke-fld-mandala-d512: --field 2 --shape mandala --scale 2.1 --dots-per-entity 512 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004656Z-a56smoke-fld-mandala-d512: done capture a56smoke-fld-mandala-d512.png validation-errors 0 -> results/android/20261128T004656Z-a56smoke-fld-mandala-d512
+gate ok: battery 100 %, thermal 0
+[07:47:19 WIB] capture a56smoke-fld-crab-d32: --field 2 --shape crab --scale 2.1 --dots-per-entity 32 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004719Z-a56smoke-fld-crab-d32: done capture a56smoke-fld-crab-d32.png validation-errors 0 -> results/android/20261128T004719Z-a56smoke-fld-crab-d32
+gate ok: battery 100 %, thermal 0
+[07:47:42 WIB] capture a56smoke-fld-crab-d128: --field 2 --shape crab --scale 2.1 --dots-per-entity 128 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004742Z-a56smoke-fld-crab-d128: done capture a56smoke-fld-crab-d128.png validation-errors 0 -> results/android/20261128T004742Z-a56smoke-fld-crab-d128
+gate ok: battery 100 %, thermal 0
+[07:48:04 WIB] capture a56smoke-fld-crab-d512: --field 2 --shape crab --scale 2.1 --dots-per-entity 512 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T004804Z-a56smoke-fld-crab-d512: done capture a56smoke-fld-crab-d512.png validation-errors 0 -> results/android/20261128T004804Z-a56smoke-fld-crab-d512
+[07:48:26 WIB] cap done: 33 planned launches, 0 not ok (failed, gated, skipped); stopped early: 0
+[07:48:28 WIB] series end (cap)

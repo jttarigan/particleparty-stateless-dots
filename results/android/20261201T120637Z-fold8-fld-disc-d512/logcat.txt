@@ -1,0 +1,18 @@
+--------- beginning of main
+12-01 19:06:39.916 15723 15744 D vulkan  : searching for layers in '/data/app/~~Q1tFn8EAQNephsFIpjMc_A==/com.josta.particleparty-6LOJbvkESOEk6KGdGf-Tsw==/lib/arm64'
+12-01 19:06:39.918 15723 15744 D vulkan  : added global layer 'VK_LAYER_KHRONOS_validation' from library '/data/app/~~Q1tFn8EAQNephsFIpjMc_A==/com.josta.particleparty-6LOJbvkESOEk6KGdGf-Tsw==/lib/arm64/libVkLayer_khronos_validation.so'
+12-01 19:06:39.919 15723 15744 D vulkan  : searching for layers in '/data/app/~~Q1tFn8EAQNephsFIpjMc_A==/com.josta.particleparty-6LOJbvkESOEk6KGdGf-Tsw==/base.apk!/lib/arm64-v8a'
+12-01 19:06:39.922 15723 15747 I ParticleParty: launch args: --capture 20261201T120637Z-fold8-fld-disc-d512/fold8-fld-disc-d512.png --field 8 --shape disc --scale 0.6 --dots-per-entity 512 --tick 240 --seed 1 --set dotSize=0.034 --validate 
+12-01 19:06:39.923 15723 15747 I ParticleParty: device samsung SM-F971B (soc SM8850) | Android 17 (API 37) CP2A.260605.016.F971BXXS2AZH7 | build 87d0220 20261201T1020Z
+12-01 19:06:39.925 15723 15747 I ParticleParty: lifecycle: RESUME during the run at 1476966271 ms
+12-01 19:06:39.926 15723 15748 I vulkan  : Loaded layer VK_LAYER_KHRONOS_validation
+12-01 19:06:39.955 15723 15747 I ParticleParty: lifecycle: GAINED_FOCUS during the run at 1476966301 ms
+12-01 19:06:40.141 15723 15748 I ParticleParty: capture fold8-fld-disc-d512.png
+12-01 19:06:40.141 15723 15748 I ParticleParty: core 0.1.0 device samsung SM-F971B (soc SM8850) os Android 17 (API 37) CP2A.260605.016.F971BXXS2AZH7
+12-01 19:06:40.141 15723 15748 I ParticleParty: seed 1 mode 0 tick 240 warm 0 method stateless simTime 4 size 1170x2532
+12-01 19:06:40.141 15723 15748 I ParticleParty: entities 9 dots 4097 stateHash b53bac7118ebf64f
+12-01 19:06:40.141 15723 15748 I ParticleParty: score 0 absorbed 0 ammo 80 motes 0 enemies 8 hp 1
+12-01 19:06:40.141 15723 15748 I ParticleParty: simMs 0.01 gpuMs 1.438
+12-01 19:06:40.141 15723 15748 I ParticleParty: gpu Adreno (TM) 840 driver Qualcomm Technologies Inc. Adreno Vulkan Driver Driver Build: 2e66171171, I1fac26e44e, 1777575019 Date: 05/01/26 Compiler Version: E031.50.19.27 Driver Branch:   vulkan 1.4.295 build 87d0220 20261201T1020Z
+12-01 19:06:40.141 15723 15748 I ParticleParty: knobs dotScale=1.0 dotSize=0.034 intensity=1.5 trailDt=0.03 trailScale=0.25 scatterRadius=8.0 assembleDuration=0.9 delaySpread=2.0 swirl=0.6 flowMul=1.0 deviation=0.35 helixMul=1.2 helixSpeedMul=1.0 hitRadius=0.4 hitPush=0.9 burstSpeed=4.0 deathSpread=0.8 deathDecay=2.8 deathLinger=2.0 wander=0.6 shotBias=0.5 hitDirMix=0.7 hitFlinch=0.15 hitFlash=1.5 stray=0.15 strayDist=0.8 absorbRange=2.6 absorbRate=8.0 destroyFraction=0.3 moteSpeed=11.0 hitKnock=6.0 moteLif
+12-01 19:06:40.156 15723 15747 I ParticleParty: exit 0

@@ -1,0 +1,19 @@
+[2026-10-25T00:19:48.364625+00:00] repeat 0: loadavg { 2.00 2.12 1.95 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001947Z-m5-e2-boss-cpu --entities 100 --shape mandala --tier 2 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 20000,80000 --label m5-e2-boss-cpu_r0
+bench m5-e2-boss-cpu_r0: 2 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.403 p95 0.538 ms  cpu 0.293  sim 0.000  wall 0.881 ms/frame  (4 passes)  thermal=nominal
+run   2/2 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.915 p95 1.119 ms  cpu 0.860  sim 0.001  wall 2.031 ms/frame  (2 passes)  thermal=nominal
+summary: results/bench/20261025T001947Z-m5-e2-boss-cpu/summary.csv
+[2026-10-25T00:19:51.677867+00:00] repeat 1: loadavg { 2.00 2.12 1.95 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001947Z-m5-e2-boss-cpu --entities 100 --shape mandala --tier 2 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 20000,80000 --label m5-e2-boss-cpu_r1
+bench m5-e2-boss-cpu_r1: 2 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.403 p95 0.515 ms  cpu 0.290  sim 0.000  wall 0.869 ms/frame  (4 passes)  thermal=nominal
+run   2/2 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.917 p95 1.119 ms  cpu 0.862  sim 0.001  wall 2.031 ms/frame  (2 passes)  thermal=nominal
+summary: results/bench/20261025T001947Z-m5-e2-boss-cpu/summary.csv
+[2026-10-25T00:19:54.978207+00:00] repeat 2: loadavg { 1.84 2.08 1.94 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001947Z-m5-e2-boss-cpu --entities 100 --shape mandala --tier 2 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 20000,80000 --label m5-e2-boss-cpu_r2
+bench m5-e2-boss-cpu_r2: 2 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.405 p95 0.534 ms  cpu 0.292  sim 0.000  wall 0.877 ms/frame  (4 passes)  thermal=nominal
+run   2/2 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.918 p95 1.123 ms  cpu 0.865  sim 0.001  wall 2.046 ms/frame  (2 passes)  thermal=nominal
+summary: results/bench/20261025T001947Z-m5-e2-boss-cpu/summary.csv
+done in 9.9 s

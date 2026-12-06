@@ -1,0 +1,8 @@
+[23:47:31 WIB] power: thermal=nominal battery=0.65 unplugged lowPower=0
+[23:47:31 WIB] SKIP: unplugged at battery 0.65 < 0.90
+[23:48:13 WIB] power: thermal=nominal battery=0.65 unplugged lowPower=0
+[23:53:06 WIB] power: thermal=nominal battery=0.65 unplugged lowPower=0
+[23:57:59 WIB] power: thermal=nominal battery=0.65 unplugged lowPower=0
+[00:02:51 WIB] power: thermal=nominal battery=0.65 unplugged lowPower=0
+[00:07:45 WIB] power: thermal=nominal battery=0.65 unplugged lowPower=0
+[00:12:38 WIB] power: thermal=nominal battery=0.65 unplugged lowPower=0

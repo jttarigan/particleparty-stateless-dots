@@ -1,0 +1,2 @@
+[2026-10-27T23:38:06.242828+00:00] xcrun devicectl device process launch --terminate-existing --device <udid-ipadpro3> com.josta.particleparty --game --log-seconds 60.0 --method stateless
+pull Documents/logs -> results/bench/20261027T233805Z-ippro3-e2-paced-stateless/logs: rc 0 

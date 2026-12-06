@@ -1,0 +1,25 @@
+[2026-10-31T17:49:42.649837+00:00] repeat 0: loadavg { 3.54 2.58 2.36 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261031T174942Z-m5-e1-entities --entities 40,100,400,1000 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 40000 --label m5-e1-entities_r0
+bench m5-e1-entities_r0: 4 runs, method stateless, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/4 stateless E=  41 d=1000 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.557 p95 0.573 ms  cpu 0.065  sim 0.001  wall 0.812 ms/frame  (5 passes)  thermal=fair
+run   2/4 stateless E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.598 p95 0.613 ms  cpu 0.065  sim 0.001  wall 0.857 ms/frame  (4 passes)  thermal=fair
+run   3/4 stateless E= 401 d= 100 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.632 p95 0.658 ms  cpu 0.063  sim 0.005  wall 0.887 ms/frame  (4 passes)  thermal=fair
+run   4/4 stateless E=1001 d=  40 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.672 p95 0.707 ms  cpu 0.059  sim 0.014  wall 0.934 ms/frame  (4 passes)  thermal=fair
+summary: results/bench/20261031T174942Z-m5-e1-entities/summary.csv
+[2026-10-31T17:49:49.130738+00:00] repeat 1: loadavg { 3.57 2.60 2.37 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261031T174942Z-m5-e1-entities --entities 40,100,400,1000 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 40000 --label m5-e1-entities_r1
+bench m5-e1-entities_r1: 4 runs, method stateless, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/4 stateless E=  41 d=1000 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.592 p95 0.605 ms  cpu 0.068  sim 0.001  wall 0.851 ms/frame  (4 passes)  thermal=fair
+run   2/4 stateless E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.611 p95 0.631 ms  cpu 0.067  sim 0.001  wall 0.868 ms/frame  (4 passes)  thermal=fair
+run   3/4 stateless E= 401 d= 100 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.632 p95 1.003 ms  cpu 0.066  sim 0.004  wall 0.984 ms/frame  (4 passes)  thermal=fair
+run   4/4 stateless E=1001 d=  40 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.657 p95 0.668 ms  cpu 0.061  sim 0.012  wall 0.943 ms/frame  (4 passes)  thermal=fair
+summary: results/bench/20261031T174942Z-m5-e1-entities/summary.csv
+[2026-10-31T17:49:55.554375+00:00] repeat 2: loadavg { 3.69 2.64 2.38 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261031T174942Z-m5-e1-entities --entities 40,100,400,1000 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 40000 --label m5-e1-entities_r2
+bench m5-e1-entities_r2: 4 runs, method stateless, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/4 stateless E=  41 d=1000 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.577 p95 0.590 ms  cpu 0.068  sim 0.001  wall 0.858 ms/frame  (4 passes)  thermal=fair
+run   2/4 stateless E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.587 p95 0.603 ms  cpu 0.068  sim 0.001  wall 0.870 ms/frame  (4 passes)  thermal=fair
+run   3/4 stateless E= 401 d= 100 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.624 p95 0.637 ms  cpu 0.066  sim 0.004  wall 0.907 ms/frame  (4 passes)  thermal=fair
+run   4/4 stateless E=1001 d=  40 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.656 p95 0.668 ms  cpu 0.061  sim 0.012  wall 0.943 ms/frame  (4 passes)  thermal=fair
+summary: results/bench/20261031T174942Z-m5-e1-entities/summary.csv
+done in 19.2 s

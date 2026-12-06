@@ -1,0 +1,19 @@
+[2026-10-25T00:17:55.843394+00:00] repeat 0: loadavg { 2.38 2.19 1.95 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001755Z-m5-e2-assemble-cpu --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 20000,80000 --label m5-e2-assemble-cpu_r0
+bench m5-e2-assemble-cpu_r0: 2 runs, method cpu, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.401 p95 0.622 ms  cpu 0.255  sim 0.000  wall 0.863 ms/frame  (8 passes)  thermal=nominal
+run   2/2 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.908 p95 1.152 ms  cpu 0.692  sim 0.001  wall 1.883 ms/frame  (4 passes)  thermal=nominal
+summary: results/bench/20261025T001755Z-m5-e2-assemble-cpu/summary.csv
+[2026-10-25T00:17:59.045377+00:00] repeat 1: loadavg { 2.19 2.15 1.94 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001755Z-m5-e2-assemble-cpu --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 20000,80000 --label m5-e2-assemble-cpu_r1
+bench m5-e2-assemble-cpu_r1: 2 runs, method cpu, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.398 p95 0.635 ms  cpu 0.253  sim 0.000  wall 0.860 ms/frame  (8 passes)  thermal=nominal
+run   2/2 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.906 p95 1.119 ms  cpu 0.691  sim 0.001  wall 1.868 ms/frame  (4 passes)  thermal=nominal
+summary: results/bench/20261025T001755Z-m5-e2-assemble-cpu/summary.csv
+[2026-10-25T00:18:02.235129+00:00] repeat 2: loadavg { 2.81 2.28 1.99 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001755Z-m5-e2-assemble-cpu --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 20000,80000 --label m5-e2-assemble-cpu_r2
+bench m5-e2-assemble-cpu_r2: 2 runs, method cpu, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.400 p95 0.634 ms  cpu 0.254  sim 0.000  wall 0.863 ms/frame  (8 passes)  thermal=nominal
+run   2/2 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.907 p95 1.129 ms  cpu 0.692  sim 0.001  wall 1.865 ms/frame  (4 passes)  thermal=nominal
+summary: results/bench/20261025T001755Z-m5-e2-assemble-cpu/summary.csv
+done in 9.6 s

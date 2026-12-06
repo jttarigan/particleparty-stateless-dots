@@ -1,0 +1,84 @@
+name: ParticleParty
+options:
+  bundleIdPrefix: com.josta.particleparty
+  deploymentTarget:
+    iOS: "17.0"
+    macOS: "14.0"
+  xcodeVersion: "27.1"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    SWIFT_STRICT_CONCURRENCY: minimal
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    CLANG_CXX_LANGUAGE_STANDARD: c++17
+    OTHER_CPLUSPLUSFLAGS: ["-ffp-contract=off"]
+    HEADER_SEARCH_PATHS: ["$(SRCROOT)/core/include", "$(SRCROOT)/apple/ParticleParty/Shaders"]
+    MTL_HEADER_SEARCH_PATHS: ["$(SRCROOT)/core/include", "$(SRCROOT)/apple/ParticleParty/Shaders"]
+    SWIFT_OBJC_BRIDGING_HEADER: apple/ParticleParty/Support/Bridging.h
+    CURRENT_PROJECT_VERSION: 1
+    MARKETING_VERSION: 0.1
+targets:
+  ParticleParty:
+    type: application
+    platform: iOS
+    sources:
+      - path: apple/ParticleParty
+        excludes: ["Support/**"]
+      - path: core/src
+      - path: core/include
+      - path: core/baselines
+        compilerFlags: "-O3"
+    info:
+      path: apple/ParticleParty/Support/Info-iOS.plist
+      properties:
+        CFBundleDisplayName: ParticleParty
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown]
+        UIRequiresFullScreen: true
+        UIStatusBarHidden: true
+        UIViewControllerBasedStatusBarAppearance: false
+        UILaunchScreen: {}
+        UIUserInterfaceStyle: Dark
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        ITSAppUsesNonExemptEncryption: false
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.josta.particleparty
+        TARGETED_DEVICE_FAMILY: "1,2"
+        PRODUCT_NAME: ParticleParty
+  ParticlePartyMac:
+    type: application
+    platform: macOS
+    sources:
+      - path: apple/ParticleParty
+        excludes: ["Support/**"]
+      - path: core/src
+      - path: core/include
+      - path: core/baselines
+        compilerFlags: "-O3"
+    info:
+      path: apple/ParticleParty/Support/Info-macOS.plist
+      properties:
+        CFBundleDisplayName: ParticleParty
+        NSHighResolutionCapable: true
+        LSApplicationCategoryType: public.app-category.games
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.josta.particleparty.mac
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual
+        DEVELOPMENT_TEAM: ""
+        PRODUCT_NAME: ParticleParty
+schemes:
+  ParticleParty:
+    build: { targets: { ParticleParty: all } }
+    run: { config: Debug }
+  ParticlePartyMac:
+    build: { targets: { ParticlePartyMac: all } }
+    run: { config: Debug }

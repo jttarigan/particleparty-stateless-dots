@@ -1,0 +1,2 @@
+[2026-10-31T17:27:59.571837+00:00] xcrun devicectl device process launch --terminate-existing --device <udid-iphone17promax> com.josta.particleparty --game --log-seconds 60.0 --method cpu
+pull Documents/logs -> results/bench/20261031T172757Z-ks-e2-paced-cpu/logs: rc 0 

@@ -1,0 +1,4 @@
+[2026-10-31T17:02:36.193446+00:00] xcrun devicectl device process launch --terminate-existing --device <udid-iphone17promax> com.josta.particleparty --bench ks-entities --entities 40,100,400,1000 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 40000 --label ks-entities_r0
+[2026-10-31T17:02:55.724681+00:00] xcrun devicectl device process launch --terminate-existing --device <udid-iphone17promax> com.josta.particleparty --bench ks-entities --entities 40,100,400,1000 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 40000 --label ks-entities_r1
+pull Documents/bench/ks-entities -> results/bench/20261031T170235Z-ks-entities: rc 0 
+pull Documents/logs -> results/bench/20261031T170235Z-ks-entities/logs: rc 0 

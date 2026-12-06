@@ -1,0 +1,35 @@
+Current System Capabilities are: CPU Graphics Audio Network 
+Current Power State: 4
+Graphics/Displays:
+
+    Apple M5:
+
+      Chipset Model: Apple M5
+      Type: GPU
+      Bus: Built-In
+      Total Number of Cores: 10
+      Vendor: Apple (0x106b)
+      Metal Support: Metal 4
+      Displays:
+        Color LCD:
+          Display Type: Built-in Liquid Retina Display
+          Resolution: 2880 x 1864 Retina
+          Main Display: Yes
+          Mirror: Off
+          Online: Yes
+          Automatically Adjust Brightness: Yes
+          Connection Type: Internal
+
+ 0:42  up 19:35, 4 users, load averages: 1.52 1.74 2.21
+      "CurrentCapacity" = 80
+      "InstantAmperage" = 0
+
+PID    COMMAND    %CPU
+62086  tail       0.0 
+62085  top        0.0 
+62069  caffeinate 0.0 
+62068  zsh        0.0 
+62066  zsh        0.0 
+62042  caffeinate 0.0 
+62034  caffeinate 0.0 
+62025  caffeinate 0.0 

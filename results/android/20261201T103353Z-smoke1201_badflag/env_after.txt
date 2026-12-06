@@ -1,0 +1,113 @@
+# 2026-12-01T10:34:06Z serial adb-<serial> (2)._adb-tls-connect._tcp
+ro.product.manufacturer=Xiaomi
+ro.product.model=2311DRK48G
+ro.product.marketname=POCO X6 Pro 5G
+ro.soc.model=MT6897
+ro.build.fingerprint=POCO/duchamp_global/duchamp:16/BP2A.250605.031.A3/OS3.0.302.0.WNLIDXM:user/release-keys
+ro.build.version.release=16
+ro.build.version.sdk=36
+## battery
+Current Battery Service state:
+  AC powered: false
+  USB powered: false
+  Wireless powered: false
+  Dock powered: false
+  Max charging current: 0
+ Time when the latest updated value of the Max charging current was sent via battery changed broadcast: +13s231ms
+  Max charging voltage: 0
+  Charge counter: 2838000
+  status: 3
+  health: 2
+  present: true
+  level: 80
+  scale: 100
+  voltage: 4065
+ Time when the latest updated value of the voltage was sent via battery changed broadcast: +2d5h44m7s428ms
+ The last voltage value sent via the battery changed broadcast: 4065
+  temperature: 333
+  technology: Li-poly
+  Charging state: 0
+  Charging policy: 0
+  Capacity level: 4
+MiuiBatteryService first usage time:
+  mSetBatteryUsageTimeCount=0
+  mNtpTime=-1
+  mParseNtpTime=
+## thermal
+IsStatusOverride: false
+ThermalEventListeners:
+	callbacks: 4
+	killed: false
+	broadcasts count: -1
+ThermalStatusListeners:
+	callbacks: 14
+	killed: false
+	broadcasts count: -1
+Thermal Status: 0
+Cached temperatures:
+	Temperature{mValue=86.661, mType=0, mName=CPU, mStatus=3}
+	Temperature{mValue=86.661, mType=1, mName=GPU, mStatus=3}
+	Temperature{mValue=86.661, mType=9, mName=NPU, mStatus=3}
+	Temperature{mValue=86.661, mType=13, mName=SOC, mStatus=3}
+	Temperature{mValue=86.661, mType=10, mName=TPU, mStatus=3}
+	Temperature{mValue=48.628, mType=3, mName=SKIN, mStatus=0}
+	Temperature{mValue=39.0, mType=2, mName=BATTERY, mStatus=0}
+	Temperature{mValue=44.385, mType=5, mName=POWER_AMPLIFIER, mStatus=0}
+HAL Ready: true
+HAL connection:
+	ThermalHAL AIDL 3  connected: yes
+Current temperatures from HAL:
+	Temperature{mValue=41.441, mType=0, mName=CPU, mStatus=0}
+	Temperature{mValue=41.441, mType=1, mName=GPU, mStatus=0}
+## power
+  mWakefulness=Awake
+  mIsPowered=false
+  mBatteryLevel=80
+  mStayOn=false
+  mBatteryLevelLow=false
+  mHoldingDisplaySuspendBlocker=true
+  mScreenOffTimeoutSetting=600000
+  mStayOnWhilePluggedInSetting=15
+  mIsPowered=false
+  mBatteryLevel=80
+## display
+  mMinimumBrightnessCurve=[(0.0, 0.0), (2000.0, 50.0), (4000.0, 90.0)]
+  DisplayDeviceInfo{"Built-in Screen": uniqueId="local:4627039422300187648", 1220 x 2712, modeId 3, renderFrameRate 120.00001, hasArrSupport false, frameRateCategoryRate FrameRateCategoryRate {normal=60.0, high=90.0}, supportedRefreshRates [60.0, 30.000002, 120.00001, 90.0], defaultModeId 3, userPreferredModeId -1, supportedModes [{id=1, width=1220, height=2712, fps=60.0, vsync=60.0, synthetic=false, alternativeRefreshRates=[30.000002, 90.0, 120.00001], supportedHdrTypes=[1, 2, 3, 4]}, {id=2, width=1220, height=2712, fps=30.000002, vsync=30.000002, synthetic=false, alternativeRefreshRates=[60.0, 90.0, 120.00001], supportedHdrTypes=[1, 2, 3, 4]}, {id=3, width=1220, height=2712, fps=120.00001, vsync=120.00001, synthetic=false, alternativeRefreshRates=[30.000002, 60.0, 90.0], supportedHdrTypes=[1, 2, 3, 4]}, {id=4, width=1220, height=2712, fps=90.0, vsync=90.0, synthetic=false, alternativeRefreshRates=[30.000002, 60.0, 120.00001], supportedHdrTypes=[1, 2, 3, 4]}], colorMode 0, supportedColorModes [0, 7, 9], hdrCapabilities HdrCapabilities{mSupportedHdrTypes=[1, 2, 3, 4], mMaxLuminance=500.0, mMaxAverageLuminance=500.0, mMinLuminance=0.0}, isForceSdr false, allmSupported false, gameContentTypeSupported false, density 480, 445.614 x 445.614 dpi, appVsyncOff 1199999, presDeadline 14800000, cutout DisplayCutout{insets=Rect(0, 120 - 0, 0) waterfall=Insets{left=0, top=0, right=0, bottom=0} boundingRect={Bounds=[Rect(0, 0 - 0, 0), Rect(571, 0 - 649, 120), Rect(0, 0 - 0, 0), Rect(0, 0 - 0, 0)]} cutoutPathParserInfo={CutoutPathParserInfo{displayWidth=1220 displayHeight=2712 physicalDisplayWidth=1220 physicalDisplayHeight=2712 density={3.0} cutoutSpec={M 0,0 H -39 V 120 H 39 V 0 H 0 Z} rotation={0} scale={1.0} physicalPixelDisplaySizeRatio={1.0}}} sideOverrides={}}, touch INTERNAL, rotation 0, type INTERNAL, address {port=0, model=0x40368bd6e7ee6c}, deviceProductInfo DeviceProductInfo{name=MTKDEV, manufacturerPnpId=MTK, productId=35638, modelYear=null, manufactureDate=ManufactureDate{week=42, year=2021}, connectionToSinkType=1}, state ON, committedState ON, frameRateOverride , brightnessMinimum 8.54597E-4, brightnessMaximum 1.0, brightnessDefault 0.07496032, brightnessDim 8.54597E-4, hdrSdrRatio 1.0, roundedCorners RoundedCorners{[RoundedCorner{position=TopLeft, radius=106, center=Point(106, 106)}, RoundedCorner{position=TopRight, radius=106, center=Point(1114, 106)}, RoundedCorner{position=BottomRight, radius=106, center=Point(1114, 2606)}, RoundedCorner{position=BottomLeft, radius=106, center=Point(106, 2606)}]}, FLAG_ALLOWED_TO_BE_DEFAULT_DISPLAY, FLAG_ROTATES_WITH_CONTENT, FLAG_SECURE, FLAG_SUPPORTS_PROTECTED_BUFFERS, FLAG_TRUSTED, installOrientation 0, displayShape DisplayShape{ spec=1406003047 displayWidth=1220 displayHeight=2712 physicalPixelDisplaySizeRatio=1.0 rotation=0 offsetX=0 offsetY=0 scale=1.0}}
+    mBrightnessState=0.11414653
+    mActiveSfDisplayMode=DisplayMode{id=2, width=1220, height=2712, xDpi=445.614, yDpi=445.614, peakRefreshRate=120.00001, vsyncRate=120.00001, appVsyncOffsetNanos=1199999, presentationDeadlineNanos=14800000, supportedHdrTypes=[2, 3, 4, 1], group=0}
+    mActiveRenderFrameRate=120.00001
+    mBacklight=[8.54597E-4, 0.499938, 1.0], mNits=[2.0, 500.0, 1200.0], mRawBacklight=[8.54597E-4, 0.499938, 1.0], mRawNits=[2.0, 500.0, 1200.0], mInterpolationType=0mBrightness=[8.54597E-4, 0.499938, 1.0]
+    mBrightnessToBacklightSpline=MonotoneCubicSpline{[(8.54597E-4, 8.54597E-4: 1.0), (0.499938, 0.499938: 1.0), (1.0, 1.0: 1.0)]}, mBacklightToBrightnessSpline=MonotoneCubicSpline{[(8.54597E-4, 8.54597E-4: 1.0), (0.499938, 0.499938: 1.0), (1.0, 1.0: 1.0)]}, mNitsToBacklightSpline=LinearSpline{[(2.0, 8.54597E-4: 0.0010021755), (500.0, 0.499938: 7.143743E-4), (1200.0, 1.0)]}, mBacklightMinimum=8.54597E-4, mBacklightMaximum=1.0, mBrightnessDefault=0.07496032, mBrightnessDim=8.54597E-4, mQuirks=null
+    mBrightnessRampFastDecrease=0.3010011, mBrightnessRampFastIncrease=0.3010011, mBrightnessRampSlowDecrease=0.24081309, mBrightnessRampSlowIncrease=0.24081309, mBrightnessRampSlowDecreaseIdle=0.24081309, mBrightnessRampSlowIncreaseIdle=0.24081309, mBrightnessRampDecreaseMaxMillis=0, mBrightnessRampIncreaseMaxMillis=0, mBrightnessRampDecreaseMaxIdleMillis=0, mBrightnessRampIncreaseMaxIdleMillis=0
+## settings
+system screen_off_timeout=600000
+global stay_on_while_plugged_in=15
+system screen_brightness=59
+system screen_brightness_mode=0
+global low_power=0
+## game
+com.josta.particleparty interventions: 
+ No intervention found for package com.josta.particleparty
+## app
+    versionName=0.1.0
+    lastUpdateTime=2026-12-01 17:33:24
+    pkgFlags=[ DEBUGGABLE ALLOW_CLEAR_USER_DATA ALLOW_BACKUP ]
+apk_md5=ac7e8eac7ae04fcee825197db5b1e347
+## top
+Tasks: 1007 total,   1 running, 1006 sleeping,   0 stopped,   0 zombie
+  Mem:    11323M total,    11062M used,      260M free,        6M buffers
+ Swap:    12287M total,     4809M used,     7478M free,     4018M cached
+800%cpu  93%user   0%nice  96%sys 571%idle   0%iow  36%irq   4%sirq   0%host
+  PID USER         PR  NI VIRT  RES  SHR S[%CPU] %MEM     TIME+ ARGS
+11943 u0_a352       4 -16  48G 762M 274M S 64.2   6.7 121:31.19 com.instagram.barcelona
+ 1811 system       18  -2  24G 528M 397M S 28.5   4.6 142:22.15 system_server
+ 1059 mediacodec   20   0  11G  13M  10M S 28.5   0.1  14:18.78 android.hardware.media.c2@1.2-mediatek-64b
+31061 u0_a286      10 -10  55G 236M 185M S 17.8   2.0 210:09.93 com.utorrent.client
+  732 root         -2   0    0    0    0 S 14.2   0.0   7:12.12 [vdec_ipi_recv]
+21700 shell        20   0  10G 6.1M 4.7M R 10.7   0.0   0:00.05 top -b -n 1 -m 12
+ 2716 radio        20   0  17G  83M  64M S  7.1   0.7   8:10.56 com.android.phone
+ 1535 mediacodec   20   0  11G  19M  17M S  7.1   0.1   4:13.17 media.swcodec oid.media.swcodec/bin/mediaswcodec
+ 6649 system       20   0  16G  85M  61M S  3.5   0.7   4:49.22 com.miui.powerkeeper
+ 3259 root         20   0  10G 2.4M 2.1M S  3.5   0.0   0:26.08 iptables-restore --noflush -w -v
+ 1628 system       20   0  11G 6.4M 6.3M S  3.5   0.0  26:32.58 vendor.xiaomi.sensor.citsensorservice.aidl
+ 1152 audioserver  20   0  12G  25M  22M S  3.5   0.2   3:39.08 audioserver

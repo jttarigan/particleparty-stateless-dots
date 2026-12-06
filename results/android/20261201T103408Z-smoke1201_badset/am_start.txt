@@ -1,0 +1,7 @@
+Stopping: com.josta.particleparty
+Starting: Intent { cmp=com.josta.particleparty/android.app.NativeActivity (has extras) }
+Status: ok
+LaunchState: UNKNOWN (0)
+Activity: com.josta.particleparty/android.app.NativeActivity
+WaitTime: 315
+Complete

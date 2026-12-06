@@ -1,0 +1,1 @@
+done capture a56smoke_grid_stateless.png validation-errors 0

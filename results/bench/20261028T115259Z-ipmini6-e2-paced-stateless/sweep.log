@@ -1,0 +1,2 @@
+[2026-10-28T11:52:59.414114+00:00] xcrun devicectl device process launch --terminate-existing --device <udid-ipadmini6> com.josta.particleparty --game --log-seconds 60.0 --method stateless
+pull Documents/logs -> results/bench/20261028T115259Z-ipmini6-e2-paced-stateless/logs: rc 0 

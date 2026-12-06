@@ -1,0 +1,1 @@
+done capture a56smoke-cap-boss-cpu.png validation-errors 0

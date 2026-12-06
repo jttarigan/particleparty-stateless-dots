@@ -1,0 +1,34 @@
+runner nice 5 (Mac side; the timings are taken on the phone)
+[21:57:09 WIB] series a56ck cpuck2 on serial-<redacted>, deadline 2026-12-01 22:38 WIB (1796139480)
+apk dir: android/build
+apk: want ParticleParty.apk 4ce285eb7db0506072a50496f4f24f51, installed 4ce285eb7db0506072a50496f4f24f51
+screen: stay_on_while_plugged_in=15 screen_off_timeout=600000 ms
+gate ok: battery 100 %, thermal 0
+[21:57:11 WIB] bench a56ck-cpuck-map1-r0: --method cpu --threads 1 --dots 2000,10000,40000,102400 --bloom 1 --repeat 1 --shuffle 501 --cooldown-ms 2000
+20261201T145711Z-a56ck-cpuck-map1-r0: done 4 -> results/android/20261201T145711Z-a56ck-cpuck-map1-r0
+gate ok: battery 100 %, thermal 0
+[22:00:10 WIB] bench a56ck-cpuck-heapall1-r0: --method cpu --threads 1 --set cpuHeap=2 --dots 2000,10000,40000,102400 --bloom 1 --repeat 1 --shuffle 501 --cooldown-ms 2000
+20261201T150010Z-a56ck-cpuck-heapall1-r0: done 4 -> results/android/20261201T150010Z-a56ck-cpuck-heapall1-r0
+gate ok: battery 100 %, thermal 0
+[22:01:20 WIB] bench a56ck-cpuck-heapall8-r0: --method cpu --set cpuHeap=2 --dots 2000,10000,40000,102400 --bloom 1 --repeat 1 --shuffle 501 --cooldown-ms 2000
+20261201T150120Z-a56ck-cpuck-heapall8-r0: done 4 -> results/android/20261201T150120Z-a56ck-cpuck-heapall8-r0
+gate ok: battery 100 %, thermal 0
+[22:02:30 WIB] bench a56ck-cpuck-heapall1-r1: --method cpu --threads 1 --set cpuHeap=2 --dots 2000,10000,40000,102400 --bloom 1 --repeat 1 --shuffle 502 --cooldown-ms 2000
+20261201T150230Z-a56ck-cpuck-heapall1-r1: done 4 -> results/android/20261201T150230Z-a56ck-cpuck-heapall1-r1
+gate ok: battery 100 %, thermal 0
+[22:03:46 WIB] bench a56ck-cpuck-heapall8-r1: --method cpu --set cpuHeap=2 --dots 2000,10000,40000,102400 --bloom 1 --repeat 1 --shuffle 502 --cooldown-ms 2000
+20261201T150346Z-a56ck-cpuck-heapall8-r1: done 4 -> results/android/20261201T150346Z-a56ck-cpuck-heapall8-r1
+gate ok: battery 100 %, thermal 0
+[22:04:56 WIB] bench a56ck-cpuck-map1-r1: --method cpu --threads 1 --dots 2000,10000,40000,102400 --bloom 1 --repeat 1 --shuffle 502 --cooldown-ms 2000
+20261201T150456Z-a56ck-cpuck-map1-r1: done 4 -> results/android/20261201T150456Z-a56ck-cpuck-map1-r1
+gate ok: battery 100 %, thermal 0
+[22:07:54 WIB] bench a56ck-cpuck-heapall8-r2: --method cpu --set cpuHeap=2 --dots 2000,10000,40000,102400 --bloom 1 --repeat 1 --shuffle 503 --cooldown-ms 2000
+20261201T150754Z-a56ck-cpuck-heapall8-r2: done 4 -> results/android/20261201T150754Z-a56ck-cpuck-heapall8-r2
+gate ok: battery 100 %, thermal 0
+[22:09:03 WIB] bench a56ck-cpuck-map1-r2: --method cpu --threads 1 --dots 2000,10000,40000,102400 --bloom 1 --repeat 1 --shuffle 503 --cooldown-ms 2000
+20261201T150903Z-a56ck-cpuck-map1-r2: done 4 -> results/android/20261201T150903Z-a56ck-cpuck-map1-r2
+gate ok: battery 100 %, thermal 0
+[22:12:07 WIB] bench a56ck-cpuck-heapall1-r2: --method cpu --threads 1 --set cpuHeap=2 --dots 2000,10000,40000,102400 --bloom 1 --repeat 1 --shuffle 503 --cooldown-ms 2000
+20261201T151207Z-a56ck-cpuck-heapall1-r2: done 4 -> results/android/20261201T151207Z-a56ck-cpuck-heapall1-r2
+[22:13:21 WIB] cpuck2 done: 9 planned launches, 0 not ok (failed, gated, skipped); stopped early: 0
+[22:13:22 WIB] series end (cpuck2)

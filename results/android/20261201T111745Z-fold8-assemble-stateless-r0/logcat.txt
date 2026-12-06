@@ -1,0 +1,12 @@
+--------- beginning of main
+12-01 18:17:48.102 11079 11098 D vulkan  : searching for layers in '/data/app/~~CEjBd7GK_yPyvRdeN5eqkQ==/com.josta.particleparty-hg_WyX1gJA2BP5DI9U18aw==/lib/arm64'
+12-01 18:17:48.102 11079 11098 D vulkan  : searching for layers in '/data/app/~~CEjBd7GK_yPyvRdeN5eqkQ==/com.josta.particleparty-hg_WyX1gJA2BP5DI9U18aw==/base.apk!/lib/arm64-v8a'
+12-01 18:17:48.109 11079 11102 I ParticleParty: launch args: --bench 20261201T111745Z-fold8-assemble-stateless-r0 --label fold8-assemble-stateless-r0 --method stateless --phase assemble --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000 
+12-01 18:17:48.109 11079 11102 I ParticleParty: device samsung SM-F971B (soc SM8850) | Android 17 (API 37) CP2A.260605.016.F971BXXS2AZH7 | build 87d0220 20261201T1020Z
+12-01 18:17:48.114 11079 11102 I ParticleParty: lifecycle: RESUME during the run at 1474034460 ms
+12-01 18:17:48.176 11079 11102 I ParticleParty: lifecycle: GAINED_FOCUS during the run at 1474034522 ms
+12-01 18:17:48.262 11079 11103 I ParticleParty: bench fold8-assemble-stateless-r0: 2 runs, method stateless, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device samsung SM-F971B (soc SM8850), gpu Adreno (TM) 840, driver Qualcomm Technologies Inc. Adreno Vulkan Driver Driver Build: 2e66171171, I1fac26e44e, 1777575019 Date: 05/01/26 Compiler Version: E031.50.19.27 Driver Branch:  
+12-01 18:17:52.058 11079 11103 I ParticleParty: run   1/2 (#1) stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 2.041 p95 4.831 ms  cpu 0.108  sim 0.003  wall 2.839 ms/frame  (3 passes)  thermal=none battery=1.00 charging lowPower=0 headroom=0.700 tempC=33.5
+12-01 18:17:55.825 11079 11103 I ParticleParty: run   2/2 (#0) stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 3.529 p95 3.746 ms  cpu 0.107  sim 0.003  wall 4.192 ms/frame  (2 passes)  thermal=none battery=1.00 charging lowPower=0 headroom=0.700 tempC=33.5
+12-01 18:17:55.826 11079 11103 I ParticleParty: summary: /storage/emulated/0/Android/data/com.josta.particleparty/files/bench/20261201T111745Z-fold8-assemble-stateless-r0/summary.csv
+12-01 18:17:55.884 11079 11102 I ParticleParty: exit 0

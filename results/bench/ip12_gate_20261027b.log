@@ -1,0 +1,3 @@
+[23:44:18 WIB] gate check
+[23:44:46 WIB] power: thermal=nominal battery=0.65 unplugged lowPower=0
+SKIP: battery 0.65 < 0.90

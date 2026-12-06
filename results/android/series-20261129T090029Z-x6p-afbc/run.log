@@ -1,0 +1,223 @@
+runner nice 0 (Mac side; the timings are taken on the phone)
+[16:00:29 WIB] series x6p afbc on serial-<redacted>, deadline 2026-11-29 17:02 WIB (1795946546)
+apk dir: android/build-diag
+apk: want ParticleParty-validation.apk 48bd08c952e2591d727a8b9af36053e5, installed 48bd08c952e2591d727a8b9af36053e5
+screen: stay_on_while_plugged_in=15 screen_off_timeout=600000 ms
+gate ok: battery 100 %, thermal 0
+[16:00:30 WIB] capture x6p-fld-diamond-d32-orig-r0: --shape diamond --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T090030Z-x6p-fld-diamond-d32-orig-r0: done capture x6p-fld-diamond-d32-orig-r0.png validation-errors 0 -> results/android/20261129T090030Z-x6p-fld-diamond-d32-orig-r0
+gate ok: battery 100 %, thermal 0
+[16:01:00 WIB] capture x6p-fld-diamond-d32-nocomp-r0: --shape diamond --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T090100Z-x6p-fld-diamond-d32-nocomp-r0: done capture x6p-fld-diamond-d32-nocomp-r0.png validation-errors 0 -> results/android/20261129T090100Z-x6p-fld-diamond-d32-nocomp-r0
+gate ok: battery 100 %, thermal 0
+[16:01:30 WIB] capture x6p-fld-diamond-d32-comp-r0: --shape diamond --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression default
+20261129T090130Z-x6p-fld-diamond-d32-comp-r0: done capture x6p-fld-diamond-d32-comp-r0.png validation-errors 0 -> results/android/20261129T090130Z-x6p-fld-diamond-d32-comp-r0
+gate ok: battery 100 %, thermal 0
+[16:02:01 WIB] capture x6p-fld-diamond-d32-sync-r0: --shape diamond --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --sync-validate
+20261129T090201Z-x6p-fld-diamond-d32-sync-r0: done capture x6p-fld-diamond-d32-sync-r0.png validation-errors 0 -> results/android/20261129T090201Z-x6p-fld-diamond-d32-sync-r0
+gate ok: battery 100 %, thermal 0
+[16:02:31 WIB] capture x6p-fld-diamond-d128-nocomp-r0: --shape diamond --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T090231Z-x6p-fld-diamond-d128-nocomp-r0: done capture x6p-fld-diamond-d128-nocomp-r0.png validation-errors 0 -> results/android/20261129T090231Z-x6p-fld-diamond-d128-nocomp-r0
+gate ok: battery 100 %, thermal 0
+[16:03:01 WIB] capture x6p-fld-diamond-d128-orig-r0: --shape diamond --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T090301Z-x6p-fld-diamond-d128-orig-r0: done capture x6p-fld-diamond-d128-orig-r0.png validation-errors 0 -> results/android/20261129T090301Z-x6p-fld-diamond-d128-orig-r0
+gate ok: battery 100 %, thermal 0
+[16:03:31 WIB] capture x6p-fld-diamond-d128-comp-r0: --shape diamond --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression default
+20261129T090331Z-x6p-fld-diamond-d128-comp-r0: done capture x6p-fld-diamond-d128-comp-r0.png validation-errors 0 -> results/android/20261129T090331Z-x6p-fld-diamond-d128-comp-r0
+gate ok: battery 100 %, thermal 0
+[16:04:01 WIB] capture x6p-fld-diamond-d128-sync-r0: --shape diamond --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --sync-validate
+20261129T090401Z-x6p-fld-diamond-d128-sync-r0: done capture x6p-fld-diamond-d128-sync-r0.png validation-errors 0 -> results/android/20261129T090401Z-x6p-fld-diamond-d128-sync-r0
+gate ok: battery 100 %, thermal 0
+[16:04:32 WIB] capture x6p-fld-diamond-d512-orig-r0: --shape diamond --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T090432Z-x6p-fld-diamond-d512-orig-r0: done capture x6p-fld-diamond-d512-orig-r0.png validation-errors 0 -> results/android/20261129T090432Z-x6p-fld-diamond-d512-orig-r0
+gate ok: battery 100 %, thermal 0
+[16:05:02 WIB] capture x6p-fld-diamond-d512-nocomp-r0: --shape diamond --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T090502Z-x6p-fld-diamond-d512-nocomp-r0: done capture x6p-fld-diamond-d512-nocomp-r0.png validation-errors 0 -> results/android/20261129T090502Z-x6p-fld-diamond-d512-nocomp-r0
+gate ok: battery 100 %, thermal 0
+[16:05:32 WIB] capture x6p-fld-diamond-d512-comp-r0: --shape diamond --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression default
+20261129T090532Z-x6p-fld-diamond-d512-comp-r0: done capture x6p-fld-diamond-d512-comp-r0.png validation-errors 0 -> results/android/20261129T090532Z-x6p-fld-diamond-d512-comp-r0
+gate ok: battery 100 %, thermal 0
+[16:06:03 WIB] capture x6p-fld-diamond-d512-sync-r0: --shape diamond --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --sync-validate
+20261129T090603Z-x6p-fld-diamond-d512-sync-r0: done capture x6p-fld-diamond-d512-sync-r0.png validation-errors 0 -> results/android/20261129T090603Z-x6p-fld-diamond-d512-sync-r0
+gate ok: battery 100 %, thermal 0
+[16:06:33 WIB] capture x6p-fld-cross-d32-nocomp-r0: --shape cross --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T090633Z-x6p-fld-cross-d32-nocomp-r0: done capture x6p-fld-cross-d32-nocomp-r0.png validation-errors 0 -> results/android/20261129T090633Z-x6p-fld-cross-d32-nocomp-r0
+gate ok: battery 100 %, thermal 0
+[16:07:03 WIB] capture x6p-fld-cross-d32-orig-r0: --shape cross --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T090703Z-x6p-fld-cross-d32-orig-r0: done capture x6p-fld-cross-d32-orig-r0.png validation-errors 0 -> results/android/20261129T090703Z-x6p-fld-cross-d32-orig-r0
+gate ok: battery 100 %, thermal 0
+[16:07:33 WIB] capture x6p-fld-cross-d32-comp-r0: --shape cross --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression default
+20261129T090733Z-x6p-fld-cross-d32-comp-r0: done capture x6p-fld-cross-d32-comp-r0.png validation-errors 0 -> results/android/20261129T090733Z-x6p-fld-cross-d32-comp-r0
+gate ok: battery 100 %, thermal 0
+[16:08:04 WIB] capture x6p-fld-cross-d32-sync-r0: --shape cross --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --sync-validate
+20261129T090804Z-x6p-fld-cross-d32-sync-r0: done capture x6p-fld-cross-d32-sync-r0.png validation-errors 0 -> results/android/20261129T090804Z-x6p-fld-cross-d32-sync-r0
+gate ok: battery 100 %, thermal 0
+[16:08:34 WIB] capture x6p-fld-cross-d128-orig-r0: --shape cross --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T090834Z-x6p-fld-cross-d128-orig-r0: done capture x6p-fld-cross-d128-orig-r0.png validation-errors 0 -> results/android/20261129T090834Z-x6p-fld-cross-d128-orig-r0
+gate ok: battery 100 %, thermal 0
+[16:09:04 WIB] capture x6p-fld-cross-d128-nocomp-r0: --shape cross --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T090904Z-x6p-fld-cross-d128-nocomp-r0: done capture x6p-fld-cross-d128-nocomp-r0.png validation-errors 0 -> results/android/20261129T090904Z-x6p-fld-cross-d128-nocomp-r0
+gate ok: battery 100 %, thermal 0
+[16:09:37 WIB] capture x6p-fld-cross-d128-comp-r0: --shape cross --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression default
+20261129T090937Z-x6p-fld-cross-d128-comp-r0: done capture x6p-fld-cross-d128-comp-r0.png validation-errors 0 -> results/android/20261129T090937Z-x6p-fld-cross-d128-comp-r0
+gate ok: battery 100 %, thermal 0
+[16:10:08 WIB] capture x6p-fld-cross-d128-sync-r0: --shape cross --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --sync-validate
+20261129T091008Z-x6p-fld-cross-d128-sync-r0: done capture x6p-fld-cross-d128-sync-r0.png validation-errors 0 -> results/android/20261129T091008Z-x6p-fld-cross-d128-sync-r0
+gate ok: battery 100 %, thermal 0
+[16:10:38 WIB] capture x6p-fld-cross-d512-nocomp-r0: --shape cross --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T091038Z-x6p-fld-cross-d512-nocomp-r0: done capture x6p-fld-cross-d512-nocomp-r0.png validation-errors 0 -> results/android/20261129T091038Z-x6p-fld-cross-d512-nocomp-r0
+gate ok: battery 100 %, thermal 0
+[16:11:08 WIB] capture x6p-fld-cross-d512-orig-r0: --shape cross --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T091108Z-x6p-fld-cross-d512-orig-r0: done capture x6p-fld-cross-d512-orig-r0.png validation-errors 0 -> results/android/20261129T091108Z-x6p-fld-cross-d512-orig-r0
+gate ok: battery 100 %, thermal 0
+[16:11:38 WIB] capture x6p-fld-cross-d512-comp-r0: --shape cross --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression default
+20261129T091138Z-x6p-fld-cross-d512-comp-r0: done capture x6p-fld-cross-d512-comp-r0.png validation-errors 0 -> results/android/20261129T091138Z-x6p-fld-cross-d512-comp-r0
+gate ok: battery 100 %, thermal 0
+[16:12:09 WIB] capture x6p-fld-cross-d512-sync-r0: --shape cross --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --sync-validate
+20261129T091209Z-x6p-fld-cross-d512-sync-r0: done capture x6p-fld-cross-d512-sync-r0.png validation-errors 0 -> results/android/20261129T091209Z-x6p-fld-cross-d512-sync-r0
+gate ok: battery 100 %, thermal 0
+[16:12:39 WIB] capture x6p-fld-dart-d32-orig-r0: --shape dart --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T091239Z-x6p-fld-dart-d32-orig-r0: done capture x6p-fld-dart-d32-orig-r0.png validation-errors 0 -> results/android/20261129T091239Z-x6p-fld-dart-d32-orig-r0
+gate ok: battery 100 %, thermal 0
+[16:13:10 WIB] capture x6p-fld-dart-d32-nocomp-r0: --shape dart --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T091310Z-x6p-fld-dart-d32-nocomp-r0: done capture x6p-fld-dart-d32-nocomp-r0.png validation-errors 0 -> results/android/20261129T091310Z-x6p-fld-dart-d32-nocomp-r0
+gate ok: battery 100 %, thermal 0
+[16:13:40 WIB] capture x6p-fld-dart-d32-comp-r0: --shape dart --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression default
+20261129T091340Z-x6p-fld-dart-d32-comp-r0: done capture x6p-fld-dart-d32-comp-r0.png validation-errors 0 -> results/android/20261129T091340Z-x6p-fld-dart-d32-comp-r0
+gate ok: battery 100 %, thermal 0
+[16:14:11 WIB] capture x6p-fld-dart-d32-sync-r0: --shape dart --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --sync-validate
+20261129T091411Z-x6p-fld-dart-d32-sync-r0: done capture x6p-fld-dart-d32-sync-r0.png validation-errors 0 -> results/android/20261129T091411Z-x6p-fld-dart-d32-sync-r0
+gate ok: battery 100 %, thermal 0
+[16:14:42 WIB] capture x6p-fld-dart-d128-nocomp-r0: --shape dart --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T091442Z-x6p-fld-dart-d128-nocomp-r0: done capture x6p-fld-dart-d128-nocomp-r0.png validation-errors 0 -> results/android/20261129T091442Z-x6p-fld-dart-d128-nocomp-r0
+gate ok: battery 100 %, thermal 0
+[16:15:12 WIB] capture x6p-fld-dart-d128-orig-r0: --shape dart --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T091512Z-x6p-fld-dart-d128-orig-r0: done capture x6p-fld-dart-d128-orig-r0.png validation-errors 0 -> results/android/20261129T091512Z-x6p-fld-dart-d128-orig-r0
+gate ok: battery 100 %, thermal 0
+[16:15:43 WIB] capture x6p-fld-dart-d128-comp-r0: --shape dart --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression default
+20261129T091543Z-x6p-fld-dart-d128-comp-r0: done capture x6p-fld-dart-d128-comp-r0.png validation-errors 0 -> results/android/20261129T091543Z-x6p-fld-dart-d128-comp-r0
+gate ok: battery 100 %, thermal 0
+[16:16:15 WIB] capture x6p-fld-dart-d128-sync-r0: --shape dart --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --sync-validate
+20261129T091615Z-x6p-fld-dart-d128-sync-r0: done capture x6p-fld-dart-d128-sync-r0.png validation-errors 0 -> results/android/20261129T091615Z-x6p-fld-dart-d128-sync-r0
+gate ok: battery 100 %, thermal 0
+[16:16:44 WIB] capture x6p-fld-dart-d512-orig-r0: --shape dart --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T091644Z-x6p-fld-dart-d512-orig-r0: done capture x6p-fld-dart-d512-orig-r0.png validation-errors 0 -> results/android/20261129T091644Z-x6p-fld-dart-d512-orig-r0
+gate ok: battery 100 %, thermal 0
+[16:17:16 WIB] capture x6p-fld-dart-d512-nocomp-r0: --shape dart --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T091716Z-x6p-fld-dart-d512-nocomp-r0: done capture x6p-fld-dart-d512-nocomp-r0.png validation-errors 0 -> results/android/20261129T091716Z-x6p-fld-dart-d512-nocomp-r0
+gate ok: battery 100 %, thermal 0
+[16:17:47 WIB] capture x6p-fld-dart-d512-comp-r0: --shape dart --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression default
+20261129T091747Z-x6p-fld-dart-d512-comp-r0: done capture x6p-fld-dart-d512-comp-r0.png validation-errors 0 -> results/android/20261129T091747Z-x6p-fld-dart-d512-comp-r0
+gate ok: battery 100 %, thermal 0
+[16:18:17 WIB] capture x6p-fld-dart-d512-sync-r0: --shape dart --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --sync-validate
+20261129T091817Z-x6p-fld-dart-d512-sync-r0: done capture x6p-fld-dart-d512-sync-r0.png validation-errors 0 -> results/android/20261129T091817Z-x6p-fld-dart-d512-sync-r0
+gate ok: battery 100 %, thermal 0
+[16:18:48 WIB] capture x6p-fld-diamond-d32-nocomp-r1: --shape diamond --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T091848Z-x6p-fld-diamond-d32-nocomp-r1: done capture x6p-fld-diamond-d32-nocomp-r1.png validation-errors 0 -> results/android/20261129T091848Z-x6p-fld-diamond-d32-nocomp-r1
+gate ok: battery 100 %, thermal 0
+[16:19:18 WIB] capture x6p-fld-diamond-d32-orig-r1: --shape diamond --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T091918Z-x6p-fld-diamond-d32-orig-r1: done capture x6p-fld-diamond-d32-orig-r1.png validation-errors 0 -> results/android/20261129T091918Z-x6p-fld-diamond-d32-orig-r1
+gate ok: battery 100 %, thermal 0
+[16:19:49 WIB] capture x6p-fld-diamond-d128-orig-r1: --shape diamond --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T091949Z-x6p-fld-diamond-d128-orig-r1: done capture x6p-fld-diamond-d128-orig-r1.png validation-errors 0 -> results/android/20261129T091949Z-x6p-fld-diamond-d128-orig-r1
+gate ok: battery 100 %, thermal 0
+[16:20:20 WIB] capture x6p-fld-diamond-d128-nocomp-r1: --shape diamond --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T092020Z-x6p-fld-diamond-d128-nocomp-r1: done capture x6p-fld-diamond-d128-nocomp-r1.png validation-errors 0 -> results/android/20261129T092020Z-x6p-fld-diamond-d128-nocomp-r1
+gate ok: battery 100 %, thermal 0
+[16:20:49 WIB] capture x6p-fld-diamond-d512-nocomp-r1: --shape diamond --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T092049Z-x6p-fld-diamond-d512-nocomp-r1: done capture x6p-fld-diamond-d512-nocomp-r1.png validation-errors 0 -> results/android/20261129T092049Z-x6p-fld-diamond-d512-nocomp-r1
+gate ok: battery 100 %, thermal 0
+[16:21:20 WIB] capture x6p-fld-diamond-d512-orig-r1: --shape diamond --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T092120Z-x6p-fld-diamond-d512-orig-r1: done capture x6p-fld-diamond-d512-orig-r1.png validation-errors 0 -> results/android/20261129T092120Z-x6p-fld-diamond-d512-orig-r1
+gate ok: battery 100 %, thermal 0
+[16:21:50 WIB] capture x6p-fld-cross-d32-orig-r1: --shape cross --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T092150Z-x6p-fld-cross-d32-orig-r1: done capture x6p-fld-cross-d32-orig-r1.png validation-errors 0 -> results/android/20261129T092150Z-x6p-fld-cross-d32-orig-r1
+gate ok: battery 100 %, thermal 0
+[16:22:20 WIB] capture x6p-fld-cross-d32-nocomp-r1: --shape cross --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T092220Z-x6p-fld-cross-d32-nocomp-r1: done capture x6p-fld-cross-d32-nocomp-r1.png validation-errors 0 -> results/android/20261129T092220Z-x6p-fld-cross-d32-nocomp-r1
+gate ok: battery 100 %, thermal 0
+[16:22:51 WIB] capture x6p-fld-cross-d128-nocomp-r1: --shape cross --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T092251Z-x6p-fld-cross-d128-nocomp-r1: done capture x6p-fld-cross-d128-nocomp-r1.png validation-errors 0 -> results/android/20261129T092251Z-x6p-fld-cross-d128-nocomp-r1
+gate ok: battery 100 %, thermal 0
+[16:23:22 WIB] capture x6p-fld-cross-d128-orig-r1: --shape cross --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T092322Z-x6p-fld-cross-d128-orig-r1: done capture x6p-fld-cross-d128-orig-r1.png validation-errors 0 -> results/android/20261129T092322Z-x6p-fld-cross-d128-orig-r1
+gate ok: battery 100 %, thermal 0
+[16:23:52 WIB] capture x6p-fld-cross-d512-orig-r1: --shape cross --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T092352Z-x6p-fld-cross-d512-orig-r1: done capture x6p-fld-cross-d512-orig-r1.png validation-errors 0 -> results/android/20261129T092352Z-x6p-fld-cross-d512-orig-r1
+gate ok: battery 100 %, thermal 0
+[16:24:22 WIB] capture x6p-fld-cross-d512-nocomp-r1: --shape cross --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T092422Z-x6p-fld-cross-d512-nocomp-r1: done capture x6p-fld-cross-d512-nocomp-r1.png validation-errors 0 -> results/android/20261129T092422Z-x6p-fld-cross-d512-nocomp-r1
+gate ok: battery 100 %, thermal 0
+[16:24:53 WIB] capture x6p-fld-dart-d32-nocomp-r1: --shape dart --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T092453Z-x6p-fld-dart-d32-nocomp-r1: done capture x6p-fld-dart-d32-nocomp-r1.png validation-errors 0 -> results/android/20261129T092453Z-x6p-fld-dart-d32-nocomp-r1
+gate ok: battery 100 %, thermal 0
+[16:25:23 WIB] capture x6p-fld-dart-d32-orig-r1: --shape dart --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T092523Z-x6p-fld-dart-d32-orig-r1: done capture x6p-fld-dart-d32-orig-r1.png validation-errors 0 -> results/android/20261129T092523Z-x6p-fld-dart-d32-orig-r1
+gate ok: battery 100 %, thermal 0
+[16:25:53 WIB] capture x6p-fld-dart-d128-orig-r1: --shape dart --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T092553Z-x6p-fld-dart-d128-orig-r1: done capture x6p-fld-dart-d128-orig-r1.png validation-errors 0 -> results/android/20261129T092553Z-x6p-fld-dart-d128-orig-r1
+gate ok: battery 100 %, thermal 0
+[16:26:23 WIB] capture x6p-fld-dart-d128-nocomp-r1: --shape dart --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T092623Z-x6p-fld-dart-d128-nocomp-r1: done capture x6p-fld-dart-d128-nocomp-r1.png validation-errors 0 -> results/android/20261129T092623Z-x6p-fld-dart-d128-nocomp-r1
+gate ok: battery 100 %, thermal 0
+[16:26:54 WIB] capture x6p-fld-dart-d512-nocomp-r1: --shape dart --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T092654Z-x6p-fld-dart-d512-nocomp-r1: done capture x6p-fld-dart-d512-nocomp-r1.png validation-errors 0 -> results/android/20261129T092654Z-x6p-fld-dart-d512-nocomp-r1
+gate ok: battery 100 %, thermal 0
+[16:27:25 WIB] capture x6p-fld-dart-d512-orig-r1: --shape dart --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T092725Z-x6p-fld-dart-d512-orig-r1: done capture x6p-fld-dart-d512-orig-r1.png validation-errors 0 -> results/android/20261129T092725Z-x6p-fld-dart-d512-orig-r1
+gate ok: battery 100 %, thermal 0
+[16:27:55 WIB] capture x6p-fld-diamond-d32-orig-r2: --shape diamond --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T092755Z-x6p-fld-diamond-d32-orig-r2: done capture x6p-fld-diamond-d32-orig-r2.png validation-errors 0 -> results/android/20261129T092755Z-x6p-fld-diamond-d32-orig-r2
+gate ok: battery 100 %, thermal 0
+[16:28:26 WIB] capture x6p-fld-diamond-d32-nocomp-r2: --shape diamond --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T092826Z-x6p-fld-diamond-d32-nocomp-r2: done capture x6p-fld-diamond-d32-nocomp-r2.png validation-errors 0 -> results/android/20261129T092826Z-x6p-fld-diamond-d32-nocomp-r2
+gate ok: battery 100 %, thermal 0
+[16:29:00 WIB] capture x6p-fld-diamond-d128-nocomp-r2: --shape diamond --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T092900Z-x6p-fld-diamond-d128-nocomp-r2: done capture x6p-fld-diamond-d128-nocomp-r2.png validation-errors 0 -> results/android/20261129T092900Z-x6p-fld-diamond-d128-nocomp-r2
+gate ok: battery 100 %, thermal 0
+[16:29:30 WIB] capture x6p-fld-diamond-d128-orig-r2: --shape diamond --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T092930Z-x6p-fld-diamond-d128-orig-r2: done capture x6p-fld-diamond-d128-orig-r2.png validation-errors 0 -> results/android/20261129T092930Z-x6p-fld-diamond-d128-orig-r2
+gate ok: battery 100 %, thermal 0
+[16:30:00 WIB] capture x6p-fld-diamond-d512-orig-r2: --shape diamond --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T093000Z-x6p-fld-diamond-d512-orig-r2: done capture x6p-fld-diamond-d512-orig-r2.png validation-errors 0 -> results/android/20261129T093000Z-x6p-fld-diamond-d512-orig-r2
+gate ok: battery 100 %, thermal 0
+[16:30:30 WIB] capture x6p-fld-diamond-d512-nocomp-r2: --shape diamond --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T093030Z-x6p-fld-diamond-d512-nocomp-r2: done capture x6p-fld-diamond-d512-nocomp-r2.png validation-errors 0 -> results/android/20261129T093030Z-x6p-fld-diamond-d512-nocomp-r2
+gate ok: battery 100 %, thermal 0
+[16:31:00 WIB] capture x6p-fld-cross-d32-nocomp-r2: --shape cross --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T093100Z-x6p-fld-cross-d32-nocomp-r2: done capture x6p-fld-cross-d32-nocomp-r2.png validation-errors 0 -> results/android/20261129T093100Z-x6p-fld-cross-d32-nocomp-r2
+gate ok: battery 100 %, thermal 0
+[16:31:30 WIB] capture x6p-fld-cross-d32-orig-r2: --shape cross --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T093130Z-x6p-fld-cross-d32-orig-r2: done capture x6p-fld-cross-d32-orig-r2.png validation-errors 0 -> results/android/20261129T093130Z-x6p-fld-cross-d32-orig-r2
+gate ok: battery 100 %, thermal 0
+[16:32:00 WIB] capture x6p-fld-cross-d128-orig-r2: --shape cross --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T093200Z-x6p-fld-cross-d128-orig-r2: done capture x6p-fld-cross-d128-orig-r2.png validation-errors 0 -> results/android/20261129T093200Z-x6p-fld-cross-d128-orig-r2
+gate ok: battery 100 %, thermal 0
+[16:32:31 WIB] capture x6p-fld-cross-d128-nocomp-r2: --shape cross --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T093231Z-x6p-fld-cross-d128-nocomp-r2: done capture x6p-fld-cross-d128-nocomp-r2.png validation-errors 0 -> results/android/20261129T093231Z-x6p-fld-cross-d128-nocomp-r2
+gate ok: battery 100 %, thermal 0
+[16:33:01 WIB] capture x6p-fld-cross-d512-nocomp-r2: --shape cross --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T093301Z-x6p-fld-cross-d512-nocomp-r2: done capture x6p-fld-cross-d512-nocomp-r2.png validation-errors 0 -> results/android/20261129T093301Z-x6p-fld-cross-d512-nocomp-r2
+gate ok: battery 100 %, thermal 0
+[16:33:32 WIB] capture x6p-fld-cross-d512-orig-r2: --shape cross --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T093332Z-x6p-fld-cross-d512-orig-r2: done capture x6p-fld-cross-d512-orig-r2.png validation-errors 0 -> results/android/20261129T093332Z-x6p-fld-cross-d512-orig-r2
+gate ok: battery 100 %, thermal 0
+[16:34:05 WIB] capture x6p-fld-dart-d32-orig-r2: --shape dart --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T093405Z-x6p-fld-dart-d32-orig-r2: done capture x6p-fld-dart-d32-orig-r2.png validation-errors 0 -> results/android/20261129T093405Z-x6p-fld-dart-d32-orig-r2
+gate ok: battery 100 %, thermal 0
+[16:34:35 WIB] capture x6p-fld-dart-d32-nocomp-r2: --shape dart --dots-per-entity 32 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T093435Z-x6p-fld-dart-d32-nocomp-r2: done capture x6p-fld-dart-d32-nocomp-r2.png validation-errors 0 -> results/android/20261129T093435Z-x6p-fld-dart-d32-nocomp-r2
+gate ok: battery 100 %, thermal 0
+[16:35:05 WIB] capture x6p-fld-dart-d128-nocomp-r2: --shape dart --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T093505Z-x6p-fld-dart-d128-nocomp-r2: done capture x6p-fld-dart-d128-nocomp-r2.png validation-errors 0 -> results/android/20261129T093505Z-x6p-fld-dart-d128-nocomp-r2
+gate ok: battery 100 %, thermal 0
+[16:35:35 WIB] capture x6p-fld-dart-d128-orig-r2: --shape dart --dots-per-entity 128 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T093535Z-x6p-fld-dart-d128-orig-r2: done capture x6p-fld-dart-d128-orig-r2.png validation-errors 0 -> results/android/20261129T093535Z-x6p-fld-dart-d128-orig-r2
+gate ok: battery 100 %, thermal 0
+[16:36:05 WIB] capture x6p-fld-dart-d512-orig-r2: --shape dart --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261129T093605Z-x6p-fld-dart-d512-orig-r2: done capture x6p-fld-dart-d512-orig-r2.png validation-errors 0 -> results/android/20261129T093605Z-x6p-fld-dart-d512-orig-r2
+gate ok: battery 100 %, thermal 0
+[16:36:35 WIB] capture x6p-fld-dart-d512-nocomp-r2: --shape dart --dots-per-entity 512 --field 8 --scale 0.6 --tick 240 --seed 1 --set dotSize=0.034 --validate --compression off
+20261129T093635Z-x6p-fld-dart-d512-nocomp-r2: done capture x6p-fld-dart-d512-nocomp-r2.png validation-errors 0 -> results/android/20261129T093635Z-x6p-fld-dart-d512-nocomp-r2
+[16:37:04 WIB] afbc done: 72 planned launches, 0 not ok (failed, gated, skipped); stopped early: 0
+[16:37:05 WIB] series end (afbc)

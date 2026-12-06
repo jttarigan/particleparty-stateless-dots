@@ -1,0 +1,1 @@
+done capture x6p-fld-ring-d32.png validation-errors 0

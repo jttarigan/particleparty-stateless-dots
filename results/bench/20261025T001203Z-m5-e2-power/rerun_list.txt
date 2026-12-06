@@ -1,0 +1,4 @@
+--label m5-e2-assemble-stateless --method stateless --phase assemble --dots 20000,80000
+--label m5-e2-boss-cpu --method cpu --shape mandala --tier 2 --dots 20000,80000
+--label m5-e2-death-stateless --method stateless --phase death --dots 20000,80000
+--label m5-e2-flow-cpu1 --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0

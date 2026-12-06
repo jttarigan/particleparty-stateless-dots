@@ -1,0 +1,576 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		121E60F38336619BD51775BF /* dots_cpu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CFD4A07B0A170F986132964C /* dots_cpu.cpp */; settings = {COMPILER_FLAGS = "-O3"; }; };
+		13DC85347E4347D22DB6AEE5 /* Capture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AF57CBE6FCC3955523F176 /* Capture.swift */; };
+		1F61D17EFA7F7C6B52451672 /* dots_cpu.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CFD4A07B0A170F986132964C /* dots_cpu.cpp */; settings = {COMPILER_FLAGS = "-O3"; }; };
+		2217523B4FBDD1DBEC88890C /* pp_core.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 3DBC97CD1FEC2943C333EB4C /* pp_core.cpp */; };
+		236D062987377B953B36D873 /* GameController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F46D6F0119623A752E66127 /* GameController.swift */; };
+		2986259AF1B6C4229F4A65B8 /* world.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CCD688333C413F0BD1DBA240 /* world.cpp */; };
+		3CAB85B3137C07E23C9A2359 /* Knobs.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3752321192117687DF9815D /* Knobs.swift */; };
+		3D82B20CB0DFBF4AE7D6EAFE /* SandboxPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DD74FB384B2EBAC62287507 /* SandboxPanel.swift */; };
+		411E6228180A4A1D59C997CF /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BF8836026E020590991907B /* GameView.swift */; };
+		569A0E6882D3C3D2AE3FBA9E /* Capture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15AF57CBE6FCC3955523F176 /* Capture.swift */; };
+		6B50C6C85DC939D4744931F4 /* world.cpp in Sources */ = {isa = PBXBuildFile; fileRef = CCD688333C413F0BD1DBA240 /* world.cpp */; };
+		711F4394D80A83E77007CB9B /* DotPool.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8111DE977B28B03849F03D2A /* DotPool.swift */; };
+		74F3DBCD18F4D1040ED8BA85 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE7DC0BCA732EA265C3898CD /* App.swift */; };
+		799D23ADCFCB6F8F1840CA89 /* shapes.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 975A9FCDC0C2149F4EB087FF /* shapes.cpp */; };
+		7F4D1BF2D4AA32E4C0BD0BB3 /* FrameLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC4BF94D7D7C1ADC264C68B1 /* FrameLog.swift */; };
+		8599EE2391A524A261BA1C6A /* Bench.swift in Sources */ = {isa = PBXBuildFile; fileRef = 572F8F23F5BF7A6A4B99CA19 /* Bench.swift */; };
+		8716B77A3362F88F9C46C926 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE7DC0BCA732EA265C3898CD /* App.swift */; };
+		8AA21CB21D483DBAB8788D06 /* shapes.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 975A9FCDC0C2149F4EB087FF /* shapes.cpp */; };
+		96BAC737D04E5CB1BA317803 /* pp_core.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 3DBC97CD1FEC2943C333EB4C /* pp_core.cpp */; };
+		A9BF644F3ADDF0E337A556A6 /* FrameLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC4BF94D7D7C1ADC264C68B1 /* FrameLog.swift */; };
+		ACBF6180383F15BAF992DCE1 /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BF8836026E020590991907B /* GameView.swift */; };
+		AEE641512087BD828678E714 /* Knobs.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3752321192117687DF9815D /* Knobs.swift */; };
+		B2DBAB9DD12C87AB19868586 /* Renderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD2C00D0211607804D65554A /* Renderer.swift */; };
+		B47E018FDEAE2F822060BF7E /* GameController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F46D6F0119623A752E66127 /* GameController.swift */; };
+		B67739646ECD7A5FBC0BD591 /* Dots.metal in Sources */ = {isa = PBXBuildFile; fileRef = A81758BFC030D901510533AF /* Dots.metal */; };
+		B983E9CAF7ED3154E7EE6713 /* Renderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD2C00D0211607804D65554A /* Renderer.swift */; };
+		C24EF9036A7174A4B2DB7B9B /* Dots.metal in Sources */ = {isa = PBXBuildFile; fileRef = A81758BFC030D901510533AF /* Dots.metal */; };
+		C73D1C6C856FCB2EE6692017 /* Game.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EC8339461FBBCE515873923 /* Game.swift */; };
+		C9B0BFB86BE078BC3580A06D /* Game.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EC8339461FBBCE515873923 /* Game.swift */; };
+		CEEA94A72E25747720F09A44 /* DotPool.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8111DE977B28B03849F03D2A /* DotPool.swift */; };
+		CFF5F657511949AC42A33477 /* Bench.swift in Sources */ = {isa = PBXBuildFile; fileRef = 572F8F23F5BF7A6A4B99CA19 /* Bench.swift */; };
+		F6059F3B9FE0301FD8E77930 /* SandboxPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DD74FB384B2EBAC62287507 /* SandboxPanel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		020D9F3105ED8D4E9F5A053D /* rng.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = rng.h; sourceTree = "<group>"; };
+		059FE70A053CA7A30152969E /* detmath.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = detmath.h; sourceTree = "<group>"; };
+		0BF8836026E020590991907B /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		0DD74FB384B2EBAC62287507 /* SandboxPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SandboxPanel.swift; sourceTree = "<group>"; };
+		15A3781D9AADF03EE43B4A36 /* ShaderTypes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ShaderTypes.h; sourceTree = "<group>"; };
+		15AF57CBE6FCC3955523F176 /* Capture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Capture.swift; sourceTree = "<group>"; };
+		2F46D6F0119623A752E66127 /* GameController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameController.swift; sourceTree = "<group>"; };
+		3000A4C0AF759E6DA39633D0 /* ParticleParty.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ParticleParty.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3CEE6F10ED7825F026CAFD50 /* shapes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = shapes.h; sourceTree = "<group>"; };
+		3DBC97CD1FEC2943C333EB4C /* pp_core.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = pp_core.cpp; sourceTree = "<group>"; };
+		572F8F23F5BF7A6A4B99CA19 /* Bench.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bench.swift; sourceTree = "<group>"; };
+		5D194E0D6DFDEDA88BABFEEE /* pp_types.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = pp_types.h; sourceTree = "<group>"; };
+		5EC8339461FBBCE515873923 /* Game.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Game.swift; sourceTree = "<group>"; };
+		61B4F227F0A7860F76544709 /* pp_render.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = pp_render.h; sourceTree = "<group>"; };
+		6A7F839FCCDE13224016198A /* pp_dotmath.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = pp_dotmath.h; sourceTree = "<group>"; };
+		704309CF613909EABD931941 /* world.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = world.h; sourceTree = "<group>"; };
+		8111DE977B28B03849F03D2A /* DotPool.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DotPool.swift; sourceTree = "<group>"; };
+		975A9FCDC0C2149F4EB087FF /* shapes.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = shapes.cpp; sourceTree = "<group>"; };
+		A0348AA388FB5FC07DD9DD46 /* pp_core.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = pp_core.h; sourceTree = "<group>"; };
+		A81758BFC030D901510533AF /* Dots.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Dots.metal; sourceTree = "<group>"; };
+		AD2C00D0211607804D65554A /* Renderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Renderer.swift; sourceTree = "<group>"; };
+		C4CA3E4687017EBB2C868C73 /* pp_dots.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = pp_dots.h; sourceTree = "<group>"; };
+		CCD688333C413F0BD1DBA240 /* world.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = world.cpp; sourceTree = "<group>"; };
+		CFD4A07B0A170F986132964C /* dots_cpu.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = dots_cpu.cpp; sourceTree = "<group>"; };
+		DE7DC0BCA732EA265C3898CD /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		E3752321192117687DF9815D /* Knobs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Knobs.swift; sourceTree = "<group>"; };
+		FC4BF94D7D7C1ADC264C68B1 /* FrameLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrameLog.swift; sourceTree = "<group>"; };
+		FDDBCB9A5DAA3DC09F43E7B6 /* ParticlePartyMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ParticlePartyMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		076EAF670CEE9396A25ACEF7 /* apple */ = {
+			isa = PBXGroup;
+			children = (
+				A616DF9AB3D7713C0894AC57 /* ParticleParty */,
+			);
+			path = apple;
+			sourceTree = "<group>";
+		};
+		2C70AC4239061015361EF3CA /* include */ = {
+			isa = PBXGroup;
+			children = (
+				8C4A95032B558415A48C7C40 /* pp */,
+			);
+			path = include;
+			sourceTree = "<group>";
+		};
+		3A5138BABAEEF2F7473CEE3C /* Shaders */ = {
+			isa = PBXGroup;
+			children = (
+				A81758BFC030D901510533AF /* Dots.metal */,
+				15A3781D9AADF03EE43B4A36 /* ShaderTypes.h */,
+			);
+			path = Shaders;
+			sourceTree = "<group>";
+		};
+		542488F487C32B107723CC29 /* baselines */ = {
+			isa = PBXGroup;
+			children = (
+				CFD4A07B0A170F986132964C /* dots_cpu.cpp */,
+			);
+			path = baselines;
+			sourceTree = "<group>";
+		};
+		66A898599079FDFECE0AEB0F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3000A4C0AF759E6DA39633D0 /* ParticleParty.app */,
+				FDDBCB9A5DAA3DC09F43E7B6 /* ParticlePartyMac.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6EC050D753A23352B53686EE = {
+			isa = PBXGroup;
+			children = (
+				076EAF670CEE9396A25ACEF7 /* apple */,
+				7255C608DC8BEDE1667466D3 /* core */,
+				66A898599079FDFECE0AEB0F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7255C608DC8BEDE1667466D3 /* core */ = {
+			isa = PBXGroup;
+			children = (
+				542488F487C32B107723CC29 /* baselines */,
+				2C70AC4239061015361EF3CA /* include */,
+				AEA2944B86A5B5926CA4B1C5 /* src */,
+			);
+			path = core;
+			sourceTree = "<group>";
+		};
+		8C4A95032B558415A48C7C40 /* pp */ = {
+			isa = PBXGroup;
+			children = (
+				A0348AA388FB5FC07DD9DD46 /* pp_core.h */,
+				6A7F839FCCDE13224016198A /* pp_dotmath.h */,
+				C4CA3E4687017EBB2C868C73 /* pp_dots.h */,
+				61B4F227F0A7860F76544709 /* pp_render.h */,
+				5D194E0D6DFDEDA88BABFEEE /* pp_types.h */,
+			);
+			path = pp;
+			sourceTree = "<group>";
+		};
+		8CCBDB362F83C41D97402CCE /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				DE7DC0BCA732EA265C3898CD /* App.swift */,
+				572F8F23F5BF7A6A4B99CA19 /* Bench.swift */,
+				15AF57CBE6FCC3955523F176 /* Capture.swift */,
+				8111DE977B28B03849F03D2A /* DotPool.swift */,
+				FC4BF94D7D7C1ADC264C68B1 /* FrameLog.swift */,
+				5EC8339461FBBCE515873923 /* Game.swift */,
+				2F46D6F0119623A752E66127 /* GameController.swift */,
+				0BF8836026E020590991907B /* GameView.swift */,
+				E3752321192117687DF9815D /* Knobs.swift */,
+				AD2C00D0211607804D65554A /* Renderer.swift */,
+				0DD74FB384B2EBAC62287507 /* SandboxPanel.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		A616DF9AB3D7713C0894AC57 /* ParticleParty */ = {
+			isa = PBXGroup;
+			children = (
+				3A5138BABAEEF2F7473CEE3C /* Shaders */,
+				8CCBDB362F83C41D97402CCE /* Sources */,
+			);
+			path = ParticleParty;
+			sourceTree = "<group>";
+		};
+		AEA2944B86A5B5926CA4B1C5 /* src */ = {
+			isa = PBXGroup;
+			children = (
+				059FE70A053CA7A30152969E /* detmath.h */,
+				3DBC97CD1FEC2943C333EB4C /* pp_core.cpp */,
+				020D9F3105ED8D4E9F5A053D /* rng.h */,
+				975A9FCDC0C2149F4EB087FF /* shapes.cpp */,
+				3CEE6F10ED7825F026CAFD50 /* shapes.h */,
+				CCD688333C413F0BD1DBA240 /* world.cpp */,
+				704309CF613909EABD931941 /* world.h */,
+			);
+			path = src;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		707F190FBECBBED47E028350 /* ParticleParty */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7B4E353669D4F8BE15421F19 /* Build configuration list for PBXNativeTarget "ParticleParty" */;
+			buildPhases = (
+				066EC3A9F684653F8D32C6C3 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ParticleParty;
+			packageProductDependencies = (
+			);
+			productName = ParticleParty;
+			productReference = 3000A4C0AF759E6DA39633D0 /* ParticleParty.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D951A7631D0B270EE4114B2F /* ParticlePartyMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 739F83332CFC0AA359A50C44 /* Build configuration list for PBXNativeTarget "ParticlePartyMac" */;
+			buildPhases = (
+				BFC637EA073D650AEE2CF89B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ParticlePartyMac;
+			packageProductDependencies = (
+			);
+			productName = ParticlePartyMac;
+			productReference = FDDBCB9A5DAA3DC09F43E7B6 /* ParticlePartyMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A8477C8E2CF75C74B59B53CC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2710;
+				TargetAttributes = {
+					707F190FBECBBED47E028350 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					D951A7631D0B270EE4114B2F = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 3BC9542264192E83A5F98188 /* Build configuration list for PBXProject "ParticleParty" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6EC050D753A23352B53686EE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 66A898599079FDFECE0AEB0F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				707F190FBECBBED47E028350 /* ParticleParty */,
+				D951A7631D0B270EE4114B2F /* ParticlePartyMac */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		066EC3A9F684653F8D32C6C3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74F3DBCD18F4D1040ED8BA85 /* App.swift in Sources */,
+				8599EE2391A524A261BA1C6A /* Bench.swift in Sources */,
+				13DC85347E4347D22DB6AEE5 /* Capture.swift in Sources */,
+				711F4394D80A83E77007CB9B /* DotPool.swift in Sources */,
+				C24EF9036A7174A4B2DB7B9B /* Dots.metal in Sources */,
+				A9BF644F3ADDF0E337A556A6 /* FrameLog.swift in Sources */,
+				C73D1C6C856FCB2EE6692017 /* Game.swift in Sources */,
+				B47E018FDEAE2F822060BF7E /* GameController.swift in Sources */,
+				411E6228180A4A1D59C997CF /* GameView.swift in Sources */,
+				AEE641512087BD828678E714 /* Knobs.swift in Sources */,
+				B2DBAB9DD12C87AB19868586 /* Renderer.swift in Sources */,
+				3D82B20CB0DFBF4AE7D6EAFE /* SandboxPanel.swift in Sources */,
+				1F61D17EFA7F7C6B52451672 /* dots_cpu.cpp in Sources */,
+				2217523B4FBDD1DBEC88890C /* pp_core.cpp in Sources */,
+				8AA21CB21D483DBAB8788D06 /* shapes.cpp in Sources */,
+				2986259AF1B6C4229F4A65B8 /* world.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BFC637EA073D650AEE2CF89B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8716B77A3362F88F9C46C926 /* App.swift in Sources */,
+				CFF5F657511949AC42A33477 /* Bench.swift in Sources */,
+				569A0E6882D3C3D2AE3FBA9E /* Capture.swift in Sources */,
+				CEEA94A72E25747720F09A44 /* DotPool.swift in Sources */,
+				B67739646ECD7A5FBC0BD591 /* Dots.metal in Sources */,
+				7F4D1BF2D4AA32E4C0BD0BB3 /* FrameLog.swift in Sources */,
+				C9B0BFB86BE078BC3580A06D /* Game.swift in Sources */,
+				236D062987377B953B36D873 /* GameController.swift in Sources */,
+				ACBF6180383F15BAF992DCE1 /* GameView.swift in Sources */,
+				3CAB85B3137C07E23C9A2359 /* Knobs.swift in Sources */,
+				B983E9CAF7ED3154E7EE6713 /* Renderer.swift in Sources */,
+				F6059F3B9FE0301FD8E77930 /* SandboxPanel.swift in Sources */,
+				121E60F38336619BD51775BF /* dots_cpu.cpp in Sources */,
+				96BAC737D04E5CB1BA317803 /* pp_core.cpp in Sources */,
+				799D23ADCFCB6F8F1840CA89 /* shapes.cpp in Sources */,
+				6B50C6C85DC939D4744931F4 /* world.cpp in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		25643A7EE7041EBE09BD8884 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = "apple/ParticleParty/Support/Info-macOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.josta.particleparty.mac;
+				PRODUCT_NAME = ParticleParty;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		5A312E4A14EE3BE4FB8FA8EC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = "apple/ParticleParty/Support/Info-macOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.josta.particleparty.mac;
+				PRODUCT_NAME = ParticleParty;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		6197350539D36D9751D9502D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/core/include",
+					"$(SRCROOT)/apple/ParticleParty/Shaders",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				MTL_HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/core/include",
+					"$(SRCROOT)/apple/ParticleParty/Shaders",
+				);
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CPLUSPLUSFLAGS = (
+					"-ffp-contract=off",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OBJC_BRIDGING_HEADER = apple/ParticleParty/Support/Bridging.h;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		71EC86AF877EFA296894B77D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "apple/ParticleParty/Support/Info-iOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.josta.particleparty;
+				PRODUCT_NAME = ParticleParty;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		76F4911156392AEE2AD587A6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "apple/ParticleParty/Support/Info-iOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.josta.particleparty;
+				PRODUCT_NAME = ParticleParty;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AAA0230B8DDBB2FCEC87AE55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/core/include",
+					"$(SRCROOT)/apple/ParticleParty/Shaders",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				MTL_HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/core/include",
+					"$(SRCROOT)/apple/ParticleParty/Shaders",
+				);
+				OTHER_CPLUSPLUSFLAGS = (
+					"-ffp-contract=off",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OBJC_BRIDGING_HEADER = apple/ParticleParty/Support/Bridging.h;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3BC9542264192E83A5F98188 /* Build configuration list for PBXProject "ParticleParty" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6197350539D36D9751D9502D /* Debug */,
+				AAA0230B8DDBB2FCEC87AE55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		739F83332CFC0AA359A50C44 /* Build configuration list for PBXNativeTarget "ParticlePartyMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5A312E4A14EE3BE4FB8FA8EC /* Debug */,
+				25643A7EE7041EBE09BD8884 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7B4E353669D4F8BE15421F19 /* Build configuration list for PBXNativeTarget "ParticleParty" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71EC86AF877EFA296894B77D /* Debug */,
+				76F4911156392AEE2AD587A6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A8477C8E2CF75C74B59B53CC /* Project object */;
+}

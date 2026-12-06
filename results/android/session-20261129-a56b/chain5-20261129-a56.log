@@ -1,0 +1,27 @@
+[15:25:21 WIB] chain5 start; systemstate: Current System Capabilities are: CPU Graphics Audio Network  Current Power State: 4 ; ac:  Wattage = 140W
+local 3d3cf190dd95019b03ffe119e4246a91 android/build/ParticleParty.apk
+Performing Streamed Install
+Success
+device 3d3cf190dd95019b03ffe119e4246a91 /data/app/~~PgivDUEVicT1VbStJhMsJA==/com.josta.particleparty-PHt6IQTE2KSFJ7x29eMzAQ==/base.apk
+    versionName=0.1.0
+    lastUpdateTime=2026-11-29 15:25:26
+pre-gate: level 94 %, thermal 0,   AC powered: true 
+pre-gate: apk 3d3cf190dd95019b03ffe119e4246a91 (want 3d3cf190dd95019b03ffe119e4246a91), keyguard mIsShowing=false
+launch 20261129T082526Z-a56-death-compute-r0: --bench 20261129T082526Z-a56-death-compute-r0 --label a56-death-compute-r0 --method compute --phase death --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261129T082526Z-a56-death-compute-r0: done 2 -> results/android/20261129T082526Z-a56-death-compute-r0
+[15:25:48 WIB] e2 relaunch exit 0
+local 68496d328411902a73adeeb7437bbf43 android/build/ParticleParty-validation.apk
+Performing Streamed Install
+adb: failed to install android/build/ParticleParty-validation.apk: Failure [INSTALL_FAILED_VERIFICATION_FAILURE: Install not allowed for file:///data/app/vmdl1166855249.tmp]
+
+retry 1
+Performing Streamed Install
+adb: failed to install android/build/ParticleParty-validation.apk: Failure [INSTALL_FAILED_VERIFICATION_FAILURE: Install not allowed for file:///data/app/vmdl108493499.tmp]
+
+retry 2
+Performing Streamed Install
+adb: failed to install android/build/ParticleParty-validation.apk: Failure [INSTALL_FAILED_VERIFICATION_FAILURE: Install not allowed for file:///data/app/vmdl1307812978.tmp]
+
+retry 3
+FAIL: install failed 3 times
+[15:26:48 WIB] validation install FAILED

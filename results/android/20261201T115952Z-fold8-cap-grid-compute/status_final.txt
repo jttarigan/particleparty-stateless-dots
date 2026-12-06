@@ -1,0 +1,1 @@
+done capture fold8-cap-grid-compute.png validation-errors 0

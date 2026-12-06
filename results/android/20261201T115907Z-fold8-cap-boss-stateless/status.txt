@@ -1,0 +1,1 @@
+done capture fold8-cap-boss-stateless.png validation-errors 0

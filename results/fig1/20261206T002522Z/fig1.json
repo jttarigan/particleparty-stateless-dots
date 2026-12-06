@@ -1,0 +1,53 @@
+{
+ "captures": "results/fig1/20261206T002522Z",
+ "swarm_tick": 600,
+ "frames": [
+  [
+   18,
+   "0.3 s"
+  ],
+  [
+   60,
+   "1.0 s"
+  ],
+  [
+   180,
+   "3.0 s, formed"
+  ],
+  [
+   204,
+   "3.4 s, hit"
+  ],
+  [
+   252,
+   "4.2 s, death"
+  ],
+  [
+   276,
+   "4.6 s, burst"
+  ],
+  [
+   330,
+   "5.5 s, fade"
+  ]
+ ],
+ "crop_center": [
+  600,
+  633
+ ],
+ "crop_half": 540,
+ "enemy": {
+  "x": 0.0,
+  "y": 4.875,
+  "rot": 0.0,
+  "scale": 3.6,
+  "shape": 5,
+  "dots": 792,
+  "spawnTime": 0.0,
+  "deathTime": -1.0
+ },
+ "size": [
+  3000,
+  1409
+ ]
+}

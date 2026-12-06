@@ -1,0 +1,1 @@
+done capture a56smoke-fld-diamond-d32.png validation-errors 0

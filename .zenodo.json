@@ -1,0 +1,9 @@
+{
+  "title": "ParticleParty: stateless glowing-dot characters on mobile GPUs (code and data)",
+  "upload_type": "software",
+  "description": "<p>Code and data for the article \"Stateless Particles on Mobile GPUs: Cost and Legibility\" (submitted to PeerJ Computer Science): the ParticleParty game (portable C++ core, Metal and Vulkan shells), the stateful baselines, the measurement and legibility-proxy tools, and every benchmark result, log, capture and derived table the article reports. Code under the MIT licence; data (results/, docs/data/) under CC BY 4.0. Device names, identifiers, local paths and network addresses were removed from the logs.</p>",
+  "creators": [{"name": "Tarigan, Jos Timanta", "affiliation": "Universitas Sumatera Utara", "orcid": "0000-0001-9433-2265"}],
+  "license": "MIT",
+  "keywords": ["particle systems", "GPU", "mobile", "real-time rendering", "stateless", "legibility", "Metal", "Vulkan"],
+  "version": "1.0.0"
+}

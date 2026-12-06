@@ -1,0 +1,8 @@
+runner nice 0 (Mac side; the timings are taken on the phone)
+[05:33:28 WIB] series a56 e1t on serial-<redacted>, deadline 2026-11-29 07:15 WIB (1795911328)
+apk: want ParticleParty.apk 3d3cf190dd95019b03ffe119e4246a91, installed 3d3cf190dd95019b03ffe119e4246a91
+screen: stay_on_while_plugged_in=15 screen_off_timeout=600000 ms
+GATE: screen not awake
+[05:33:28 WIB] series stopped before a56-e1lite-r0
+[05:33:28 WIB] e1t done: 3 planned launches, 3 not ok (failed, gated, skipped); stopped early: 1
+[05:33:30 WIB] series end (e1t)

@@ -1,0 +1,1 @@
+done capture fold8-fld-diamond-d128.png validation-errors 0

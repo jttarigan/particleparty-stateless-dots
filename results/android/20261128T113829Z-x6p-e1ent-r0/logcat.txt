@@ -1,0 +1,13 @@
+--------- beginning of main
+11-28 18:38:32.036 30311  7055 I ParticleParty: launch args: --bench 20261128T113829Z-x6p-e1ent-r0 --label x6p-e1ent-r0 --method stateless --entities 40,100,400,1000 --dots 40000 --repeat 1 --shuffle 201 --cooldown-ms 2000 
+11-28 18:38:32.036 30311  7055 I ParticleParty: device Xiaomi 2311DRK48G (POCO X6 Pro 5G; soc MT6897) | Android 16 (API 36) BP2A.250605.031.A3 | build 32b8559-dirty 20261128T0035Z
+11-28 18:38:32.047 30311  7057 D vulkan  : searching for layers in '/data/app/~~q5ec7sboQ3iKmEZJIS2mIQ==/com.josta.particleparty-TyOoN2CF3vM5pNFjl18pAg==/lib/arm64'
+11-28 18:38:32.047 30311  7057 D vulkan  : searching for layers in '/data/app/~~q5ec7sboQ3iKmEZJIS2mIQ==/com.josta.particleparty-TyOoN2CF3vM5pNFjl18pAg==/base.apk!/lib/arm64-v8a'
+11-28 18:38:32.424 30311  7057 I ParticleParty: bench x6p-e1ent-r0: 4 runs, method stateless, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Xiaomi 2311DRK48G (POCO X6 Pro 5G; soc MT6897), gpu Mali-G615 MC6, driver Mali-G615 MC6 v1.r44p1-01eac0.999bbcba36b4ca04774e2b05d5802dc0
+11-28 18:38:36.882 30311  7057 I ParticleParty: run   1/4 (#0) stateless E=  41 d=1000 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 5.016 p95 5.509 ms  cpu 0.141  sim 0.005  wall 6.470 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.636 tempC=36.4
+11-28 18:38:41.390 30311  7057 I ParticleParty: run   2/4 (#2) stateless E= 401 d= 100 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 5.157 p95 5.421 ms  cpu 0.162  sim 0.016  wall 6.641 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.637 tempC=36.4
+11-28 18:38:46.159 30311  7057 I ParticleParty: run   3/4 (#1) stateless E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 5.771 p95 6.261 ms  cpu 0.537  sim 0.026  wall 7.480 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.637 tempC=36.4
+11-28 18:38:51.284 30311  7057 I ParticleParty: run   4/4 (#3) stateless E=1001 d=  40 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 6.270 p95 7.133 ms  cpu 0.668  sim 0.360  wall 8.525 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.636 tempC=36.4
+11-28 18:38:51.287 30311  7057 I ParticleParty: summary: /storage/emulated/0/Android/data/com.josta.particleparty/files/bench/20261128T113829Z-x6p-e1ent-r0/summary.csv
+11-28 18:38:51.333 30311  7055 I ParticleParty: exit 0
+11-28 18:38:52.395  7170  7170 E DEBUG   : failed to readlink /proc/7065/fd/146: No such file or directory

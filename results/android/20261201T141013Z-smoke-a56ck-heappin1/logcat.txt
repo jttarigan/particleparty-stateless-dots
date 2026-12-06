@@ -1,0 +1,12 @@
+--------- beginning of main
+12-01 21:10:17.885 30683 30700 D vulkan  : searching for layers in '/data/app/~~lqMBdxC--xiZpuKUUlYsaA==/com.josta.particleparty-nRfNPzA830MRb8sKBETAzw==/lib/arm64'
+12-01 21:10:17.885 30683 30700 D vulkan  : searching for layers in '/data/app/~~lqMBdxC--xiZpuKUUlYsaA==/com.josta.particleparty-nRfNPzA830MRb8sKBETAzw==/base.apk!/lib/arm64-v8a'
+12-01 21:10:17.900 30683 30704 I ParticleParty: launch args: --bench 20261201T141013Z-smoke-a56ck-heappin1 --label smoke-a56ck-heappin1 --method cpu --threads 1 --set cpuHeap=1 --set cpuPin=7 --dots 2000,10000 --bloom 1 --frames 30 --min-ms 0 
+12-01 21:10:17.900 30683 30704 I ParticleParty: device samsung SM-A566B (soc s5e8855) | Android 15 (API 35) AP3A.240905.015.A2.A566BXXU1AYB7 | build 80bb530 20261201T1409Z
+12-01 21:10:17.901 30683 30704 I ParticleParty: lifecycle: RESUME during the run at 79773499 ms
+12-01 21:10:17.959 30683 30704 I ParticleParty: lifecycle: GAINED_FOCUS during the run at 79773556 ms
+12-01 21:10:18.181 30683 30705 I ParticleParty: bench smoke-a56ck-heappin1: 2 runs, method cpu, passes of 30 frames until 0 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device samsung SM-A566B (soc s5e8855), gpu Samsung Xclipse 540, driver Samsung Proprietary driver Driver version: 24.0.458, git hash: 03b3cb6cd1 
+12-01 21:10:18.994 30683 30705 I ParticleParty: run   1/2 (#0) cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 4.074 p95 4.084 ms  cpu 4.792  sim 0.003  wall 10.114 ms/frame  (1 passes)  thermal=none battery=0.76 charging lowPower=0 headroom=0.807 tempC=34.7
+12-01 21:10:20.695 30683 30705 I ParticleParty: run   2/2 (#1) cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 5.051 p95 5.149 ms  cpu 22.692  sim 0.003  wall 28.805 ms/frame  (1 passes)  thermal=none battery=0.76 charging lowPower=0 headroom=0.810 tempC=34.7
+12-01 21:10:20.696 30683 30705 I ParticleParty: summary: /storage/emulated/0/Android/data/com.josta.particleparty/files/bench/20261201T141013Z-smoke-a56ck-heappin1/summary.csv
+12-01 21:10:20.773 30683 30704 I ParticleParty: exit 0

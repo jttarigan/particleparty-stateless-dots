@@ -1,0 +1,19 @@
+[2026-10-25T00:16:34.401320+00:00] repeat 0: loadavg { 1.87 2.02 1.87 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001633Z-m5-e2-boss-stateless --entities 100 --shape mandala --tier 2 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 20000,80000 --label m5-e2-boss-stateless_r0
+bench m5-e2-boss-stateless_r0: 2 runs, method stateless, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.439 p95 0.567 ms  cpu 0.065  sim 0.001  wall 0.710 ms/frame  (5 passes)  thermal=fair
+run   2/2 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.029 p95 1.230 ms  cpu 0.069  sim 0.001  wall 1.318 ms/frame  (3 passes)  thermal=fair
+summary: results/bench/20261025T001633Z-m5-e2-boss-stateless/summary.csv
+[2026-10-25T00:16:37.689034+00:00] repeat 1: loadavg { 2.04 2.05 1.89 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001633Z-m5-e2-boss-stateless --entities 100 --shape mandala --tier 2 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 20000,80000 --label m5-e2-boss-stateless_r1
+bench m5-e2-boss-stateless_r1: 2 runs, method stateless, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.439 p95 0.652 ms  cpu 0.067  sim 0.001  wall 0.722 ms/frame  (5 passes)  thermal=fair
+run   2/2 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.029 p95 1.229 ms  cpu 0.070  sim 0.001  wall 1.325 ms/frame  (3 passes)  thermal=fair
+summary: results/bench/20261025T001633Z-m5-e2-boss-stateless/summary.csv
+[2026-10-25T00:16:41.002928+00:00] repeat 2: loadavg { 2.04 2.05 1.89 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001633Z-m5-e2-boss-stateless --entities 100 --shape mandala --tier 2 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 20000,80000 --label m5-e2-boss-stateless_r2
+bench m5-e2-boss-stateless_r2: 2 runs, method stateless, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.440 p95 0.654 ms  cpu 0.068  sim 0.001  wall 0.725 ms/frame  (5 passes)  thermal=fair
+run   2/2 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.028 p95 1.228 ms  cpu 0.069  sim 0.001  wall 1.320 ms/frame  (3 passes)  thermal=fair
+summary: results/bench/20261025T001633Z-m5-e2-boss-stateless/summary.csv
+done in 9.9 s

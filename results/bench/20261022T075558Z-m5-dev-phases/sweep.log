@@ -1,0 +1,13 @@
+[2026-10-22T07:55:58.887951+00:00] repeat 0: loadavg { 1.83 2.00 1.72 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261022T075558Z-m5-dev-phases --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --frames 300 --min-ms 800 --warm-ms 500 --inflight 1 --seed 12345 --dots 20000,80000 --label m5-dev-phases_r0
+bench m5-dev-phases_r0: 2 runs, passes of 300 frames until 800 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2  E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.422 p95 0.544 ms  cpu 0.041  sim 0.001  wall 0.688 ms/frame  (4 passes)
+run   2/2  E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.973 p95 1.165 ms  cpu 0.067  sim 0.001  wall 1.263 ms/frame  (3 passes)
+summary: results/bench/20261022T075558Z-m5-dev-phases/summary.csv
+[2026-10-22T07:56:01.884468+00:00] repeat 1: loadavg { 1.83 2.00 1.72 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261022T075558Z-m5-dev-phases --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --frames 300 --min-ms 800 --warm-ms 500 --inflight 1 --seed 12345 --dots 20000,80000 --label m5-dev-phases_r1
+bench m5-dev-phases_r1: 2 runs, passes of 300 frames until 800 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2  E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.419 p95 0.529 ms  cpu 0.042  sim 0.001  wall 0.690 ms/frame  (4 passes)
+run   2/2  E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.976 p95 1.278 ms  cpu 0.062  sim 0.001  wall 1.262 ms/frame  (3 passes)
+summary: results/bench/20261022T075558Z-m5-dev-phases/summary.csv
+done in 6.0 s

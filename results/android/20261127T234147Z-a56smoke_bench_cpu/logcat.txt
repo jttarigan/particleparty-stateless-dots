@@ -1,0 +1,15 @@
+--------- beginning of main
+11-28 06:41:51.343 29587 29601 D vulkan  : searching for layers in '/data/app/~~i16RGJhfD3JkNo1n4VsLDA==/com.josta.particleparty-bsj5EkM7kzh5nIAmVkGGeQ==/lib/arm64'
+11-28 06:41:51.346 29587 29601 D vulkan  : added global layer 'VK_LAYER_KHRONOS_validation' from library '/data/app/~~i16RGJhfD3JkNo1n4VsLDA==/com.josta.particleparty-bsj5EkM7kzh5nIAmVkGGeQ==/lib/arm64/libVkLayer_khronos_validation.so'
+11-28 06:41:51.348 29587 29601 D vulkan  : searching for layers in '/data/app/~~i16RGJhfD3JkNo1n4VsLDA==/com.josta.particleparty-bsj5EkM7kzh5nIAmVkGGeQ==/base.apk!/lib/arm64-v8a'
+11-28 06:41:51.365 29587 29604 I ParticleParty: launch args: --bench 20261127T234147Z-a56smoke_bench_cpu --label a56smoke_bench_cpu --method cpu --dots 2000,20000 --bloom 1,0 --frames 30 --min-ms 200 --validate 
+11-28 06:41:51.365 29587 29604 I ParticleParty: device samsung SM-A566B (soc s5e8855) | Android 15 (API 35) AP3A.240905.015.A2.A566BXXU1AYB7 | build ea0b1f9-dirty 20261125T0737Z
+11-28 06:41:51.371 29587 29605 I vulkan  : Loaded layer VK_LAYER_KHRONOS_validation
+11-28 06:41:51.724 29587 29605 I ParticleParty: bench a56smoke_bench_cpu: 4 runs, method cpu, passes of 30 frames until 200 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device samsung SM-A566B (soc s5e8855), gpu Samsung Xclipse 540, driver Samsung Proprietary driver Driver version: 24.0.458, git hash: 03b3cb6cd1 
+11-28 06:41:52.484 29587 29605 I ParticleParty: run   1/4 (#0) cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 4.108 p95 4.132 ms  cpu 2.607  sim 0.004  wall 8.391 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.770 tempC=30.0
+11-28 06:41:53.221 29587 29605 I ParticleParty: run   2/4 (#1) cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 1.768 p95 1.870 ms  cpu 4.574  sim 0.005  wall 7.485 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.770 tempC=30.0
+11-28 06:41:54.487 29587 29605 I ParticleParty: run   3/4 (#2) cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 6.051 p95 6.570 ms  cpu 12.505  sim 0.004  wall 20.007 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.770 tempC=30.0
+11-28 06:41:55.410 29587 29605 I ParticleParty: run   4/4 (#3) cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 2.447 p95 2.503 ms  cpu 10.598  sim 0.003  wall 13.898 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.770 tempC=30.0
+11-28 06:41:55.411 29587 29605 I ParticleParty: summary: /storage/emulated/0/Android/data/com.josta.particleparty/files/bench/20261127T234147Z-a56smoke_bench_cpu/summary.csv
+11-28 06:41:55.411 29587 29605 I ParticleParty: validation: 0 errors, 0 warnings
+11-28 06:41:55.450 29587 29604 I ParticleParty: exit 0

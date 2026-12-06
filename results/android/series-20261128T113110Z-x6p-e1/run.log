@@ -1,0 +1,14 @@
+runner nice 0 (Mac side; the timings are taken on the phone)
+[18:31:10 WIB] series x6p e1 on serial-<redacted>, deadline 2026-11-28 20:45 WIB (1795873510)
+apk: want ParticleParty.apk 3d3cf190dd95019b03ffe119e4246a91, installed 3d3cf190dd95019b03ffe119e4246a91
+screen: stay_on_while_plugged_in=15 screen_off_timeout=600000 ms
+gate ok: battery 100 %, thermal 0
+[18:31:11 WIB] bench x6p-e1flow-r0: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --dot-size 0.02,0.034,0.06 --res 0.5,1 --bloom 1,0 --repeat 1 --shuffle 201 --cooldown-ms 2000
+20261128T113111Z-x6p-e1flow-r0: done 84 -> results/android/20261128T113111Z-x6p-e1flow-r0
+gate ok: battery 100 %, thermal 0
+[18:38:29 WIB] bench x6p-e1ent-r0: --method stateless --entities 40,100,400,1000 --dots 40000 --repeat 1 --shuffle 201 --cooldown-ms 2000
+20261128T113829Z-x6p-e1ent-r0: done 4 -> results/android/20261128T113829Z-x6p-e1ent-r0
+gate ok: battery 100 %, thermal 0
+[18:39:26 WIB] bench x6p-e1flow-r1: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --dot-size 0.02,0.034,0.06 --res 0.5,1 --bloom 1,0 --repeat 1 --shuffle 202 --cooldown-ms 2000
+[18:43:06 WIB] interrupted
+[18:43:07 WIB] series end (e1)

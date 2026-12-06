@@ -1,0 +1,2 @@
+[2026-10-31T17:25:09.665950+00:00] xcrun devicectl device process launch --terminate-existing --device <udid-iphone17promax> com.josta.particleparty --game --log-seconds 60.0 --method stateless
+pull Documents/logs -> results/bench/20261031T172507Z-ks-e2-paced-stateless/logs: rc 0 

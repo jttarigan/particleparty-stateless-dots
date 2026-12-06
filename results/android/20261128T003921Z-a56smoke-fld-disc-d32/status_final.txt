@@ -1,0 +1,1 @@
+done capture a56smoke-fld-disc-d32.png validation-errors 0

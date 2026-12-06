@@ -1,0 +1,25 @@
+[2026-11-01T12:16:52.238021+00:00] repeat 0: loadavg { 2.86 2.55 2.36 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261101T121651Z-m5-spin-r2-cpu1 --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --threads 1 --dots 20000,40000,80000,102400 --label m5-spin-r2-cpu1_r0
+bench m5-spin-r2-cpu1_r0: 4 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/4 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.386 p95 0.392 ms  cpu 0.891  sim 0.001  wall 1.472 ms/frame  (3 passes)  thermal=nominal
+run   2/4 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.799 p95 0.864 ms  cpu 1.784  sim 0.001  wall 2.907 ms/frame  (2 passes)  thermal=nominal
+run   3/4 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.120 p95 3.715 ms  cpu 3.529  sim 0.001  wall 5.312 ms/frame  (1 passes)  thermal=nominal
+run   4/4 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.291 p95 4.380 ms  cpu 4.505  sim 0.002  wall 6.719 ms/frame  (1 passes)  thermal=nominal
+summary: results/bench/20261101T121651Z-m5-spin-r2-cpu1/summary.csv
+[2026-11-01T12:17:00.964943+00:00] repeat 1: loadavg { 2.81 2.55 2.36 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261101T121651Z-m5-spin-r2-cpu1 --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --threads 1 --dots 20000,40000,80000,102400 --label m5-spin-r2-cpu1_r1
+bench m5-spin-r2-cpu1_r1: 4 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/4 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.387 p95 0.403 ms  cpu 0.892  sim 0.001  wall 1.490 ms/frame  (3 passes)  thermal=nominal
+run   2/4 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.794 p95 0.933 ms  cpu 1.785  sim 0.001  wall 2.935 ms/frame  (2 passes)  thermal=nominal
+run   3/4 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.125 p95 3.670 ms  cpu 3.531  sim 0.001  wall 5.281 ms/frame  (1 passes)  thermal=nominal
+run   4/4 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.292 p95 4.369 ms  cpu 4.510  sim 0.002  wall 6.774 ms/frame  (1 passes)  thermal=nominal
+summary: results/bench/20261101T121651Z-m5-spin-r2-cpu1/summary.csv
+[2026-11-01T12:17:09.732338+00:00] repeat 2: loadavg { 2.68 2.53 2.36 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261101T121651Z-m5-spin-r2-cpu1 --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --threads 1 --dots 20000,40000,80000,102400 --label m5-spin-r2-cpu1_r2
+bench m5-spin-r2-cpu1_r2: 4 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/4 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.387 p95 0.400 ms  cpu 0.893  sim 0.001  wall 1.491 ms/frame  (3 passes)  thermal=nominal
+run   2/4 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.795 p95 0.928 ms  cpu 1.787  sim 0.001  wall 2.941 ms/frame  (2 passes)  thermal=nominal
+run   3/4 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.120 p95 3.696 ms  cpu 3.532  sim 0.001  wall 5.339 ms/frame  (1 passes)  thermal=nominal
+run   4/4 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.291 p95 4.368 ms  cpu 4.512  sim 0.002  wall 6.715 ms/frame  (1 passes)  thermal=nominal
+summary: results/bench/20261101T121651Z-m5-spin-r2-cpu1/summary.csv
+done in 26.3 s

@@ -1,0 +1,1 @@
+done capture fold8-fld-ring-d32.png validation-errors 0

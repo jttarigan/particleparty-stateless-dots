@@ -1,0 +1,140 @@
+[17:03:21 WIB] x6p chain start (PERFETTO=1)
+runner nice 0 (Mac side; the timings are taken on the phone)
+[17:03:21 WIB] series x6p e2 on serial-<redacted>, deadline 2026-11-28 19:30 WIB (1795869021)
+apk: want ParticleParty.apk 3d3cf190dd95019b03ffe119e4246a91, installed 3d3cf190dd95019b03ffe119e4246a91
+screen: stay_on_while_plugged_in=15 screen_off_timeout=600000 ms
+gate ok: battery 43 %, thermal 0
+[17:03:22 WIB] bench x6p-flow-stateless-r0: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T100322Z-x6p-flow-stateless-r0: done 14 -> results/android/20261128T100322Z-x6p-flow-stateless-r0
+gate ok: battery 47 %, thermal 0
+[17:05:07 WIB] bench x6p-flow-compute-r0: --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T100507Z-x6p-flow-compute-r0: done 14 -> results/android/20261128T100507Z-x6p-flow-compute-r0
+gate ok: battery 51 %, thermal 0
+[17:06:48 WIB] bench x6p-flow-cpu-r0: --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T100648Z-x6p-flow-cpu-r0: done 14 -> results/android/20261128T100648Z-x6p-flow-cpu-r0
+gate ok: battery 55 %, thermal 0
+[17:09:22 WIB] bench x6p-flow-cpu1-r0: --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T100922Z-x6p-flow-cpu1-r0: done 14 -> results/android/20261128T100922Z-x6p-flow-cpu1-r0
+gate ok: battery 58 %, thermal 0
+[17:11:44 WIB] bench x6p-assemble-stateless-r0: --method stateless --phase assemble --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T101144Z-x6p-assemble-stateless-r0: done 2 -> results/android/20261128T101144Z-x6p-assemble-stateless-r0
+gate ok: battery 59 %, thermal 0
+[17:12:35 WIB] bench x6p-death-stateless-r0: --method stateless --phase death --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T101235Z-x6p-death-stateless-r0: done 2 -> results/android/20261128T101235Z-x6p-death-stateless-r0
+gate ok: battery 60 %, thermal 0
+[17:13:20 WIB] bench x6p-boss-stateless-r0: --method stateless --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T101320Z-x6p-boss-stateless-r0: done 2 -> results/android/20261128T101320Z-x6p-boss-stateless-r0
+gate ok: battery 61 %, thermal 0
+[17:14:11 WIB] bench x6p-assemble-compute-r0: --method compute --phase assemble --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T101411Z-x6p-assemble-compute-r0: done 2 -> results/android/20261128T101411Z-x6p-assemble-compute-r0
+gate ok: battery 62 %, thermal 0
+[17:15:02 WIB] bench x6p-death-compute-r0: --method compute --phase death --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T101502Z-x6p-death-compute-r0: done 2 -> results/android/20261128T101502Z-x6p-death-compute-r0
+gate ok: battery 63 %, thermal 0
+[17:15:52 WIB] bench x6p-boss-compute-r0: --method compute --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T101552Z-x6p-boss-compute-r0: done 2 -> results/android/20261128T101552Z-x6p-boss-compute-r0
+gate ok: battery 64 %, thermal 0
+[17:16:43 WIB] bench x6p-assemble-cpu-r0: --method cpu --phase assemble --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T101643Z-x6p-assemble-cpu-r0: done 2 -> results/android/20261128T101643Z-x6p-assemble-cpu-r0
+gate ok: battery 65 %, thermal 0
+[17:17:34 WIB] bench x6p-death-cpu-r0: --method cpu --phase death --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T101734Z-x6p-death-cpu-r0: done 2 -> results/android/20261128T101734Z-x6p-death-cpu-r0
+gate ok: battery 66 %, thermal 0
+[17:18:24 WIB] bench x6p-boss-cpu-r0: --method cpu --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T101824Z-x6p-boss-cpu-r0: done 2 -> results/android/20261128T101824Z-x6p-boss-cpu-r0
+gate ok: battery 67 %, thermal 0
+[17:19:21 WIB] bench x6p-flow-compute-r1: --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T101921Z-x6p-flow-compute-r1: done 14 -> results/android/20261128T101921Z-x6p-flow-compute-r1
+gate ok: battery 69 %, thermal 0
+[17:21:00 WIB] bench x6p-flow-cpu-r1: --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T102100Z-x6p-flow-cpu-r1: done 14 -> results/android/20261128T102100Z-x6p-flow-cpu-r1
+gate ok: battery 72 %, thermal 0
+[17:23:32 WIB] bench x6p-flow-cpu1-r1: --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T102332Z-x6p-flow-cpu1-r1: done 14 -> results/android/20261128T102332Z-x6p-flow-cpu1-r1
+gate ok: battery 75 %, thermal 0
+[17:25:54 WIB] bench x6p-flow-stateless-r1: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T102554Z-x6p-flow-stateless-r1: done 14 -> results/android/20261128T102554Z-x6p-flow-stateless-r1
+gate ok: battery 77 %, thermal 0
+[17:27:39 WIB] bench x6p-assemble-compute-r1: --method compute --phase assemble --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T102739Z-x6p-assemble-compute-r1: done 2 -> results/android/20261128T102739Z-x6p-assemble-compute-r1
+gate ok: battery 78 %, thermal 0
+[17:28:24 WIB] bench x6p-death-compute-r1: --method compute --phase death --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T102824Z-x6p-death-compute-r1: done 2 -> results/android/20261128T102824Z-x6p-death-compute-r1
+gate ok: battery 79 %, thermal 0
+[17:29:15 WIB] bench x6p-boss-compute-r1: --method compute --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T102915Z-x6p-boss-compute-r1: done 2 -> results/android/20261128T102915Z-x6p-boss-compute-r1
+gate ok: battery 80 %, thermal 0
+[17:30:06 WIB] bench x6p-assemble-cpu-r1: --method cpu --phase assemble --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T103006Z-x6p-assemble-cpu-r1: done 2 -> results/android/20261128T103006Z-x6p-assemble-cpu-r1
+gate ok: battery 81 %, thermal 0
+[17:30:57 WIB] bench x6p-death-cpu-r1: --method cpu --phase death --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T103057Z-x6p-death-cpu-r1: done 2 -> results/android/20261128T103057Z-x6p-death-cpu-r1
+gate ok: battery 82 %, thermal 0
+[17:31:48 WIB] bench x6p-boss-cpu-r1: --method cpu --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T103148Z-x6p-boss-cpu-r1: done 2 -> results/android/20261128T103148Z-x6p-boss-cpu-r1
+gate ok: battery 83 %, thermal 0
+[17:32:44 WIB] bench x6p-assemble-stateless-r1: --method stateless --phase assemble --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T103244Z-x6p-assemble-stateless-r1: done 2 -> results/android/20261128T103244Z-x6p-assemble-stateless-r1
+gate ok: battery 84 %, thermal 0
+[17:33:35 WIB] bench x6p-death-stateless-r1: --method stateless --phase death --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T103335Z-x6p-death-stateless-r1: done 2 -> results/android/20261128T103335Z-x6p-death-stateless-r1
+gate ok: battery 85 %, thermal 0
+[17:34:21 WIB] bench x6p-boss-stateless-r1: --method stateless --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T103421Z-x6p-boss-stateless-r1: done 2 -> results/android/20261128T103421Z-x6p-boss-stateless-r1
+gate ok: battery 85 %, thermal 0
+[17:35:12 WIB] bench x6p-flow-cpu-r2: --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T103512Z-x6p-flow-cpu-r2: done 14 -> results/android/20261128T103512Z-x6p-flow-cpu-r2
+gate ok: battery 86 %, thermal 0
+[17:37:30 WIB] bench x6p-flow-cpu1-r2: --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T103730Z-x6p-flow-cpu1-r2: done 14 -> results/android/20261128T103730Z-x6p-flow-cpu1-r2
+gate ok: battery 88 %, thermal 0
+[17:39:53 WIB] bench x6p-flow-stateless-r2: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T103953Z-x6p-flow-stateless-r2: done 14 -> results/android/20261128T103953Z-x6p-flow-stateless-r2
+gate ok: battery 89 %, thermal 0
+[17:41:38 WIB] bench x6p-flow-compute-r2: --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T104138Z-x6p-flow-compute-r2: done 14 -> results/android/20261128T104138Z-x6p-flow-compute-r2
+gate ok: battery 90 %, thermal 0
+[17:43:22 WIB] bench x6p-assemble-cpu-r2: --method cpu --phase assemble --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T104322Z-x6p-assemble-cpu-r2: done 2 -> results/android/20261128T104322Z-x6p-assemble-cpu-r2
+gate ok: battery 90 %, thermal 0
+[17:44:13 WIB] bench x6p-death-cpu-r2: --method cpu --phase death --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T104413Z-x6p-death-cpu-r2: done 2 -> results/android/20261128T104413Z-x6p-death-cpu-r2
+gate ok: battery 91 %, thermal 0
+[17:45:04 WIB] bench x6p-boss-cpu-r2: --method cpu --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T104504Z-x6p-boss-cpu-r2: done 2 -> results/android/20261128T104504Z-x6p-boss-cpu-r2
+gate ok: battery 91 %, thermal 0
+[17:46:00 WIB] bench x6p-assemble-stateless-r2: --method stateless --phase assemble --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T104600Z-x6p-assemble-stateless-r2: done 2 -> results/android/20261128T104600Z-x6p-assemble-stateless-r2
+gate ok: battery 92 %, thermal 0
+[17:46:51 WIB] bench x6p-death-stateless-r2: --method stateless --phase death --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T104651Z-x6p-death-stateless-r2: done 2 -> results/android/20261128T104651Z-x6p-death-stateless-r2
+gate ok: battery 92 %, thermal 0
+[17:47:37 WIB] bench x6p-boss-stateless-r2: --method stateless --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T104737Z-x6p-boss-stateless-r2: done 2 -> results/android/20261128T104737Z-x6p-boss-stateless-r2
+gate ok: battery 92 %, thermal 0
+[17:48:28 WIB] bench x6p-assemble-compute-r2: --method compute --phase assemble --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T104828Z-x6p-assemble-compute-r2: done 2 -> results/android/20261128T104828Z-x6p-assemble-compute-r2
+gate ok: battery 93 %, thermal 0
+[17:49:19 WIB] bench x6p-death-compute-r2: --method compute --phase death --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T104919Z-x6p-death-compute-r2: done 2 -> results/android/20261128T104919Z-x6p-death-compute-r2
+gate ok: battery 93 %, thermal 0
+[17:50:10 WIB] bench x6p-boss-compute-r2: --method compute --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T105010Z-x6p-boss-compute-r2: done 2 -> results/android/20261128T105010Z-x6p-boss-compute-r2
+[17:51:00 WIB] e2 done: 39 planned launches, 0 not ok (failed, gated, skipped); stopped early: 0
+[17:51:01 WIB] series end (e2)
+[17:51:01 WIB] x6p e2 exit 0
+runner nice 0 (Mac side; the timings are taken on the phone)
+[17:51:01 WIB] series x6p e1 on serial-<redacted>, deadline 2026-11-28 20:35 WIB (1795872921)
+apk: want ParticleParty.apk 3d3cf190dd95019b03ffe119e4246a91, installed 3d3cf190dd95019b03ffe119e4246a91
+screen: stay_on_while_plugged_in=15 screen_off_timeout=600000 ms
+gate ok: battery 94 %, thermal 0
+[17:51:02 WIB] bench x6p-e1flow-r0: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --dot-size 0.02,0.034,0.06 --res 0.5,1 --bloom 1,0 --repeat 1 --shuffle 201 --cooldown-ms 2000
+20261128T105102Z-x6p-e1flow-r0: done 84 -> results/android/20261128T105102Z-x6p-e1flow-r0
+gate ok: battery 97 %, thermal 0
+[17:58:14 WIB] bench x6p-e1ent-r0: --method stateless --entities 40,100,400,1000 --dots 40000 --repeat 1 --shuffle 201 --cooldown-ms 2000
+20261128T105814Z-x6p-e1ent-r0: done 4 -> results/android/20261128T105814Z-x6p-e1ent-r0
+gate ok: battery 97 %, thermal 0
+[17:59:16 WIB] bench x6p-e1flow-r1: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --dot-size 0.02,0.034,0.06 --res 0.5,1 --bloom 1,0 --repeat 1 --shuffle 202 --cooldown-ms 2000
+[18:29:43 WIB] interrupted
+WARNING: final stop failed (check the device by hand)
+[18:29:43 WIB] series end (e1)

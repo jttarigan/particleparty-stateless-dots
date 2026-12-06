@@ -1,0 +1,1 @@
+x6p state: post-reset 11-11 (HyperOS OS3.0.302.0.WNLIDXM, Android 16); <other-app> not installed; PERFETTO=1; on charger at 40 % (charging), Stay awake on. a56: SM-A566B One UI / Android 15 A566BXXU1AYB7. Mac: macOS 27.2.1, Anker 140 W, drives adb only (not Mac-measured). CC tree: CC-20261128-2.

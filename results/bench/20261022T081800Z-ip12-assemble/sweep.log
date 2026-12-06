@@ -1,0 +1,4 @@
+[2026-10-22T08:18:00.921145+00:00] xcrun devicectl device process launch --terminate-existing --device <udid-iphone12> com.josta.particleparty --bench ip12-assemble --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --dots 20000,80000 --label ip12-assemble_r0
+[2026-10-22T08:18:20.632651+00:00] xcrun devicectl device process launch --terminate-existing --device <udid-iphone12> com.josta.particleparty --bench ip12-assemble --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --dots 20000,80000 --label ip12-assemble_r1
+pull Documents/bench/ip12-assemble -> results/bench/20261022T081800Z-ip12-assemble: rc 0 
+pull Documents/logs -> results/bench/20261022T081800Z-ip12-assemble/logs: rc 0 

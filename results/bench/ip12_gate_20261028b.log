@@ -1,0 +1,569 @@
+# 10-28 00:16 WIB: user's decision via Main: run now, 90 % floor waived (user said phone at 80 %). App had read 65 % unplugged 23:44-00:12; floor set to 0.60 so one fresh read decides. Single check, no retry loop.
+[00:16:22 WIB] power: thermal=nominal battery=0.65 unplugged lowPower=0
+[00:16:22 WIB] gate passed, campaign starts
+[00:16:22 WIB] --label ip12-e2-flow-stateless --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+# Bench summary (42 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone13,2 / Apple A14 GPU / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 0 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 1.810 | 1.834 | 0.008 | 0.231 | 0.006 | 2.841 | 904.7 |
+| 5001 | 3 | 1.953 | 1.980 | 0.014 | 0.235 | 0.006 | 3.013 | 390.5 |
+| 10001 | 3 | 2.195 | 2.220 | 0.013 | 0.233 | 0.006 | 3.276 | 219.5 |
+| 20001 | 3 | 2.899 | 2.924 | 0.009 | 0.238 | 0.006 | 4.025 | 145.0 |
+| 40001 | 3 | 4.681 | 4.732 | 0.019 | 0.239 | 0.006 | 5.798 | 117.0 |
+| 80001 | 3 | 8.188 | 8.243 | 0.024 | 0.238 | 0.006 | 9.356 | 102.3 |
+| 102401 | 3 | 10.110 | 10.189 | 0.029 | 0.241 | 0.006 | 11.264 | 98.7 |
+
+fit: gpu p50 = 1.430 ms + 84.14 ns/dot x dots (R^2 0.998); dots for a 16.7 ms frame alone: 181123, for 8 ms (half budget): 78082
+cpu fit: cpu p50 = 0.234 ms + 0.07 ns/dot x dots (R^2 0.595)
+
+## iPhone13,2 / Apple A14 GPU / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 3.087 | 3.356 | 0.017 | 0.540 | 0.006 | 4.551 | 1543.0 |
+| 5001 | 3 | 3.238 | 3.260 | 0.026 | 0.567 | 0.006 | 4.684 | 647.4 |
+| 10001 | 3 | 3.574 | 3.644 | 0.036 | 0.562 | 0.006 | 5.028 | 357.4 |
+| 20001 | 3 | 4.440 | 4.571 | 0.041 | 0.560 | 0.006 | 5.920 | 222.0 |
+| 40001 | 3 | 6.322 | 6.438 | 0.018 | 0.564 | 0.006 | 7.836 | 158.1 |
+| 80001 | 3 | 9.846 | 9.992 | 0.010 | 0.553 | 0.006 | 11.379 | 123.1 |
+| 102401 | 3 | 11.773 | 11.897 | 0.017 | 0.560 | 0.006 | 13.300 | 115.0 |
+
+fit: gpu p50 = 2.784 ms + 87.88 ns/dot x dots (R^2 0.999); dots for a 16.7 ms frame alone: 158025, for 8 ms (half budget): 59362
+cpu fit: cpu p50 = 0.558 ms + 0.01 ns/dot x dots (R^2 0.001)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone13,2 | Apple A14 GPU | stateless | 0 | flow | ring | 0.034 | 1 | 0 | 1.430 | 84.14 | 0.998 | 78082 | 0.234 | 0.07 |
+| iPhone13,2 | Apple A14 GPU | stateless | 0 | flow | ring | 0.034 | 1 | 1 | 2.784 | 87.88 | 0.999 | 59362 | 0.558 | 0.01 |
+
+written results/bench/20261027T171622Z-ip12-e2-flow-stateless/summary.md
+utc 2026-10-27T17:16:22.821999+00:00
+device <device-name> iPhone 12 iPhone13,2 cpu arm64e os 27.0.1 build 24A446 thinning iPhone13,2
+args --udid <udid-iphone12> --repeat 3 --label ip12-e2-flow-stateless --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+
+[00:16:22] repeat 1/3 launching
+  finished in 52 s
+[00:17:14] repeat 2/3 launching
+  finished in 53 s
+[00:18:07] repeat 3/3 launching
+  finished in 51 s
+pulled
+results: results/bench/20261027T171622Z-ip12-e2-flow-stateless
+[00:19:02 WIB] --label ip12-e2-flow-compute --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+# Bench summary (42 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone13,2 / Apple A14 GPU / 1.0 (1) release / compute / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 0 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 1.748 | 1.772 | 0.012 | 0.292 | 0.006 | 2.916 | 873.6 |
+| 5001 | 3 | 1.901 | 1.923 | 0.032 | 0.296 | 0.006 | 3.096 | 380.2 |
+| 10001 | 3 | 2.090 | 2.125 | 0.035 | 0.295 | 0.006 | 3.298 | 209.0 |
+| 20001 | 3 | 2.675 | 2.709 | 0.023 | 0.300 | 0.006 | 3.889 | 133.7 |
+| 40001 | 3 | 4.157 | 4.231 | 0.067 | 0.300 | 0.006 | 5.415 | 103.9 |
+| 80001 | 3 | 7.274 | 7.373 | 0.031 | 0.309 | 0.006 | 8.544 | 90.9 |
+| 102401 | 3 | 9.038 | 9.123 | 0.021 | 0.313 | 0.006 | 10.316 | 88.3 |
+
+fit: gpu p50 = 1.404 ms + 73.47 ns/dot x dots (R^2 0.997); dots for a 16.7 ms frame alone: 207791, for 8 ms (half budget): 89784
+cpu fit: cpu p50 = 0.294 ms + 0.19 ns/dot x dots (R^2 0.960)
+
+## iPhone13,2 / Apple A14 GPU / 1.0 (1) release / compute / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 3.063 | 3.290 | 0.001 | 0.604 | 0.006 | 4.671 | 1530.6 |
+| 5001 | 3 | 3.180 | 3.211 | 0.021 | 0.632 | 0.006 | 4.812 | 635.8 |
+| 10001 | 3 | 3.465 | 3.620 | 0.016 | 0.629 | 0.006 | 5.088 | 346.5 |
+| 20001 | 3 | 4.259 | 4.379 | 0.314 | 0.624 | 0.006 | 5.897 | 212.9 |
+| 40001 | 3 | 5.868 | 6.021 | 0.382 | 0.632 | 0.006 | 7.552 | 146.7 |
+| 80001 | 3 | 9.034 | 9.147 | 0.048 | 0.632 | 0.006 | 10.699 | 112.9 |
+| 102401 | 3 | 10.737 | 10.880 | 0.025 | 0.637 | 0.006 | 12.463 | 104.9 |
+
+fit: gpu p50 = 2.776 ms + 77.76 ns/dot x dots (R^2 0.999); dots for a 16.7 ms frame alone: 178678, for 8 ms (half budget): 67179
+cpu fit: cpu p50 = 0.621 ms + 0.16 ns/dot x dots (R^2 0.357)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone13,2 | Apple A14 GPU | compute | 0 | flow | ring | 0.034 | 1 | 0 | 1.404 | 73.47 | 0.997 | 89784 | 0.294 | 0.19 |
+| iPhone13,2 | Apple A14 GPU | compute | 0 | flow | ring | 0.034 | 1 | 1 | 2.776 | 77.76 | 0.999 | 67179 | 0.621 | 0.16 |
+
+written results/bench/20261027T171902Z-ip12-e2-flow-compute/summary.md
+utc 2026-10-27T17:19:03.083678+00:00
+device <device-name> iPhone 12 iPhone13,2 cpu arm64e os 27.0.1 build 24A446 thinning iPhone13,2
+args --udid <udid-iphone12> --repeat 3 --label ip12-e2-flow-compute --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+
+[00:19:03] repeat 1/3 launching
+  finished in 51 s
+[00:19:54] repeat 2/3 launching
+  finished in 51 s
+[00:20:45] repeat 3/3 launching
+  finished in 51 s
+pulled
+results: results/bench/20261027T171902Z-ip12-e2-flow-compute
+[00:21:40 WIB] --label ip12-e2-flow-cpu --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+# Bench summary (42 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone13,2 / Apple A14 GPU / 1.0 (1) release / cpu x6 threads / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 0 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 1.688 | 1.696 | 0.007 | 0.761 | 0.006 | 3.267 | 843.5 |
+| 5001 | 3 | 1.812 | 1.835 | 0.006 | 1.236 | 0.006 | 3.946 | 362.3 |
+| 10001 | 3 | 1.959 | 1.974 | 0.005 | 1.377 | 0.005 | 4.357 | 195.9 |
+| 20001 | 3 | 2.475 | 2.531 | 0.010 | 1.830 | 0.005 | 5.052 | 123.7 |
+| 40001 | 3 | 3.855 | 3.983 | 0.019 | 2.068 | 0.002 | 6.748 | 96.4 |
+| 80001 | 3 | 6.710 | 6.829 | 0.013 | 2.546 | 0.002 | 10.900 | 83.9 |
+| 102401 | 3 | 8.315 | 8.405 | 0.010 | 2.955 | 0.003 | 13.682 | 81.2 |
+
+fit: gpu p50 = 1.346 ms + 67.04 ns/dot x dots (R^2 0.996); dots for a 16.7 ms frame alone: 228563, for 8 ms (half budget): 99246
+cpu fit: cpu p50 = 1.140 ms + 18.48 ns/dot x dots (R^2 0.908)
+
+## iPhone13,2 / Apple A14 GPU / 1.0 (1) release / cpu x6 threads / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 2.995 | 3.273 | 0.010 | 1.071 | 0.006 | 4.934 | 1496.6 |
+| 5001 | 3 | 3.085 | 3.104 | 0.008 | 1.567 | 0.006 | 5.580 | 616.9 |
+| 10001 | 3 | 3.328 | 3.461 | 0.062 | 2.321 | 0.008 | 6.294 | 332.7 |
+| 20001 | 3 | 4.076 | 4.199 | 0.025 | 2.018 | 0.006 | 6.944 | 203.8 |
+| 40001 | 3 | 5.559 | 5.722 | 0.049 | 1.847 | 0.002 | 8.484 | 139.0 |
+| 80001 | 3 | 8.399 | 8.558 | 0.036 | 2.385 | 0.003 | 12.854 | 105.0 |
+| 102401 | 3 | 10.012 | 10.184 | 0.036 | 3.098 | 0.003 | 15.763 | 97.8 |
+
+fit: gpu p50 = 2.718 ms + 71.03 ns/dot x dots (R^2 0.999); dots for a 16.7 ms frame alone: 196431, for 8 ms (half budget): 74362
+cpu fit: cpu p50 = 1.550 ms + 13.32 ns/dot x dots (R^2 0.663)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone13,2 | Apple A14 GPU | cpu | 6 | flow | ring | 0.034 | 1 | 0 | 1.346 | 67.04 | 0.996 | 99246 | 1.140 | 18.48 |
+| iPhone13,2 | Apple A14 GPU | cpu | 6 | flow | ring | 0.034 | 1 | 1 | 2.718 | 71.03 | 0.999 | 74362 | 1.550 | 13.32 |
+
+written results/bench/20261027T172140Z-ip12-e2-flow-cpu/summary.md
+utc 2026-10-27T17:21:40.990721+00:00
+device <device-name> iPhone 12 iPhone13,2 cpu arm64e os 27.0.1 build 24A446 thinning iPhone13,2
+args --udid <udid-iphone12> --repeat 3 --label ip12-e2-flow-cpu --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+
+[00:21:40] repeat 1/3 launching
+  finished in 62 s
+[00:22:43] repeat 2/3 launching
+  finished in 54 s
+[00:23:37] repeat 3/3 launching
+  finished in 63 s
+pulled
+results: results/bench/20261027T172140Z-ip12-e2-flow-cpu
+[00:24:43 WIB] --label ip12-e2-flow-cpu1 --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+# Bench summary (42 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone13,2 / Apple A14 GPU / 1.0 (1) release / cpu x1 threads / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 0 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 1.688 | 1.694 | 0.005 | 1.293 | 0.006 | 3.796 | 843.4 |
+| 5001 | 3 | 1.814 | 1.832 | 0.010 | 2.297 | 0.004 | 4.930 | 362.7 |
+| 10001 | 3 | 1.964 | 1.981 | 0.007 | 2.534 | 0.003 | 5.138 | 196.4 |
+| 20001 | 3 | 2.467 | 2.490 | 0.006 | 2.851 | 0.001 | 6.047 | 123.4 |
+| 40001 | 3 | 3.865 | 3.898 | 0.005 | 3.632 | 0.001 | 8.124 | 96.6 |
+| 80001 | 3 | 6.761 | 6.836 | 0.008 | 6.495 | 0.003 | 13.975 | 84.5 |
+| 102401 | 3 | 8.346 | 8.418 | 0.006 | 8.616 | 0.003 | 17.989 | 81.5 |
+
+fit: gpu p50 = 1.343 ms + 67.49 ns/dot x dots (R^2 0.996); dots for a 16.7 ms frame alone: 227110, for 8 ms (half budget): 98642
+cpu fit: cpu p50 = 1.530 ms + 65.57 ns/dot x dots (R^2 0.977)
+
+## iPhone13,2 / Apple A14 GPU / 1.0 (1) release / cpu x1 threads / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 2.997 | 3.262 | 0.029 | 1.604 | 0.006 | 5.357 | 1498.0 |
+| 5001 | 3 | 3.086 | 3.108 | 0.033 | 2.132 | 0.004 | 6.128 | 617.0 |
+| 10001 | 3 | 3.342 | 3.463 | 0.032 | 2.924 | 0.004 | 6.987 | 334.1 |
+| 20001 | 3 | 4.024 | 4.194 | 0.025 | 3.718 | 0.002 | 8.457 | 201.2 |
+| 40001 | 3 | 5.481 | 5.631 | 0.017 | 5.029 | 0.002 | 11.476 | 137.0 |
+| 80001 | 3 | 8.449 | 8.570 | 0.014 | 8.156 | 0.003 | 17.467 | 105.6 |
+| 102401 | 3 | 10.055 | 10.214 | 0.013 | 8.221 | 0.003 | 19.129 | 98.2 |
+
+fit: gpu p50 = 2.695 ms + 71.57 ns/dot x dots (R^2 0.999); dots for a 16.7 ms frame alone: 195255, for 8 ms (half budget): 74117
+cpu fit: cpu p50 = 2.037 ms + 67.55 ns/dot x dots (R^2 0.963)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone13,2 | Apple A14 GPU | cpu | 1 | flow | ring | 0.034 | 1 | 0 | 1.343 | 67.49 | 0.996 | 98642 | 1.530 | 65.57 |
+| iPhone13,2 | Apple A14 GPU | cpu | 1 | flow | ring | 0.034 | 1 | 1 | 2.695 | 71.57 | 0.999 | 74117 | 2.037 | 67.55 |
+
+written results/bench/20261027T172443Z-ip12-e2-flow-cpu1/summary.md
+utc 2026-10-27T17:24:43.646551+00:00
+device <device-name> iPhone 12 iPhone13,2 cpu arm64e os 27.0.1 build 24A446 thinning iPhone13,2
+args --udid <udid-iphone12> --repeat 3 --label ip12-e2-flow-cpu1 --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+
+[00:24:43] repeat 1/3 launching
+  finished in 63 s
+[00:25:46] repeat 2/3 launching
+  finished in 64 s
+[00:26:50] repeat 3/3 launching
+  finished in 63 s
+pulled
+results: results/bench/20261027T172443Z-ip12-e2-flow-cpu1
+[00:27:58 WIB] --label ip12-e2-assemble-stateless --method stateless --phase assemble --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone13,2 / Apple A14 GPU / 1.0 (1) release / stateless / phase assemble / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 20001 | 3 | 4.841 | 5.465 | 0.021 | 0.544 | 0.006 | 6.303 | 242.0 |
+| 80001 | 3 | 10.889 | 11.327 | 0.084 | 0.553 | 0.006 | 12.326 | 136.1 |
+
+fit: gpu p50 = 2.825 ms + 100.80 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 137344, for 8 ms (half budget): 51336
+cpu fit: cpu p50 = 0.540 ms + 0.16 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone13,2 | Apple A14 GPU | stateless | 0 | assemble | ring | 0.034 | 1 | 1 | 2.825 | 100.80 | 1.000 | 51336 | 0.540 | 0.16 |
+
+written results/bench/20261027T172758Z-ip12-e2-assemble-stateless/summary.md
+utc 2026-10-27T17:27:59.018718+00:00
+device <device-name> iPhone 12 iPhone13,2 cpu arm64e os 27.0.1 build 24A446 thinning iPhone13,2
+args --udid <udid-iphone12> --repeat 3 --label ip12-e2-assemble-stateless --method stateless --phase assemble --dots 20000,80000
+
+[00:27:59] repeat 1/3 launching
+  finished in 20 s
+[00:28:18] repeat 2/3 launching
+  finished in 20 s
+[00:28:38] repeat 3/3 launching
+  finished in 20 s
+pulled
+results: results/bench/20261027T172758Z-ip12-e2-assemble-stateless
+[00:28:59 WIB] --label ip12-e2-death-stateless --method stateless --phase death --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone13,2 / Apple A14 GPU / 1.0 (1) release / stateless / phase death / ring x200 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 21387 | 3 | 6.412 | 7.140 | 0.058 | 0.553 | 0.010 | 7.947 | 299.8 |
+| 81387 | 3 | 15.152 | 16.062 | 0.464 | 0.562 | 0.010 | 16.345 | 186.2 |
+
+fit: gpu p50 = 3.296 ms + 145.67 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 91804, for 8 ms (half budget): 32288
+cpu fit: cpu p50 = 0.549 ms + 0.16 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone13,2 | Apple A14 GPU | stateless | 0 | death | ring | 0.034 | 1 | 1 | 3.296 | 145.67 | 1.000 | 32288 | 0.549 | 0.16 |
+
+written results/bench/20261027T172859Z-ip12-e2-death-stateless/summary.md
+utc 2026-10-27T17:28:59.752292+00:00
+device <device-name> iPhone 12 iPhone13,2 cpu arm64e os 27.0.1 build 24A446 thinning iPhone13,2
+args --udid <udid-iphone12> --repeat 3 --label ip12-e2-death-stateless --method stateless --phase death --dots 20000,80000
+
+[00:28:59] repeat 1/3 launching
+  finished in 19 s
+[00:29:19] repeat 2/3 launching
+  finished in 20 s
+[00:29:39] repeat 3/3 launching
+  finished in 20 s
+pulled
+results: results/bench/20261027T172859Z-ip12-e2-death-stateless
+[00:30:02 WIB] --label ip12-e2-boss-stateless --method stateless --shape mandala --tier 2 --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone13,2 / Apple A14 GPU / 1.0 (1) release / stateless / phase flow / mandala x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 20001 | 3 | 6.164 | 6.601 | 0.027 | 0.553 | 0.006 | 7.684 | 308.2 |
+| 80001 | 3 | 14.613 | 16.725 | 0.152 | 0.560 | 0.006 | 15.811 | 182.7 |
+
+fit: gpu p50 = 3.347 ms + 140.83 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 94606, for 8 ms (half budget): 33041
+cpu fit: cpu p50 = 0.551 ms + 0.11 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone13,2 | Apple A14 GPU | stateless | 0 | flow | mandala | 0.034 | 1 | 1 | 3.347 | 140.83 | 1.000 | 33041 | 0.551 | 0.11 |
+
+written results/bench/20261027T173002Z-ip12-e2-boss-stateless/summary.md
+utc 2026-10-27T17:30:02.970016+00:00
+device <device-name> iPhone 12 iPhone13,2 cpu arm64e os 27.0.1 build 24A446 thinning iPhone13,2
+args --udid <udid-iphone12> --repeat 3 --label ip12-e2-boss-stateless --method stateless --shape mandala --tier 2 --dots 20000,80000
+
+[00:30:02] repeat 1/3 launching
+  finished in 21 s
+[00:30:23] repeat 2/3 launching
+  finished in 20 s
+[00:30:43] repeat 3/3 launching
+  finished in 19 s
+pulled
+results: results/bench/20261027T173002Z-ip12-e2-boss-stateless
+[00:31:04 WIB] --label ip12-e2-assemble-compute --method compute --phase assemble --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone13,2 / Apple A14 GPU / 1.0 (1) release / compute / phase assemble / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 20001 | 3 | 4.356 | 4.970 | 0.021 | 0.617 | 0.006 | 6.087 | 217.8 |
+| 80001 | 3 | 9.638 | 9.951 | 0.140 | 0.628 | 0.006 | 11.260 | 120.5 |
+
+fit: gpu p50 = 2.595 ms + 88.03 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 159874, for 8 ms (half budget): 61391
+cpu fit: cpu p50 = 0.613 ms + 0.19 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone13,2 | Apple A14 GPU | compute | 0 | assemble | ring | 0.034 | 1 | 1 | 2.595 | 88.03 | 1.000 | 61391 | 0.613 | 0.19 |
+
+written results/bench/20261027T173104Z-ip12-e2-assemble-compute/summary.md
+utc 2026-10-27T17:31:04.513985+00:00
+device <device-name> iPhone 12 iPhone13,2 cpu arm64e os 27.0.1 build 24A446 thinning iPhone13,2
+args --udid <udid-iphone12> --repeat 3 --label ip12-e2-assemble-compute --method compute --phase assemble --dots 20000,80000
+
+[00:31:04] repeat 1/3 launching
+  finished in 19 s
+[00:31:23] repeat 2/3 launching
+  finished in 19 s
+[00:31:43] repeat 3/3 launching
+  finished in 20 s
+pulled
+results: results/bench/20261027T173104Z-ip12-e2-assemble-compute
+[00:32:05 WIB] --label ip12-e2-death-compute --method compute --phase death --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone13,2 / Apple A14 GPU / 1.0 (1) release / compute / phase death / ring x200 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 21387 | 3 | 5.338 | 6.473 | 0.036 | 0.646 | 0.010 | 7.097 | 249.6 |
+| 81387 | 3 | 12.338 | 13.161 | 0.122 | 0.672 | 0.010 | 13.984 | 151.6 |
+
+fit: gpu p50 = 2.842 ms + 116.67 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 118521, for 8 ms (half budget): 44208
+cpu fit: cpu p50 = 0.637 ms + 0.43 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone13,2 | Apple A14 GPU | compute | 0 | death | ring | 0.034 | 1 | 1 | 2.842 | 116.67 | 1.000 | 44208 | 0.637 | 0.43 |
+
+written results/bench/20261027T173205Z-ip12-e2-death-compute/summary.md
+utc 2026-10-27T17:32:05.622260+00:00
+device <device-name> iPhone 12 iPhone13,2 cpu arm64e os 27.0.1 build 24A446 thinning iPhone13,2
+args --udid <udid-iphone12> --repeat 3 --label ip12-e2-death-compute --method compute --phase death --dots 20000,80000
+
+[00:32:05] repeat 1/3 launching
+  finished in 20 s
+[00:32:25] repeat 2/3 launching
+  finished in 20 s
+[00:32:45] repeat 3/3 launching
+  finished in 22 s
+pulled
+results: results/bench/20261027T173205Z-ip12-e2-death-compute
+[00:33:09 WIB] --label ip12-e2-boss-compute --method compute --shape mandala --tier 2 --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone13,2 / Apple A14 GPU / 1.0 (1) release / compute / phase flow / mandala x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 20001 | 3 | 4.439 | 4.963 | 0.052 | 0.623 | 0.006 | 6.209 | 221.9 |
+| 80001 | 3 | 9.495 | 9.614 | 0.070 | 0.630 | 0.006 | 11.178 | 118.7 |
+
+fit: gpu p50 = 2.754 ms + 84.26 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 165150, for 8 ms (half budget): 62260
+cpu fit: cpu p50 = 0.621 ms + 0.12 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone13,2 | Apple A14 GPU | compute | 0 | flow | mandala | 0.034 | 1 | 1 | 2.754 | 84.26 | 1.000 | 62260 | 0.621 | 0.12 |
+
+written results/bench/20261027T173309Z-ip12-e2-boss-compute/summary.md
+utc 2026-10-27T17:33:10.027899+00:00
+device <device-name> iPhone 12 iPhone13,2 cpu arm64e os 27.0.1 build 24A446 thinning iPhone13,2
+args --udid <udid-iphone12> --repeat 3 --label ip12-e2-boss-compute --method compute --shape mandala --tier 2 --dots 20000,80000
+
+[00:33:10] repeat 1/3 launching
+  finished in 21 s
+[00:33:31] repeat 2/3 launching
+  finished in 20 s
+[00:33:51] repeat 3/3 launching
+  finished in 20 s
+pulled
+results: results/bench/20261027T173309Z-ip12-e2-boss-compute
+[00:34:12 WIB] --label ip12-e2-assemble-cpu --method cpu --phase assemble --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone13,2 / Apple A14 GPU / 1.0 (1) release / cpu x6 threads / phase assemble / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 20001 | 3 | 4.322 | 6.799 | 0.086 | 2.056 | 0.005 | 7.224 | 216.1 |
+| 80001 | 3 | 9.063 | 9.430 | 0.061 | 2.468 | 0.003 | 13.662 | 113.3 |
+
+fit: gpu p50 = 2.741 ms + 79.02 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 176255, for 8 ms (half budget): 66543
+cpu fit: cpu p50 = 1.918 ms + 6.87 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone13,2 | Apple A14 GPU | cpu | 6 | assemble | ring | 0.034 | 1 | 1 | 2.741 | 79.02 | 1.000 | 66543 | 1.918 | 6.87 |
+
+written results/bench/20261027T173412Z-ip12-e2-assemble-cpu/summary.md
+utc 2026-10-27T17:34:13.034010+00:00
+device <device-name> iPhone 12 iPhone13,2 cpu arm64e os 27.0.1 build 24A446 thinning iPhone13,2
+args --udid <udid-iphone12> --repeat 3 --label ip12-e2-assemble-cpu --method cpu --phase assemble --dots 20000,80000
+
+[00:34:13] repeat 1/3 launching
+  finished in 19 s
+[00:34:32] repeat 2/3 launching
+  finished in 19 s
+[00:34:51] repeat 3/3 launching
+  finished in 20 s
+pulled
+results: results/bench/20261027T173412Z-ip12-e2-assemble-cpu
+[00:35:14 WIB] --label ip12-e2-death-cpu --method cpu --phase death --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone13,2 / Apple A14 GPU / 1.0 (1) release / cpu x6 threads / phase death / ring x200 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 21387 | 3 | 5.155 | 6.297 | 0.085 | 2.298 | 0.009 | 8.389 | 241.0 |
+| 81387 | 3 | 11.651 | 12.528 | 0.055 | 3.488 | 0.004 | 17.843 | 143.2 |
+
+fit: gpu p50 = 2.840 ms + 108.26 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 127749, for 8 ms (half budget): 47664
+cpu fit: cpu p50 = 1.874 ms + 19.83 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone13,2 | Apple A14 GPU | cpu | 6 | death | ring | 0.034 | 1 | 1 | 2.840 | 108.26 | 1.000 | 47664 | 1.874 | 19.83 |
+
+written results/bench/20261027T173514Z-ip12-e2-death-cpu/summary.md
+utc 2026-10-27T17:35:15.175854+00:00
+device <device-name> iPhone 12 iPhone13,2 cpu arm64e os 27.0.1 build 24A446 thinning iPhone13,2
+args --udid <udid-iphone12> --repeat 3 --label ip12-e2-death-cpu --method cpu --phase death --dots 20000,80000
+
+[00:35:15] repeat 1/3 launching
+  finished in 20 s
+[00:35:34] repeat 2/3 launching
+  finished in 20 s
+[00:35:55] repeat 3/3 launching
+  finished in 20 s
+pulled
+results: results/bench/20261027T173514Z-ip12-e2-death-cpu
+[00:36:16 WIB] --label ip12-e2-boss-cpu --method cpu --shape mandala --tier 2 --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone13,2 / Apple A14 GPU / 1.0 (1) release / cpu x6 threads / phase flow / mandala x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 20001 | 3 | 4.160 | 4.479 | 0.021 | 2.109 | 0.005 | 7.090 | 208.0 |
+| 80001 | 3 | 8.588 | 8.745 | 0.026 | 3.108 | 0.003 | 14.186 | 107.4 |
+
+fit: gpu p50 = 2.683 ms + 73.81 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 189484, for 8 ms (half budget): 72028
+cpu fit: cpu p50 = 1.776 ms + 16.65 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone13,2 | Apple A14 GPU | cpu | 6 | flow | mandala | 0.034 | 1 | 1 | 2.683 | 73.81 | 1.000 | 72028 | 1.776 | 16.65 |
+
+written results/bench/20261027T173616Z-ip12-e2-boss-cpu/summary.md
+utc 2026-10-27T17:36:16.301633+00:00
+device <device-name> iPhone 12 iPhone13,2 cpu arm64e os 27.0.1 build 24A446 thinning iPhone13,2
+args --udid <udid-iphone12> --repeat 3 --label ip12-e2-boss-cpu --method cpu --shape mandala --tier 2 --dots 20000,80000
+
+[00:36:16] repeat 1/3 launching
+  finished in 20 s
+[00:36:35] repeat 2/3 launching
+  finished in 19 s
+[00:36:55] repeat 3/3 launching
+  finished in 19 s
+pulled
+results: results/bench/20261027T173616Z-ip12-e2-boss-cpu
+[00:37:16 WIB] --label ip12-e2-paced-stateless --method stateless --paced 60 --repeat 1
+utc 2026-10-27T17:37:16.474422+00:00
+device <device-name> iPhone 12 iPhone13,2 cpu arm64e os 27.0.1 build 24A446 thinning iPhone13,2
+args --udid <udid-iphone12> --repeat 3 --label ip12-e2-paced-stateless --method stateless --paced 60 --repeat 1
+
+paced run 1/1: 60.0 s
+pulled
+results: results/bench/20261027T173716Z-ip12-e2-paced-stateless
+[00:38:29 WIB] --label ip12-e2-paced-compute --method compute --paced 60 --repeat 1
+utc 2026-10-27T17:38:29.588362+00:00
+device <device-name> iPhone 12 iPhone13,2 cpu arm64e os 27.0.1 build 24A446 thinning iPhone13,2
+args --udid <udid-iphone12> --repeat 3 --label ip12-e2-paced-compute --method compute --paced 60 --repeat 1
+
+paced run 1/1: 60.0 s
+pulled
+results: results/bench/20261027T173829Z-ip12-e2-paced-compute
+[00:39:42 WIB] --label ip12-e2-paced-cpu --method cpu --paced 60 --repeat 1
+utc 2026-10-27T17:39:43.193083+00:00
+device <device-name> iPhone 12 iPhone13,2 cpu arm64e os 27.0.1 build 24A446 thinning iPhone13,2
+args --udid <udid-iphone12> --repeat 3 --label ip12-e2-paced-cpu --method cpu --paced 60 --repeat 1
+
+paced run 1/1: 60.0 s
+pulled
+results: results/bench/20261027T173942Z-ip12-e2-paced-cpu
+[00:40:56 WIB] eval2 done
+[00:41:07 WIB] app terminated, gone
+[00:41:07 WIB] gate script exit

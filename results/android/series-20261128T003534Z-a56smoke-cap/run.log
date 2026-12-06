@@ -1,0 +1,5 @@
+runner nice 5 (Mac side; the timings are taken on the phone)
+[07:35:34 WIB] series a56smoke cap on serial-<redacted>, deadline 2026-11-28 07:45 WIB (1795826734)
+apk: want ParticleParty-validation.apk 68496d328411902a73adeeb7437bbf43, installed a8a5f8d3564ebdbcce648f37e1340350
+REFUSED: installed APK is not ParticleParty-validation.apk (android_eval.sh SERIAL install <apk>)
+[07:35:36 WIB] series end (cap)

@@ -1,0 +1,2 @@
+[2026-10-27T23:40:35.933301+00:00] xcrun devicectl device process launch --terminate-existing --device <udid-ipadpro3> com.josta.particleparty --game --log-seconds 60.0 --method cpu
+pull Documents/logs -> results/bench/20261027T234035Z-ippro3-e2-paced-cpu/logs: rc 0 

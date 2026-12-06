@@ -1,0 +1,69 @@
+# ParticleParty bench a56smoke_bench_stateless run 3, core 0.1.0, utc 2026-11-27T23:41:13Z
+# device samsung SM-A566B (soc s5e8855), gpu Samsung Xclipse 540, os Android 15 (API 35) AP3A.240905.015.A2.A566BXXU1AYB7, build ea0b1f9-dirty 20261125T0737Z, method stateless
+# phase flow shape ring tier 0 entities 101 dotsPerEntity 200 dots 20001 maxDots 200 size 1170x2532 tick0 240 passes 2 inflight 1 stateHash caa506ab69f81b61
+# knobs dotScale=1.0 dotSize=0.034 intensity=1.5 trailDt=0.03 trailScale=0.25 scatterRadius=8.0 assembleDuration=0.9 delaySpread=2.0 swirl=0.6 flowMul=1.0 deviation=0.35 helixMul=1.2 helixSpeedMul=1.0 hitRadius=0.4 hitPush=0.9 burstSpeed=4.0 deathSpread=0.8 deathDecay=2.8 deathLinger=2.0 wander=0.6 shotBias=0.5 hitDirMix=0.7 hitFlinch=0.15 hitFlash=1.5 stray=0.15 strayDist=0.8 absorbRange=2.6 absorbRate=8.0 destroyFraction=0.3 moteSpeed=11.0 hitKnock=6.0 moteLife=5.0 fireRate=8.0 enemySpeedMul=1.0 bloomStrength=0.8 exposure=1.0 vignette=0.4 resolutionScale=1.0 palette=0.0 accent=1.0 bloom=0.0 dotOverride=200.0 method=0.0 cpuThreads=0.0 springK=400.0 springD=40.0
+# method stateless threads 0 stateSlots 0 stateBytes 0 uploadBytesPerFrame 12928
+# power start thermal=none battery=1.00 full lowPower=0 headroom=0.797 tempC=30.0 | end thermal=none battery=1.00 full lowPower=0 headroom=0.797 tempC=30.0
+# vulkan 1.3.279 driver Samsung Proprietary driver Driver version: 24.0.458, git hash: 03b3cb6cd1  (0x060001ca) timestampBits 64 periodNs 39.0625 workgroup 256 hostMemory deviceLocal+hostVisible+coherent+cached order 3 cooldownMs 0 invalidGpuFrames 0
+# fingerprint samsung/a56xnaxx/a56x:15/AP3A.240905.015.A2/A566BXXU1AYB7_OLM1AYB7:user/release-keys
+pass,frame,tick,simMs,cpuMs,gpuMs
+0,0,241,0.0025,0.957,3.526
+0,1,242,0.0063,0.575,3.573
+0,2,243,0.0086,0.689,3.754
+0,3,244,0.0102,0.843,3.694
+0,4,245,0.0093,0.735,3.907
+0,5,246,0.0091,0.684,3.682
+0,6,247,0.0114,0.826,4.313
+0,7,248,0.0113,0.880,4.714
+0,8,249,0.0123,1.088,4.780
+0,9,250,0.0116,0.855,4.852
+0,10,251,0.0112,1.522,4.758
+0,11,252,0.0155,1.098,4.885
+0,12,253,0.0121,0.964,4.705
+0,13,254,0.0130,0.768,4.490
+0,14,255,0.0125,1.166,4.322
+0,15,256,0.0097,0.624,4.690
+0,16,257,0.0092,0.673,4.664
+0,17,258,0.0054,0.515,2.644
+0,18,259,0.0045,0.379,2.629
+0,19,260,0.0039,0.301,2.571
+0,20,261,0.0038,0.292,2.569
+0,21,262,0.0045,0.376,2.601
+0,22,263,0.0041,0.408,2.578
+0,23,264,0.0034,0.322,2.567
+0,24,265,0.0039,0.308,2.572
+0,25,266,0.0042,0.321,2.574
+0,26,267,0.0039,0.249,2.597
+0,27,268,0.0044,0.226,2.584
+0,28,269,0.0035,0.247,2.596
+0,29,270,0.0039,0.283,2.593
+1,0,241,0.0007,0.316,2.917
+1,1,242,0.0035,0.298,3.005
+1,2,243,0.0046,0.479,3.052
+1,3,244,0.0055,0.439,3.701
+1,4,245,0.0071,0.595,3.773
+1,5,246,0.0082,0.668,4.193
+1,6,247,0.0084,0.727,4.404
+1,7,248,0.0095,0.545,2.925
+1,8,249,0.0065,0.487,2.835
+1,9,250,0.0066,0.491,2.836
+1,10,251,0.0062,0.442,3.483
+1,11,252,0.0074,0.515,4.591
+1,12,253,0.0096,0.808,5.036
+1,13,254,0.0134,1.082,5.653
+1,14,255,0.0154,0.858,3.127
+1,15,256,0.0083,0.694,3.037
+1,16,257,0.0092,0.726,3.137
+1,17,258,0.0083,0.864,3.176
+1,18,259,0.0083,0.676,3.031
+1,19,260,0.0068,0.408,3.093
+1,20,261,0.0063,0.447,3.057
+1,21,262,0.0066,0.389,3.057
+1,22,263,0.0053,0.345,3.039
+1,23,264,0.0050,0.306,3.237
+1,24,265,0.0044,0.326,2.597
+1,25,266,0.0041,0.453,2.684
+1,26,267,0.0058,0.355,3.018
+1,27,268,0.0052,0.318,3.013
+1,28,269,0.0055,0.376,2.930
+1,29,270,0.0048,0.330,3.032

@@ -1,0 +1,186 @@
+[20:45:01 WIB] x6p evening chain: e1 cap (PERFETTO=1); systemstate: Current System Capabilities are: CPU Graphics Audio Network  Current Power State: 4 
+runner nice 0 (Mac side; the timings are taken on the phone)
+[20:45:01 WIB] series x6p e1 on serial-<redacted>, deadline 2026-11-28 21:25 WIB (1795875901)
+apk: want ParticleParty.apk 3d3cf190dd95019b03ffe119e4246a91, installed 3d3cf190dd95019b03ffe119e4246a91
+screen: stay_on_while_plugged_in=15 screen_off_timeout=600000 ms
+gate ok: battery 100 %, thermal 0
+[20:45:01 WIB] bench x6p-e1flow-r0: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --dot-size 0.02,0.034,0.06 --res 0.5,1 --bloom 1,0 --repeat 1 --shuffle 201 --cooldown-ms 2000
+20261128T134501Z-x6p-e1flow-r0: done 84 -> results/android/20261128T134501Z-x6p-e1flow-r0
+gate ok: battery 100 %, thermal 0
+[20:52:09 WIB] bench x6p-e1ent-r0: --method stateless --entities 40,100,400,1000 --dots 40000 --repeat 1 --shuffle 201 --cooldown-ms 2000
+20261128T135209Z-x6p-e1ent-r0: done 4 -> results/android/20261128T135209Z-x6p-e1ent-r0
+gate ok: battery 100 %, thermal 0
+[20:53:05 WIB] bench x6p-e1flow-r1: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --dot-size 0.02,0.034,0.06 --res 0.5,1 --bloom 1,0 --repeat 1 --shuffle 202 --cooldown-ms 2000
+20261128T135305Z-x6p-e1flow-r1: done 84 -> results/android/20261128T135305Z-x6p-e1flow-r1
+gate ok: battery 100 %, thermal 0
+[21:00:18 WIB] bench x6p-e1ent-r1: --method stateless --entities 40,100,400,1000 --dots 40000 --repeat 1 --shuffle 202 --cooldown-ms 2000
+20261128T140018Z-x6p-e1ent-r1: done 4 -> results/android/20261128T140018Z-x6p-e1ent-r1
+gate ok: battery 100 %, thermal 0
+[21:01:15 WIB] bench x6p-e1flow-r2: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --dot-size 0.02,0.034,0.06 --res 0.5,1 --bloom 1,0 --repeat 1 --shuffle 203 --cooldown-ms 2000
+20261128T140115Z-x6p-e1flow-r2: done 84 -> results/android/20261128T140115Z-x6p-e1flow-r2
+gate ok: battery 100 %, thermal 0
+[21:08:30 WIB] bench x6p-e1ent-r2: --method stateless --entities 40,100,400,1000 --dots 40000 --repeat 1 --shuffle 203 --cooldown-ms 2000
+20261128T140830Z-x6p-e1ent-r2: done 4 -> results/android/20261128T140830Z-x6p-e1ent-r2
+[21:09:25 WIB] e1 done: 6 planned launches, 0 not ok (failed, gated, skipped); stopped early: 0
+[21:09:27 WIB] series end (e1)
+[21:09:27 WIB] x6p e1 exit 0
+local 68496d328411902a73adeeb7437bbf43 android/build/ParticleParty-validation.apk
+Performing Streamed Install
+Success
+device 68496d328411902a73adeeb7437bbf43 /data/app/~~CpQTfLs3hwa2C2w6onzA-w==/com.josta.particleparty-m0SZq0RCpjHaf59EiKGuVA==/base.apk
+    versionName=0.1.0
+    lastUpdateTime=2026-11-28 21:09:28
+runner nice 0 (Mac side; the timings are taken on the phone)
+[21:09:29 WIB] series x6p cap on serial-<redacted>, deadline 2026-11-28 21:58 WIB (1795877907)
+apk: want ParticleParty-validation.apk 68496d328411902a73adeeb7437bbf43, installed 68496d328411902a73adeeb7437bbf43
+screen: stay_on_while_plugged_in=15 screen_off_timeout=600000 ms
+gate ok: battery 100 %, thermal 0
+[21:09:29 WIB] capture x6p-cap-grid-stateless: --scene grid --tick 240 --method stateless --validate
+20261128T140929Z-x6p-cap-grid-stateless: done capture x6p-cap-grid-stateless.png validation-errors 0 -> results/android/20261128T140929Z-x6p-cap-grid-stateless
+gate ok: battery 100 %, thermal 0
+[21:10:15 WIB] capture x6p-cap-boss-stateless: --scene boss --tick 240 --method stateless --validate
+20261128T141015Z-x6p-cap-boss-stateless: done capture x6p-cap-boss-stateless.png validation-errors 0 -> results/android/20261128T141015Z-x6p-cap-boss-stateless
+gate ok: battery 100 %, thermal 0
+[21:11:00 WIB] capture x6p-cap-grid-compute: --scene grid --tick 240 --method compute --warm 60 --validate
+20261128T141100Z-x6p-cap-grid-compute: done capture x6p-cap-grid-compute.png validation-errors 0 -> results/android/20261128T141100Z-x6p-cap-grid-compute
+gate ok: battery 100 %, thermal 0
+[21:11:45 WIB] capture x6p-cap-boss-compute: --scene boss --tick 240 --method compute --warm 60 --validate
+20261128T141145Z-x6p-cap-boss-compute: done capture x6p-cap-boss-compute.png validation-errors 0 -> results/android/20261128T141145Z-x6p-cap-boss-compute
+gate ok: battery 100 %, thermal 0
+[21:12:31 WIB] capture x6p-cap-grid-cpu: --scene grid --tick 240 --method cpu --warm 60 --validate
+20261128T141231Z-x6p-cap-grid-cpu: done capture x6p-cap-grid-cpu.png validation-errors 0 -> results/android/20261128T141231Z-x6p-cap-grid-cpu
+gate ok: battery 100 %, thermal 0
+[21:13:17 WIB] capture x6p-cap-boss-cpu: --scene boss --tick 240 --method cpu --warm 60 --validate
+20261128T141317Z-x6p-cap-boss-cpu: done capture x6p-cap-boss-cpu.png validation-errors 0 -> results/android/20261128T141317Z-x6p-cap-boss-cpu
+gate ok: battery 100 %, thermal 0
+[21:14:02 WIB] capture x6p-fld-ring-d32: --field 8 --shape ring --scale 0.6 --dots-per-entity 32 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T141402Z-x6p-fld-ring-d32: done capture x6p-fld-ring-d32.png validation-errors 0 -> results/android/20261128T141402Z-x6p-fld-ring-d32
+gate ok: battery 100 %, thermal 0
+[21:14:48 WIB] capture x6p-fld-ring-d128: --field 8 --shape ring --scale 0.6 --dots-per-entity 128 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T141448Z-x6p-fld-ring-d128: done capture x6p-fld-ring-d128.png validation-errors 0 -> results/android/20261128T141448Z-x6p-fld-ring-d128
+gate ok: battery 100 %, thermal 0
+[21:15:34 WIB] capture x6p-fld-ring-d512: --field 8 --shape ring --scale 0.6 --dots-per-entity 512 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T141534Z-x6p-fld-ring-d512: done capture x6p-fld-ring-d512.png validation-errors 0 -> results/android/20261128T141534Z-x6p-fld-ring-d512
+gate ok: battery 100 %, thermal 0
+[21:16:19 WIB] capture x6p-fld-disc-d32: --field 8 --shape disc --scale 0.6 --dots-per-entity 32 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T141619Z-x6p-fld-disc-d32: done capture x6p-fld-disc-d32.png validation-errors 0 -> results/android/20261128T141619Z-x6p-fld-disc-d32
+gate ok: battery 100 %, thermal 0
+[21:17:04 WIB] capture x6p-fld-disc-d128: --field 8 --shape disc --scale 0.6 --dots-per-entity 128 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T141704Z-x6p-fld-disc-d128: done capture x6p-fld-disc-d128.png validation-errors 0 -> results/android/20261128T141704Z-x6p-fld-disc-d128
+gate ok: battery 100 %, thermal 0
+[21:17:49 WIB] capture x6p-fld-disc-d512: --field 8 --shape disc --scale 0.6 --dots-per-entity 512 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T141749Z-x6p-fld-disc-d512: done capture x6p-fld-disc-d512.png validation-errors 0 -> results/android/20261128T141749Z-x6p-fld-disc-d512
+gate ok: battery 100 %, thermal 0
+[21:18:34 WIB] capture x6p-fld-tri-d32: --field 8 --shape tri --scale 0.6 --dots-per-entity 32 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T141834Z-x6p-fld-tri-d32: done capture x6p-fld-tri-d32.png validation-errors 0 -> results/android/20261128T141834Z-x6p-fld-tri-d32
+gate ok: battery 100 %, thermal 0
+[21:19:19 WIB] capture x6p-fld-tri-d128: --field 8 --shape tri --scale 0.6 --dots-per-entity 128 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T141919Z-x6p-fld-tri-d128: done capture x6p-fld-tri-d128.png validation-errors 0 -> results/android/20261128T141919Z-x6p-fld-tri-d128
+gate ok: battery 100 %, thermal 0
+[21:20:04 WIB] capture x6p-fld-tri-d512: --field 8 --shape tri --scale 0.6 --dots-per-entity 512 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T142004Z-x6p-fld-tri-d512: done capture x6p-fld-tri-d512.png validation-errors 0 -> results/android/20261128T142004Z-x6p-fld-tri-d512
+gate ok: battery 100 %, thermal 0
+[21:20:49 WIB] capture x6p-fld-square-d32: --field 8 --shape square --scale 0.6 --dots-per-entity 32 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T142049Z-x6p-fld-square-d32: done capture x6p-fld-square-d32.png validation-errors 0 -> results/android/20261128T142049Z-x6p-fld-square-d32
+gate ok: battery 100 %, thermal 0
+[21:21:34 WIB] capture x6p-fld-square-d128: --field 8 --shape square --scale 0.6 --dots-per-entity 128 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T142134Z-x6p-fld-square-d128: done capture x6p-fld-square-d128.png validation-errors 0 -> results/android/20261128T142134Z-x6p-fld-square-d128
+gate ok: battery 100 %, thermal 0
+[21:22:19 WIB] capture x6p-fld-square-d512: --field 8 --shape square --scale 0.6 --dots-per-entity 512 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T142219Z-x6p-fld-square-d512: done capture x6p-fld-square-d512.png validation-errors 0 -> results/android/20261128T142219Z-x6p-fld-square-d512
+gate ok: battery 100 %, thermal 0
+[21:23:04 WIB] capture x6p-fld-diamond-d32: --field 8 --shape diamond --scale 0.6 --dots-per-entity 32 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T142304Z-x6p-fld-diamond-d32: done capture x6p-fld-diamond-d32.png validation-errors 0 -> results/android/20261128T142304Z-x6p-fld-diamond-d32
+gate ok: battery 100 %, thermal 0
+[21:23:50 WIB] capture x6p-fld-diamond-d128: --field 8 --shape diamond --scale 0.6 --dots-per-entity 128 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T142350Z-x6p-fld-diamond-d128: done capture x6p-fld-diamond-d128.png validation-errors 0 -> results/android/20261128T142350Z-x6p-fld-diamond-d128
+gate ok: battery 100 %, thermal 0
+[21:24:35 WIB] capture x6p-fld-diamond-d512: --field 8 --shape diamond --scale 0.6 --dots-per-entity 512 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T142435Z-x6p-fld-diamond-d512: done capture x6p-fld-diamond-d512.png validation-errors 0 -> results/android/20261128T142435Z-x6p-fld-diamond-d512
+gate ok: battery 100 %, thermal 0
+[21:25:20 WIB] capture x6p-fld-cross-d32: --field 8 --shape cross --scale 0.6 --dots-per-entity 32 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T142520Z-x6p-fld-cross-d32: done capture x6p-fld-cross-d32.png validation-errors 0 -> results/android/20261128T142520Z-x6p-fld-cross-d32
+gate ok: battery 100 %, thermal 0
+[21:26:06 WIB] capture x6p-fld-cross-d128: --field 8 --shape cross --scale 0.6 --dots-per-entity 128 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T142606Z-x6p-fld-cross-d128: done capture x6p-fld-cross-d128.png validation-errors 0 -> results/android/20261128T142606Z-x6p-fld-cross-d128
+gate ok: battery 100 %, thermal 0
+[21:26:52 WIB] capture x6p-fld-cross-d512: --field 8 --shape cross --scale 0.6 --dots-per-entity 512 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T142652Z-x6p-fld-cross-d512: done capture x6p-fld-cross-d512.png validation-errors 0 -> results/android/20261128T142652Z-x6p-fld-cross-d512
+gate ok: battery 100 %, thermal 0
+[21:27:37 WIB] capture x6p-fld-dart-d32: --field 8 --shape dart --scale 0.6 --dots-per-entity 32 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T142737Z-x6p-fld-dart-d32: done capture x6p-fld-dart-d32.png validation-errors 0 -> results/android/20261128T142737Z-x6p-fld-dart-d32
+gate ok: battery 100 %, thermal 0
+[21:28:23 WIB] capture x6p-fld-dart-d128: --field 8 --shape dart --scale 0.6 --dots-per-entity 128 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T142823Z-x6p-fld-dart-d128: done capture x6p-fld-dart-d128.png validation-errors 0 -> results/android/20261128T142823Z-x6p-fld-dart-d128
+gate ok: battery 100 %, thermal 0
+[21:29:08 WIB] capture x6p-fld-dart-d512: --field 8 --shape dart --scale 0.6 --dots-per-entity 512 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T142908Z-x6p-fld-dart-d512: done capture x6p-fld-dart-d512.png validation-errors 0 -> results/android/20261128T142908Z-x6p-fld-dart-d512
+gate ok: battery 100 %, thermal 0
+[21:29:53 WIB] capture x6p-fld-mandala-d32: --field 2 --shape mandala --scale 2.1 --dots-per-entity 32 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T142953Z-x6p-fld-mandala-d32: done capture x6p-fld-mandala-d32.png validation-errors 0 -> results/android/20261128T142953Z-x6p-fld-mandala-d32
+gate ok: battery 100 %, thermal 0
+[21:30:39 WIB] capture x6p-fld-mandala-d128: --field 2 --shape mandala --scale 2.1 --dots-per-entity 128 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T143039Z-x6p-fld-mandala-d128: done capture x6p-fld-mandala-d128.png validation-errors 0 -> results/android/20261128T143039Z-x6p-fld-mandala-d128
+gate ok: battery 100 %, thermal 0
+[21:31:24 WIB] capture x6p-fld-mandala-d512: --field 2 --shape mandala --scale 2.1 --dots-per-entity 512 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T143124Z-x6p-fld-mandala-d512: done capture x6p-fld-mandala-d512.png validation-errors 0 -> results/android/20261128T143124Z-x6p-fld-mandala-d512
+gate ok: battery 100 %, thermal 0
+[21:32:10 WIB] capture x6p-fld-crab-d32: --field 2 --shape crab --scale 2.1 --dots-per-entity 32 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T143210Z-x6p-fld-crab-d32: done capture x6p-fld-crab-d32.png validation-errors 0 -> results/android/20261128T143210Z-x6p-fld-crab-d32
+gate ok: battery 100 %, thermal 0
+[21:32:55 WIB] capture x6p-fld-crab-d128: --field 2 --shape crab --scale 2.1 --dots-per-entity 128 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T143255Z-x6p-fld-crab-d128: done capture x6p-fld-crab-d128.png validation-errors 0 -> results/android/20261128T143255Z-x6p-fld-crab-d128
+gate ok: battery 100 %, thermal 0
+[21:33:40 WIB] capture x6p-fld-crab-d512: --field 2 --shape crab --scale 2.1 --dots-per-entity 512 --tick 240 --seed 1 --set dotSize=0.034 --validate
+20261128T143340Z-x6p-fld-crab-d512: done capture x6p-fld-crab-d512.png validation-errors 0 -> results/android/20261128T143340Z-x6p-fld-crab-d512
+[21:34:25 WIB] cap done: 33 planned launches, 0 not ok (failed, gated, skipped); stopped early: 0
+[21:34:26 WIB] series end (cap)
+[21:34:26 WIB] x6p cap exit 0
+stopped (no com.josta.particleparty process)
+[21:34:28 WIB] x6p device part done
+# Eval 3 equivalence, x6p
+
+- scenes: 6, fields: 27 captures / 180 enemies
+- max per-enemy |IoU diff| 0.4234; min scene lit IoU 0.9991
+- verdict: FAIL (40 problems)
+  - x6p-fld-diamond-d32 e2: |IoU diff| 0.1987
+  - x6p-fld-diamond-d32 e2: recognition differs
+  - x6p-fld-diamond-d32 e3: |IoU diff| 0.1328
+  - x6p-fld-diamond-d128 e0: |IoU diff| 0.0403
+  - x6p-fld-diamond-d128 e1: |IoU diff| 0.0234
+  - x6p-fld-diamond-d128 e2: |IoU diff| 0.4234
+  - x6p-fld-diamond-d128 e2: recognition differs
+  - x6p-fld-diamond-d128 e3: |IoU diff| 0.0943
+  - x6p-fld-diamond-d128 e4: |IoU diff| 0.3208
+  - x6p-fld-diamond-d128 e4: recognition differs
+  - x6p-fld-diamond-d128 e6: |IoU diff| 0.3757
+  - x6p-fld-diamond-d128 e6: recognition differs
+  - x6p-fld-diamond-d128 e7: |IoU diff| 0.0599
+  - x6p-fld-diamond-d512 e0: |IoU diff| 0.2150
+  - x6p-fld-diamond-d512 e1: |IoU diff| 0.0316
+  - x6p-fld-diamond-d512 e2: |IoU diff| 0.2350
+  - x6p-fld-diamond-d512 e3: |IoU diff| 0.0746
+  - x6p-fld-diamond-d512 e4: |IoU diff| 0.0633
+  - x6p-fld-diamond-d512 e6: |IoU diff| 0.2213
+  - x6p-fld-diamond-d512 e7: |IoU diff| 0.0986
+  - x6p-fld-cross-d32 e0: |IoU diff| 0.1930
+  - x6p-fld-cross-d32 e1: |IoU diff| 0.1265
+  - x6p-fld-cross-d32 e1: recognition differs
+  - x6p-fld-cross-d32 e2: |IoU diff| 0.1717
+  - x6p-fld-cross-d32 e3: |IoU diff| 0.1958
+  - x6p-fld-cross-d32 e4: |IoU diff| 0.0889
+  - x6p-fld-cross-d32 e5: |IoU diff| 0.3097
+  - x6p-fld-cross-d512 e1: |IoU diff| 0.0186
+  - x6p-fld-cross-d512 e6: |IoU diff| 0.2895
+  - x6p-fld-cross-d512 e7: |IoU diff| 0.0907
+  - x6p-fld-dart-d512 e0: |IoU diff| 0.0682
+  - x6p-fld-dart-d512 e1: |IoU diff| 0.0682
+  - x6p-fld-dart-d512 e2: |IoU diff| 0.1221
+  - x6p-fld-dart-d512 e4: |IoU diff| 0.3959
+  - x6p-fld-dart-d512 e4: recognition differs
+  - x6p-fld-dart-d512 e5: |IoU diff| 0.1576
+  - x6p-fld-dart-d512 e6: |IoU diff| 0.2585
+  - x6p-fld-dart-d512 e6: recognition differs
+  - x6p-fld-dart-d512 e7: |IoU diff| 0.1197
+  - x6p-fld-dart-d512 e7: recognition differs
+[21:34:44 WIB] x6p eval3 exit 0

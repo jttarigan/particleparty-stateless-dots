@@ -1,0 +1,16 @@
+--------- beginning of main
+12-01 21:10:57.908 30977 30995 D vulkan  : searching for layers in '/data/app/~~lqMBdxC--xiZpuKUUlYsaA==/com.josta.particleparty-nRfNPzA830MRb8sKBETAzw==/lib/arm64'
+12-01 21:10:57.920 30977 30995 D vulkan  : searching for layers in '/data/app/~~lqMBdxC--xiZpuKUUlYsaA==/com.josta.particleparty-nRfNPzA830MRb8sKBETAzw==/base.apk!/lib/arm64-v8a'
+12-01 21:10:57.920 30977 30997 I ParticleParty: launch args: --bench 20261201T141053Z-smoke2-a56ck-map1 --label smoke2-a56ck-map1 --method cpu --threads 1 --dots 2000,10000 --bloom 1 --frames 30 --min-ms 0 
+12-01 21:10:57.920 30977 30997 I ParticleParty: device samsung SM-A566B (soc s5e8855) | Android 15 (API 35) AP3A.240905.015.A2.A566BXXU1AYB7 | build 80bb530 20261201T1409Z
+12-01 21:10:57.921 30977 30997 I ParticleParty: lifecycle: RESUME during the run at 79813519 ms
+12-01 21:10:57.972 30977 30997 I ParticleParty: lifecycle: GAINED_FOCUS during the run at 79813569 ms
+12-01 21:10:58.242 30977 30998 I ParticleParty: bench smoke2-a56ck-map1: 2 runs, method cpu, passes of 30 frames until 0 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device samsung SM-A566B (soc s5e8855), gpu Samsung Xclipse 540, driver Samsung Proprietary driver Driver version: 24.0.458, git hash: 03b3cb6cd1 
+12-01 21:10:59.014 30977 30998 I ParticleParty: run   1/2 (#0) cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 4.066 p95 4.114 ms  cpu 3.649  sim 0.005  wall 8.747 ms/frame  (1 passes)  thermal=none battery=0.77 charging lowPower=0 headroom=0.817 tempC=34.9
+12-01 21:11:00.439 30977 30998 I ParticleParty: run   2/2 (#1) cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 4.788 p95 5.224 ms  cpu 18.853  sim 0.005  wall 24.982 ms/frame  (1 passes)  thermal=none battery=0.77 charging lowPower=0 headroom=0.817 tempC=34.9
+12-01 21:11:00.439 30977 30998 I ParticleParty: summary: /storage/emulated/0/Android/data/com.josta.particleparty/files/bench/20261201T141053Z-smoke2-a56ck-map1/summary.csv
+12-01 21:11:00.478 30977 30997 I ParticleParty: exit 0
+12-01 21:11:02.197 12458 13888 I vulkan  : CreateInfoWrapper::FilterExtension: already have 'VK_KHR_external_fence_fd'.
+12-01 21:11:03.212 12458 13888 I vulkan  : CreateInfoWrapper::FilterExtension: already have 'VK_KHR_external_fence_fd'.
+12-01 21:11:04.902 12458 12468 I vulkan  : CreateInfoWrapper::FilterExtension: already have 'VK_KHR_external_fence_fd'.
+12-01 21:11:05.901 12458 12468 I vulkan  : CreateInfoWrapper::FilterExtension: already have 'VK_KHR_external_fence_fd'.

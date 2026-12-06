@@ -1,0 +1,16 @@
+runner nice 5 (Mac side; the timings are taken on the phone)
+[07:15:56 WIB] series a56smoke e1t on serial-<redacted>, deadline 2026-11-28 07:30 WIB (1795825856)
+gate ok: battery 100 %, thermal 0
+[07:15:57 WIB] bench a56smoke-e1lite-r0: --method stateless --dots 2001,5000,10000,20001 --dot-size 0.02,0.034,0.06 --res 1 --bloom 1 --repeat 1 --shuffle 301 --cooldown-ms 2000
+launch 20261128T001557Z-a56smoke-e1lite-r0: --bench 20261128T001557Z-a56smoke-e1lite-r0 --label a56smoke-e1lite-r0 --method stateless --dots 2001,5000,10000,20001 --dot-size 0.02,0.034,0.06 --res 1 --bloom 1 --repeat 1 --shuffle 301 --cooldown-ms 2000
+20261128T001557Z-a56smoke-e1lite-r0: done 12 -> results/android/20261128T001557Z-a56smoke-e1lite-r0
+gate ok: battery 100 %, thermal 0
+[07:17:08 WIB] bench a56smoke-e1lite-r1: --method stateless --dots 2001,5000,10000,20001 --dot-size 0.02,0.034,0.06 --res 1 --bloom 1 --repeat 1 --shuffle 302 --cooldown-ms 2000
+launch 20261128T001708Z-a56smoke-e1lite-r1: --bench 20261128T001708Z-a56smoke-e1lite-r1 --label a56smoke-e1lite-r1 --method stateless --dots 2001,5000,10000,20001 --dot-size 0.02,0.034,0.06 --res 1 --bloom 1 --repeat 1 --shuffle 302 --cooldown-ms 2000
+20261128T001708Z-a56smoke-e1lite-r1: done 12 -> results/android/20261128T001708Z-a56smoke-e1lite-r1
+gate ok: battery 100 %, thermal 0
+[07:18:19 WIB] bench a56smoke-e1lite-r2: --method stateless --dots 2001,5000,10000,20001 --dot-size 0.02,0.034,0.06 --res 1 --bloom 1 --repeat 1 --shuffle 303 --cooldown-ms 2000
+launch 20261128T001819Z-a56smoke-e1lite-r2: --bench 20261128T001819Z-a56smoke-e1lite-r2 --label a56smoke-e1lite-r2 --method stateless --dots 2001,5000,10000,20001 --dot-size 0.02,0.034,0.06 --res 1 --bloom 1 --repeat 1 --shuffle 303 --cooldown-ms 2000
+20261128T001819Z-a56smoke-e1lite-r2: done 12 -> results/android/20261128T001819Z-a56smoke-e1lite-r2
+[07:19:29 WIB] e1t done: 3 launches, 0 failed or gated; stopped early: 0
+[07:19:31 WIB] series end (e1t)

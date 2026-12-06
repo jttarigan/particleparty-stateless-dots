@@ -1,0 +1,1 @@
+done capture fold8-fld-tri-d128.png validation-errors 0

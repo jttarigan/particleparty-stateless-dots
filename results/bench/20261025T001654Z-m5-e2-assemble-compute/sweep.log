@@ -1,0 +1,19 @@
+[2026-10-25T00:16:54.946420+00:00] repeat 0: loadavg { 2.19 2.08 1.90 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001654Z-m5-e2-assemble-compute --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method compute --dots 20000,80000 --label m5-e2-assemble-compute_r0
+bench m5-e2-assemble-compute_r0: 2 runs, method compute, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 compute E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.421 p95 0.638 ms  cpu 0.041  sim 0.000  wall 0.694 ms/frame  (10 passes)  thermal=fair
+run   2/2 compute E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.966 p95 1.195 ms  cpu 0.074  sim 0.001  wall 1.293 ms/frame  (6 passes)  thermal=fair
+summary: results/bench/20261025T001654Z-m5-e2-assemble-compute/summary.csv
+[2026-10-25T00:16:58.187870+00:00] repeat 1: loadavg { 2.41 2.13 1.92 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001654Z-m5-e2-assemble-compute --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method compute --dots 20000,80000 --label m5-e2-assemble-compute_r1
+bench m5-e2-assemble-compute_r1: 2 runs, method compute, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 compute E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.420 p95 0.633 ms  cpu 0.046  sim 0.001  wall 0.697 ms/frame  (10 passes)  thermal=fair
+run   2/2 compute E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.966 p95 1.192 ms  cpu 0.073  sim 0.001  wall 1.291 ms/frame  (6 passes)  thermal=fair
+summary: results/bench/20261025T001654Z-m5-e2-assemble-compute/summary.csv
+[2026-10-25T00:17:01.433520+00:00] repeat 2: loadavg { 2.41 2.13 1.92 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001654Z-m5-e2-assemble-compute --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method compute --dots 20000,80000 --label m5-e2-assemble-compute_r2
+bench m5-e2-assemble-compute_r2: 2 runs, method compute, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 compute E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.422 p95 0.636 ms  cpu 0.047  sim 0.001  wall 0.706 ms/frame  (10 passes)  thermal=fair
+run   2/2 compute E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.967 p95 1.193 ms  cpu 0.073  sim 0.001  wall 1.292 ms/frame  (6 passes)  thermal=fair
+summary: results/bench/20261025T001654Z-m5-e2-assemble-compute/summary.csv
+done in 9.7 s

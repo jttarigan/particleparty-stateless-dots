@@ -1,0 +1,5 @@
+runner nice 0 (Mac side; the timings are taken on the phone)
+[05:34:17 WIB] series a56 e2 on serial-<redacted>, deadline 2026-11-29 06:55 WIB (1795910117)
+apk: want ParticleParty.apk 3d3cf190dd95019b03ffe119e4246a91, installed 68496d328411902a73adeeb7437bbf43
+REFUSED: installed APK is not ParticleParty.apk (android_eval.sh SERIAL install <apk>)
+[05:34:18 WIB] series end (e2)

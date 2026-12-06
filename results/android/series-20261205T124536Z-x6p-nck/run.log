@@ -1,0 +1,64 @@
+runner nice 0 (Mac side; the timings are taken on the phone)
+[19:45:36 WIB] series x6p nck on serial-<redacted>, deadline 2026-12-05 20:50 WIB (1796478600)
+apk dir: android/build
+apk: want ParticleParty.apk 4d1e6cbdfee70e767eadf8c5dea44f29, installed 4d1e6cbdfee70e767eadf8c5dea44f29
+screen: stay_on_while_plugged_in=15 screen_off_timeout=600000 ms
+mac load: { 4.48 4.10 4.32 }
+other lab apps: 1 josta packages installed
+note: traced_probes running (Perfetto)
+gate ok: battery 100 %, thermal 0
+[19:45:37 WIB] bench x6p-nck-stateless-def-r0: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 601 --cooldown-ms 2000
+20261205T124537Z-x6p-nck-stateless-def-r0: done 14 -> results/android/20261205T124537Z-x6p-nck-stateless-def-r0
+gate ok: battery 100 %, thermal 0
+[19:47:21 WIB] bench x6p-nck-compute-def-r0: --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 601 --cooldown-ms 2000
+20261205T124721Z-x6p-nck-compute-def-r0: done 14 -> results/android/20261205T124721Z-x6p-nck-compute-def-r0
+gate ok: battery 100 %, thermal 0
+[19:49:05 WIB] bench x6p-nck-cpu-def-r0: --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 601 --cooldown-ms 2000
+20261205T124905Z-x6p-nck-cpu-def-r0: done 14 -> results/android/20261205T124905Z-x6p-nck-cpu-def-r0
+gate ok: battery 100 %, thermal 0
+[19:51:32 WIB] bench x6p-nck-stateless-off-r0: --method stateless --compression off --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 601 --cooldown-ms 2000
+20261205T125132Z-x6p-nck-stateless-off-r0: done 14 -> results/android/20261205T125132Z-x6p-nck-stateless-off-r0
+gate ok: battery 100 %, thermal 0
+[19:53:22 WIB] bench x6p-nck-compute-off-r0: --method compute --compression off --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 601 --cooldown-ms 2000
+20261205T125322Z-x6p-nck-compute-off-r0: done 14 -> results/android/20261205T125322Z-x6p-nck-compute-off-r0
+gate ok: battery 100 %, thermal 0
+[19:55:07 WIB] bench x6p-nck-cpu-off-r0: --method cpu --compression off --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 601 --cooldown-ms 2000
+20261205T125507Z-x6p-nck-cpu-off-r0: done 14 -> results/android/20261205T125507Z-x6p-nck-cpu-off-r0
+gate ok: battery 100 %, thermal 0
+[19:57:23 WIB] bench x6p-nck-compute-off-r1: --method compute --compression off --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 602 --cooldown-ms 2000
+20261205T125723Z-x6p-nck-compute-off-r1: done 14 -> results/android/20261205T125723Z-x6p-nck-compute-off-r1
+gate ok: battery 100 %, thermal 0
+[19:59:08 WIB] bench x6p-nck-cpu-off-r1: --method cpu --compression off --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 602 --cooldown-ms 2000
+20261205T125908Z-x6p-nck-cpu-off-r1: done 14 -> results/android/20261205T125908Z-x6p-nck-cpu-off-r1
+gate ok: battery 100 %, thermal 0
+[20:01:40 WIB] bench x6p-nck-stateless-off-r1: --method stateless --compression off --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 602 --cooldown-ms 2000
+20261205T130140Z-x6p-nck-stateless-off-r1: done 14 -> results/android/20261205T130140Z-x6p-nck-stateless-off-r1
+gate ok: battery 100 %, thermal 0
+[20:03:31 WIB] bench x6p-nck-compute-def-r1: --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 602 --cooldown-ms 2000
+20261205T130331Z-x6p-nck-compute-def-r1: done 14 -> results/android/20261205T130331Z-x6p-nck-compute-def-r1
+gate ok: battery 100 %, thermal 0
+[20:05:15 WIB] bench x6p-nck-cpu-def-r1: --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 602 --cooldown-ms 2000
+20261205T130515Z-x6p-nck-cpu-def-r1: done 14 -> results/android/20261205T130515Z-x6p-nck-cpu-def-r1
+gate ok: battery 100 %, thermal 0
+[20:07:43 WIB] bench x6p-nck-stateless-def-r1: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 602 --cooldown-ms 2000
+20261205T130743Z-x6p-nck-stateless-def-r1: done 14 -> results/android/20261205T130743Z-x6p-nck-stateless-def-r1
+gate ok: battery 100 %, thermal 0
+[20:09:27 WIB] bench x6p-nck-cpu-def-r2: --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 603 --cooldown-ms 2000
+20261205T130927Z-x6p-nck-cpu-def-r2: done 14 -> results/android/20261205T130927Z-x6p-nck-cpu-def-r2
+gate ok: battery 100 %, thermal 0
+[20:12:02 WIB] bench x6p-nck-stateless-def-r2: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 603 --cooldown-ms 2000
+20261205T131202Z-x6p-nck-stateless-def-r2: done 14 -> results/android/20261205T131202Z-x6p-nck-stateless-def-r2
+gate ok: battery 100 %, thermal 0
+[20:13:50 WIB] bench x6p-nck-compute-def-r2: --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 603 --cooldown-ms 2000
+20261205T131350Z-x6p-nck-compute-def-r2: done 14 -> results/android/20261205T131350Z-x6p-nck-compute-def-r2
+gate ok: battery 100 %, thermal 0
+[20:15:29 WIB] bench x6p-nck-cpu-off-r2: --method cpu --compression off --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 603 --cooldown-ms 2000
+20261205T131529Z-x6p-nck-cpu-off-r2: done 14 -> results/android/20261205T131529Z-x6p-nck-cpu-off-r2
+gate ok: battery 100 %, thermal 0
+[20:18:08 WIB] bench x6p-nck-stateless-off-r2: --method stateless --compression off --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 603 --cooldown-ms 2000
+20261205T131808Z-x6p-nck-stateless-off-r2: done 14 -> results/android/20261205T131808Z-x6p-nck-stateless-off-r2
+gate ok: battery 100 %, thermal 0
+[20:19:52 WIB] bench x6p-nck-compute-off-r2: --method compute --compression off --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 603 --cooldown-ms 2000
+20261205T131952Z-x6p-nck-compute-off-r2: done 14 -> results/android/20261205T131952Z-x6p-nck-compute-off-r2
+[20:21:36 WIB] nck done: 18 planned launches, 0 not ok (failed, gated, skipped); stopped early: 0
+[20:21:37 WIB] series end (nck)

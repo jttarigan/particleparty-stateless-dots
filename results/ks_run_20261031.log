@@ -1,0 +1,836 @@
+[23:54:45 WIB] preflight (<udid-iphone17promax>, ks, size 1170x2532)
+# Bench summary (1 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 1 | 0.662 | 1.770 | 0.000 | 0.142 | 0.002 | 1.314 | 331.0 |
+
+
+written results/bench/20261031T165445Z-ks-preflight/summary.md
+utc 2026-10-31T16:54:45.606539+00:00
+device <device-name> 17 Pro Max iPhone18,2 cpu arm64e os 26.6.2 build 23G90 thinning iPhone18,2
+args --udid <udid-iphone17promax> --repeat 1 --label ks-preflight --dots 2000 --bloom 1 --size 1170x2532 --bench-timeout 180
+
+[23:54:45] repeat 1/1 launching
+  finished in 20 s
+pulled
+results: results/bench/20261031T165445Z-ks-preflight
+[23:55:06 WIB] power: thermal=nominal battery=0.80 unplugged lowPower=0
+[23:55:06 WIB] eval 1 flow grid
+# Bench summary (216 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.02 / res 0.5 @ 1170x2532 / bloom 0 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 0.737 | 0.739 | 0.002 | 0.149 | 0.003 | 1.285 | 368.1 |
+| 5001 | 3 | 0.786 | 0.787 | 0.001 | 0.149 | 0.003 | 1.336 | 157.1 |
+| 10001 | 3 | 0.931 | 0.934 | 0.001 | 0.152 | 0.003 | 1.470 | 93.1 |
+| 20001 | 3 | 1.226 | 1.232 | 0.001 | 0.151 | 0.003 | 1.785 | 61.3 |
+| 40001 | 3 | 1.268 | 1.774 | 0.015 | 0.152 | 0.003 | 1.750 | 31.7 |
+| 80001 | 3 | 1.012 | 1.090 | 0.172 | 0.150 | 0.003 | 1.429 | 12.6 |
+
+fit: gpu p50 = 0.905 ms + 3.38 ns/dot x dots (R^2 0.208); dots for a 16.7 ms frame alone: 4657493, for 8 ms (half budget): 2096127
+cpu fit: cpu p50 = 0.150 ms + 0.00 ns/dot x dots (R^2 0.000)
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.02 / res 0.5 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 0.475 | 1.005 | 0.576 | 0.333 | 0.003 | 1.254 | 237.4 |
+| 5001 | 3 | 1.058 | 1.065 | 0.001 | 0.344 | 0.003 | 1.810 | 211.6 |
+| 10001 | 3 | 1.212 | 1.219 | 0.002 | 0.344 | 0.003 | 1.964 | 121.2 |
+| 20001 | 3 | 1.517 | 1.525 | 0.001 | 0.344 | 0.003 | 2.268 | 75.8 |
+| 40001 | 3 | 1.738 | 2.139 | 0.631 | 0.348 | 0.003 | 2.500 | 43.5 |
+| 80001 | 3 | 1.630 | 1.842 | 0.171 | 0.347 | 0.003 | 2.296 | 20.4 |
+
+fit: gpu p50 = 0.982 ms + 11.08 ns/dot x dots (R^2 0.498); dots for a 16.7 ms frame alone: 1416460, for 8 ms (half budget): 633659
+cpu fit: cpu p50 = 0.340 ms + 0.12 ns/dot x dots (R^2 0.400)
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.02 / res 1 @ 1170x2532 / bloom 0 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 1.013 | 1.014 | 0.011 | 0.151 | 0.003 | 1.569 | 506.1 |
+| 5001 | 3 | 1.061 | 1.062 | 0.002 | 0.150 | 0.003 | 1.619 | 212.1 |
+| 10001 | 3 | 1.141 | 1.143 | 0.001 | 0.150 | 0.003 | 1.691 | 114.1 |
+| 20001 | 3 | 1.461 | 1.468 | 0.002 | 0.153 | 0.003 | 2.022 | 73.0 |
+| 40001 | 3 | 1.199 | 1.509 | 0.046 | 0.152 | 0.003 | 1.796 | 30.0 |
+| 80001 | 3 | 0.954 | 0.968 | 0.085 | 0.147 | 0.003 | 1.325 | 11.9 |
+
+fit: gpu p50 = 1.176 ms + -1.46 ns/dot x dots (R^2 0.057); dots for a 16.7 ms frame alone: n/a, for 8 ms (half budget): n/a
+cpu fit: cpu p50 = 0.152 ms + -0.04 ns/dot x dots (R^2 0.362)
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.02 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 1.768 | 1.772 | 0.026 | 0.344 | 0.003 | 2.510 | 883.5 |
+| 5001 | 3 | 1.822 | 1.827 | 0.001 | 0.343 | 0.003 | 2.569 | 364.3 |
+| 10001 | 3 | 1.911 | 1.921 | 0.022 | 0.345 | 0.003 | 2.497 | 191.1 |
+| 20001 | 3 | 1.578 | 2.290 | 0.729 | 0.347 | 0.003 | 2.533 | 78.9 |
+| 40001 | 3 | 1.507 | 1.657 | 0.603 | 0.345 | 0.003 | 2.123 | 37.7 |
+| 80001 | 3 | 1.510 | 1.625 | 0.049 | 0.347 | 0.003 | 2.119 | 18.9 |
+
+fit: gpu p50 = 1.800 ms + -4.48 ns/dot x dots (R^2 0.588); dots for a 16.7 ms frame alone: n/a, for 8 ms (half budget): n/a
+cpu fit: cpu p50 = 0.344 ms + 0.03 ns/dot x dots (R^2 0.293)
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.034 / res 0.5 @ 1170x2532 / bloom 0 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 0.737 | 0.739 | 0.003 | 0.148 | 0.003 | 1.287 | 368.2 |
+| 5001 | 3 | 0.801 | 0.804 | 0.001 | 0.149 | 0.003 | 1.345 | 160.2 |
+| 10001 | 3 | 0.955 | 0.959 | 0.001 | 0.152 | 0.003 | 1.524 | 95.5 |
+| 20001 | 3 | 1.271 | 1.279 | 0.002 | 0.151 | 0.003 | 1.832 | 63.5 |
+| 40001 | 3 | 1.329 | 1.341 | 0.251 | 0.153 | 0.003 | 1.772 | 33.2 |
+| 80001 | 3 | 1.046 | 1.265 | 0.102 | 0.148 | 0.003 | 1.448 | 13.1 |
+
+fit: gpu p50 = 0.924 ms + 3.77 ns/dot x dots (R^2 0.216); dots for a 16.7 ms frame alone: 4172989, for 8 ms (half budget): 1875206
+cpu fit: cpu p50 = 0.150 ms + -0.00 ns/dot x dots (R^2 0.001)
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.034 / res 0.5 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 1.001 | 1.007 | 0.007 | 0.345 | 0.003 | 1.740 | 500.4 |
+| 5001 | 3 | 1.075 | 1.082 | 0.001 | 0.346 | 0.003 | 1.830 | 215.1 |
+| 10001 | 3 | 1.241 | 1.250 | 0.004 | 0.347 | 0.003 | 1.982 | 124.1 |
+| 20001 | 3 | 1.568 | 1.579 | 0.003 | 0.344 | 0.003 | 2.321 | 78.4 |
+| 40001 | 3 | 1.567 | 2.257 | 0.012 | 0.347 | 0.003 | 2.507 | 39.2 |
+| 80001 | 3 | 1.574 | 1.808 | 0.022 | 0.348 | 0.003 | 2.261 | 19.7 |
+
+fit: gpu p50 = 1.162 ms + 6.72 ns/dot x dots (R^2 0.566); dots for a 16.7 ms frame alone: 2308779, for 8 ms (half budget): 1018013
+cpu fit: cpu p50 = 0.345 ms + 0.03 ns/dot x dots (R^2 0.467)
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 0 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 1.013 | 1.014 | 0.002 | 0.148 | 0.003 | 1.567 | 506.2 |
+| 5001 | 3 | 1.061 | 1.062 | 0.002 | 0.150 | 0.003 | 1.614 | 212.2 |
+| 10001 | 3 | 1.161 | 1.166 | 0.000 | 0.149 | 0.003 | 1.720 | 116.1 |
+| 20001 | 3 | 1.412 | 1.572 | 0.213 | 0.151 | 0.003 | 1.899 | 70.6 |
+| 40001 | 3 | 1.282 | 1.306 | 0.083 | 0.152 | 0.003 | 1.692 | 32.0 |
+| 80001 | 3 | 1.043 | 1.106 | 0.008 | 0.148 | 0.003 | 1.438 | 13.0 |
+
+fit: gpu p50 = 1.165 ms + -0.12 ns/dot x dots (R^2 0.001); dots for a 16.7 ms frame alone: n/a, for 8 ms (half budget): n/a
+cpu fit: cpu p50 = 0.150 ms + -0.01 ns/dot x dots (R^2 0.026)
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 1.769 | 1.773 | 0.001 | 0.346 | 0.003 | 2.515 | 883.9 |
+| 5001 | 3 | 1.827 | 1.833 | 0.002 | 0.346 | 0.003 | 2.577 | 365.4 |
+| 10001 | 3 | 1.978 | 1.989 | 0.002 | 0.348 | 0.003 | 2.723 | 197.7 |
+| 20001 | 3 | 1.641 | 2.345 | 0.015 | 0.348 | 0.003 | 2.477 | 82.1 |
+| 40001 | 3 | 1.469 | 1.781 | 0.013 | 0.347 | 0.003 | 2.189 | 36.7 |
+| 80001 | 3 | 1.570 | 1.645 | 0.288 | 0.346 | 0.003 | 2.078 | 19.6 |
+
+fit: gpu p50 = 1.820 ms + -4.23 ns/dot x dots (R^2 0.461); dots for a 16.7 ms frame alone: n/a, for 8 ms (half budget): n/a
+cpu fit: cpu p50 = 0.347 ms + 0.00 ns/dot x dots (R^2 0.005)
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.06 / res 0.5 @ 1170x2532 / bloom 0 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 0.737 | 0.740 | 0.002 | 0.149 | 0.003 | 1.289 | 368.4 |
+| 5001 | 3 | 0.823 | 0.826 | 0.001 | 0.150 | 0.003 | 1.374 | 164.6 |
+| 10001 | 3 | 0.998 | 1.002 | 0.001 | 0.149 | 0.003 | 1.552 | 99.8 |
+| 20001 | 3 | 1.358 | 1.368 | 0.001 | 0.152 | 0.003 | 1.919 | 67.9 |
+| 40001 | 3 | 1.172 | 1.456 | 0.022 | 0.153 | 0.003 | 1.757 | 29.3 |
+| 80001 | 3 | 0.942 | 1.011 | 0.041 | 0.150 | 0.003 | 1.337 | 11.8 |
+
+fit: gpu p50 = 0.963 ms + 1.62 ns/dot x dots (R^2 0.044); dots for a 16.7 ms frame alone: 9690737, for 8 ms (half budget): 4341748
+cpu fit: cpu p50 = 0.150 ms + 0.01 ns/dot x dots (R^2 0.061)
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.06 / res 0.5 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 1.004 | 1.010 | 0.000 | 0.344 | 0.003 | 1.758 | 501.9 |
+| 5001 | 3 | 1.100 | 1.108 | 0.001 | 0.346 | 0.003 | 1.853 | 220.0 |
+| 10001 | 3 | 1.296 | 1.305 | 0.002 | 0.346 | 0.003 | 2.049 | 129.6 |
+| 20001 | 3 | 1.659 | 1.672 | 0.001 | 0.345 | 0.003 | 2.407 | 82.9 |
+| 40001 | 3 | 1.663 | 2.214 | 0.007 | 0.348 | 0.003 | 2.524 | 41.6 |
+| 80001 | 3 | 1.571 | 1.736 | 0.044 | 0.346 | 0.003 | 2.238 | 19.6 |
+
+fit: gpu p50 = 1.212 ms + 6.52 ns/dot x dots (R^2 0.447); dots for a 16.7 ms frame alone: 2369909, for 8 ms (half budget): 1040710
+cpu fit: cpu p50 = 0.345 ms + 0.02 ns/dot x dots (R^2 0.224)
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.06 / res 1 @ 1170x2532 / bloom 0 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 1.013 | 1.015 | 0.003 | 0.150 | 0.003 | 1.568 | 506.4 |
+| 5001 | 3 | 1.062 | 1.064 | 0.002 | 0.152 | 0.003 | 1.625 | 212.5 |
+| 10001 | 3 | 1.285 | 1.291 | 0.001 | 0.152 | 0.003 | 1.845 | 128.5 |
+| 20001 | 3 | 1.286 | 1.290 | 0.000 | 0.153 | 0.003 | 1.799 | 64.3 |
+| 40001 | 3 | 1.060 | 1.065 | 0.321 | 0.148 | 0.003 | 1.413 | 26.5 |
+| 80001 | 3 | 1.351 | 1.359 | 0.002 | 0.149 | 0.003 | 1.730 | 16.9 |
+
+fit: gpu p50 = 1.107 ms + 2.65 ns/dot x dots (R^2 0.289); dots for a 16.7 ms frame alone: 5880565, for 8 ms (half budget): 2604516
+cpu fit: cpu p50 = 0.152 ms + -0.04 ns/dot x dots (R^2 0.334)
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.06 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 1.770 | 1.776 | 0.013 | 0.344 | 0.003 | 2.516 | 884.5 |
+| 5001 | 3 | 1.875 | 1.884 | 0.000 | 0.346 | 0.003 | 2.600 | 375.0 |
+| 10001 | 3 | 2.074 | 2.161 | 0.709 | 0.347 | 0.003 | 2.719 | 207.3 |
+| 20001 | 3 | 1.481 | 1.858 | 0.103 | 0.349 | 0.003 | 2.212 | 74.1 |
+| 40001 | 3 | 1.542 | 1.726 | 0.196 | 0.346 | 0.003 | 2.041 | 38.5 |
+| 80001 | 3 | 1.527 | 1.537 | 0.001 | 0.345 | 0.003 | 2.102 | 19.1 |
+
+fit: gpu p50 = 1.839 ms + -4.88 ns/dot x dots (R^2 0.381); dots for a 16.7 ms frame alone: n/a, for 8 ms (half budget): n/a
+cpu fit: cpu p50 = 0.347 ms + -0.01 ns/dot x dots (R^2 0.057)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone18,2 | Apple A19 Pro GPU | stateless | 0 | flow | ring | 0.02 | 0.5 | 0 | 0.905 | 3.38 | 0.208 | 2096127 | 0.150 | 0.00 |
+| iPhone18,2 | Apple A19 Pro GPU | stateless | 0 | flow | ring | 0.02 | 0.5 | 1 | 0.982 | 11.08 | 0.498 | 633659 | 0.340 | 0.12 |
+| iPhone18,2 | Apple A19 Pro GPU | stateless | 0 | flow | ring | 0.02 | 1 | 0 | 1.176 | -1.46 | 0.057 | n/a | 0.152 | -0.04 |
+| iPhone18,2 | Apple A19 Pro GPU | stateless | 0 | flow | ring | 0.02 | 1 | 1 | 1.800 | -4.48 | 0.588 | n/a | 0.344 | 0.03 |
+| iPhone18,2 | Apple A19 Pro GPU | stateless | 0 | flow | ring | 0.034 | 0.5 | 0 | 0.924 | 3.77 | 0.216 | 1875206 | 0.150 | -0.00 |
+| iPhone18,2 | Apple A19 Pro GPU | stateless | 0 | flow | ring | 0.034 | 0.5 | 1 | 1.162 | 6.72 | 0.566 | 1018013 | 0.345 | 0.03 |
+| iPhone18,2 | Apple A19 Pro GPU | stateless | 0 | flow | ring | 0.034 | 1 | 0 | 1.165 | -0.12 | 0.001 | n/a | 0.150 | -0.01 |
+| iPhone18,2 | Apple A19 Pro GPU | stateless | 0 | flow | ring | 0.034 | 1 | 1 | 1.820 | -4.23 | 0.461 | n/a | 0.347 | 0.00 |
+| iPhone18,2 | Apple A19 Pro GPU | stateless | 0 | flow | ring | 0.06 | 0.5 | 0 | 0.963 | 1.62 | 0.044 | 4341748 | 0.150 | 0.01 |
+| iPhone18,2 | Apple A19 Pro GPU | stateless | 0 | flow | ring | 0.06 | 0.5 | 1 | 1.212 | 6.52 | 0.447 | 1040710 | 0.345 | 0.02 |
+| iPhone18,2 | Apple A19 Pro GPU | stateless | 0 | flow | ring | 0.06 | 1 | 0 | 1.107 | 2.65 | 0.289 | 2604516 | 0.152 | -0.04 |
+| iPhone18,2 | Apple A19 Pro GPU | stateless | 0 | flow | ring | 0.06 | 1 | 1 | 1.839 | -4.88 | 0.381 | n/a | 0.347 | -0.01 |
+
+written results/bench/20261031T165506Z-ks-flow/summary.md
+utc 2026-10-31T16:55:06.640163+00:00
+device <device-name> 17 Pro Max iPhone18,2 cpu arm64e os 26.6.2 build 23G90 thinning iPhone18,2
+args --udid <udid-iphone17promax> --size 1170x2532 --repeat 3 --label ks-flow --dots 2000,5000,10000,20000,40000,80000 --dot-size 0.02,0.034,0.06 --res 0.5,1 --bloom 1,0
+
+[23:55:06] repeat 1/3 launching
+  finished in 148 s
+[23:57:35] repeat 2/3 launching
+  finished in 142 s
+[23:59:56] repeat 3/3 launching
+  finished in 143 s
+pulled
+results: results/bench/20261031T165506Z-ks-flow
+[00:02:35 WIB] eval 1 entities
+# Bench summary (8 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / ring x1001 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 40001 | 2 | 1.841 | 2.009 | 0.236 | 0.376 | 0.036 | 2.560 | 46.0 |
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 40001 | 2 | 1.610 | 1.783 | 0.081 | 0.345 | 0.003 | 2.243 | 40.3 |
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / ring x401 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 40001 | 2 | 1.708 | 1.771 | 0.072 | 0.356 | 0.010 | 2.314 | 42.7 |
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / ring x41 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 40001 | 2 | 1.246 | 1.807 | 0.385 | 0.341 | 0.002 | 1.825 | 31.1 |
+
+
+written results/bench/20261031T170235Z-ks-entities/summary.md
+utc 2026-10-31T17:02:36.193263+00:00
+device <device-name> 17 Pro Max iPhone18,2 cpu arm64e os 26.6.2 build 23G90 thinning iPhone18,2
+args --udid <udid-iphone17promax> --size 1170x2532 --repeat 2 --label ks-entities --entities 40,100,400,1000 --dots 40000
+
+[00:02:36] repeat 1/2 launching
+  finished in 20 s
+[00:02:55] repeat 2/2 launching
+  finished in 20 s
+pulled
+results: results/bench/20261031T170235Z-ks-entities
+[00:03:17 WIB] eval 2
+[00:03:17 WIB] --label ks-e2-flow-stateless --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+# Bench summary (42 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 0 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 1.012 | 1.014 | 0.001 | 0.148 | 0.003 | 1.561 | 506.0 |
+| 5001 | 3 | 1.060 | 1.061 | 0.010 | 0.149 | 0.003 | 1.603 | 211.9 |
+| 10001 | 3 | 1.159 | 1.164 | 0.001 | 0.147 | 0.003 | 1.707 | 115.9 |
+| 20001 | 3 | 1.320 | 1.568 | 0.261 | 0.147 | 0.003 | 1.865 | 66.0 |
+| 40001 | 3 | 1.271 | 1.302 | 0.009 | 0.150 | 0.003 | 1.681 | 31.8 |
+| 80001 | 3 | 1.039 | 1.071 | 0.040 | 0.147 | 0.003 | 1.426 | 13.0 |
+| 102401 | 3 | 1.279 | 1.332 | 0.002 | 0.147 | 0.003 | 1.668 | 12.5 |
+
+fit: gpu p50 = 1.129 ms + 0.91 ns/dot x dots (R^2 0.080); dots for a 16.7 ms frame alone: 16999575, for 8 ms (half budget): 7515792
+cpu fit: cpu p50 = 0.148 ms + -0.01 ns/dot x dots (R^2 0.102)
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 1.500 | 1.772 | 1.295 | 0.339 | 0.003 | 1.806 | 749.7 |
+| 5001 | 3 | 1.827 | 1.834 | 0.002 | 0.344 | 0.003 | 2.573 | 365.2 |
+| 10001 | 3 | 1.960 | 1.982 | 0.043 | 0.345 | 0.003 | 2.596 | 196.0 |
+| 20001 | 3 | 1.644 | 2.192 | 0.014 | 0.347 | 0.003 | 2.499 | 82.2 |
+| 40001 | 3 | 1.456 | 1.776 | 0.008 | 0.347 | 0.003 | 2.164 | 36.4 |
+| 80001 | 3 | 1.247 | 1.532 | 0.124 | 0.347 | 0.003 | 1.912 | 15.6 |
+| 102401 | 3 | 1.466 | 1.530 | 0.042 | 0.346 | 0.003 | 2.057 | 14.3 |
+
+fit: gpu p50 = 1.738 ms + -4.10 ns/dot x dots (R^2 0.446); dots for a 16.7 ms frame alone: n/a, for 8 ms (half budget): n/a
+cpu fit: cpu p50 = 0.344 ms + 0.04 ns/dot x dots (R^2 0.322)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone18,2 | Apple A19 Pro GPU | stateless | 0 | flow | ring | 0.034 | 1 | 0 | 1.129 | 0.91 | 0.080 | 7515792 | 0.148 | -0.01 |
+| iPhone18,2 | Apple A19 Pro GPU | stateless | 0 | flow | ring | 0.034 | 1 | 1 | 1.738 | -4.10 | 0.446 | n/a | 0.344 | 0.04 |
+
+written results/bench/20261031T170317Z-ks-e2-flow-stateless/summary.md
+utc 2026-10-31T17:03:18.447539+00:00
+device <device-name> 17 Pro Max iPhone18,2 cpu arm64e os 26.6.2 build 23G90 thinning iPhone18,2
+args --udid <udid-iphone17promax> --repeat 3 --size 1170x2532 --label ks-e2-flow-stateless --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+
+[00:03:18] repeat 1/3 launching
+  finished in 43 s
+[00:04:00] repeat 2/3 launching
+  finished in 43 s
+[00:04:44] repeat 3/3 launching
+  finished in 42 s
+pulled
+results: results/bench/20261031T170317Z-ks-e2-flow-stateless
+[00:05:30 WIB] --label ks-e2-flow-compute --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+# Bench summary (42 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / compute / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 0 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 1.022 | 1.023 | 0.002 | 0.191 | 0.003 | 1.639 | 510.6 |
+| 5001 | 3 | 1.076 | 1.078 | 0.000 | 0.196 | 0.003 | 1.697 | 215.2 |
+| 10001 | 3 | 1.184 | 1.190 | 0.001 | 0.190 | 0.003 | 1.804 | 118.4 |
+| 20001 | 3 | 1.604 | 1.614 | 0.024 | 0.194 | 0.003 | 2.217 | 80.2 |
+| 40001 | 3 | 1.340 | 1.355 | 0.005 | 0.191 | 0.003 | 1.872 | 33.5 |
+| 80001 | 3 | 1.104 | 1.113 | 0.023 | 0.189 | 0.003 | 1.525 | 13.8 |
+| 102401 | 3 | 1.351 | 1.383 | 0.017 | 0.187 | 0.003 | 1.758 | 13.2 |
+
+fit: gpu p50 = 1.201 ms + 1.05 ns/dot x dots (R^2 0.042); dots for a 16.7 ms frame alone: 14699936, for 8 ms (half budget): 6460907
+cpu fit: cpu p50 = 0.193 ms + -0.06 ns/dot x dots (R^2 0.607)
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / compute / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 0.451 | 1.790 | 0.004 | 0.379 | 0.003 | 1.563 | 225.4 |
+| 5001 | 3 | 1.843 | 1.849 | 0.002 | 0.387 | 0.003 | 2.642 | 368.6 |
+| 10001 | 3 | 1.990 | 2.004 | 0.003 | 0.389 | 0.003 | 2.782 | 199.0 |
+| 20001 | 3 | 1.925 | 2.485 | 0.173 | 0.388 | 0.003 | 2.778 | 96.2 |
+| 40001 | 3 | 1.627 | 1.823 | 0.090 | 0.384 | 0.003 | 2.287 | 40.7 |
+| 80001 | 3 | 1.387 | 1.573 | 0.034 | 0.385 | 0.003 | 2.044 | 17.3 |
+| 102401 | 3 | 1.516 | 1.593 | 0.065 | 0.383 | 0.003 | 2.147 | 14.8 |
+
+fit: gpu p50 = 1.527 ms + 0.19 ns/dot x dots (R^2 0.000); dots for a 16.7 ms frame alone: 79595214, for 8 ms (half budget): 34023394
+cpu fit: cpu p50 = 0.385 ms + -0.02 ns/dot x dots (R^2 0.040)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone18,2 | Apple A19 Pro GPU | compute | 0 | flow | ring | 0.034 | 1 | 0 | 1.201 | 1.05 | 0.042 | 6460907 | 0.193 | -0.06 |
+| iPhone18,2 | Apple A19 Pro GPU | compute | 0 | flow | ring | 0.034 | 1 | 1 | 1.527 | 0.19 | 0.000 | 34023394 | 0.385 | -0.02 |
+
+written results/bench/20261031T170530Z-ks-e2-flow-compute/summary.md
+utc 2026-10-31T17:05:30.604406+00:00
+device <device-name> 17 Pro Max iPhone18,2 cpu arm64e os 26.6.2 build 23G90 thinning iPhone18,2
+args --udid <udid-iphone17promax> --repeat 3 --size 1170x2532 --label ks-e2-flow-compute --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+
+[00:05:30] repeat 1/3 launching
+  finished in 43 s
+[00:06:13] repeat 2/3 launching
+  finished in 44 s
+[00:06:57] repeat 3/3 launching
+  finished in 42 s
+pulled
+results: results/bench/20261031T170530Z-ks-e2-flow-compute
+[00:07:45 WIB] --label ks-e2-flow-cpu --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+# Bench summary (42 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / cpu x6 threads / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 0 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 0.998 | 1.000 | 0.001 | 0.385 | 0.003 | 1.796 | 499.0 |
+| 5001 | 3 | 1.047 | 1.048 | 0.001 | 0.619 | 0.003 | 2.086 | 209.4 |
+| 10001 | 3 | 1.148 | 1.153 | 0.001 | 1.013 | 0.003 | 2.591 | 114.7 |
+| 20001 | 3 | 1.552 | 1.562 | 0.002 | 1.367 | 0.002 | 3.534 | 77.6 |
+| 40001 | 3 | 2.388 | 2.402 | 0.004 | 1.667 | 0.003 | 4.624 | 59.7 |
+| 80001 | 3 | 4.113 | 4.150 | 0.003 | 1.946 | 0.002 | 7.207 | 51.4 |
+| 102401 | 3 | 5.083 | 5.139 | 0.006 | 2.470 | 0.002 | 8.975 | 49.6 |
+
+fit: gpu p50 = 0.797 ms + 41.45 ns/dot x dots (R^2 0.998); dots for a 16.7 ms frame alone: 382922, for 8 ms (half budget): 173771
+cpu fit: cpu p50 = 0.699 ms + 17.63 ns/dot x dots (R^2 0.889)
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / cpu x6 threads / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 0.494 | 1.765 | 1.301 | 0.567 | 0.003 | 1.878 | 246.9 |
+| 5001 | 3 | 1.816 | 1.822 | 0.004 | 0.804 | 0.003 | 3.031 | 363.1 |
+| 10001 | 3 | 1.955 | 1.971 | 0.007 | 1.219 | 0.003 | 3.573 | 195.5 |
+| 20001 | 3 | 2.424 | 2.443 | 0.003 | 1.526 | 0.003 | 4.775 | 121.2 |
+| 40001 | 3 | 3.294 | 3.321 | 0.009 | 1.771 | 0.003 | 5.724 | 82.4 |
+| 80001 | 3 | 5.023 | 5.075 | 0.036 | 2.013 | 0.002 | 8.348 | 62.8 |
+| 102401 | 3 | 5.976 | 6.066 | 0.045 | 2.547 | 0.003 | 10.088 | 58.4 |
+
+fit: gpu p50 = 1.239 ms + 47.45 ns/dot x dots (R^2 0.956); dots for a 16.7 ms frame alone: 325218, for 8 ms (half budget): 142490
+cpu fit: cpu p50 = 0.887 ms + 16.32 ns/dot x dots (R^2 0.873)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone18,2 | Apple A19 Pro GPU | cpu | 6 | flow | ring | 0.034 | 1 | 0 | 0.797 | 41.45 | 0.998 | 173771 | 0.699 | 17.63 |
+| iPhone18,2 | Apple A19 Pro GPU | cpu | 6 | flow | ring | 0.034 | 1 | 1 | 1.239 | 47.45 | 0.956 | 142490 | 0.887 | 16.32 |
+
+written results/bench/20261031T170745Z-ks-e2-flow-cpu/summary.md
+utc 2026-10-31T17:07:45.872673+00:00
+device <device-name> 17 Pro Max iPhone18,2 cpu arm64e os 26.6.2 build 23G90 thinning iPhone18,2
+args --udid <udid-iphone17promax> --repeat 3 --size 1170x2532 --label ks-e2-flow-cpu --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+
+[00:07:45] repeat 1/3 launching
+  finished in 54 s
+[00:08:39] repeat 2/3 launching
+  finished in 52 s
+[00:09:32] repeat 3/3 launching
+  finished in 52 s
+pulled
+results: results/bench/20261031T170745Z-ks-e2-flow-cpu
+[00:10:28 WIB] --label ks-e2-flow-cpu1 --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+# Bench summary (42 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / cpu x1 threads / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 0 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 1.001 | 1.002 | 0.001 | 0.680 | 0.003 | 2.094 | 500.0 |
+| 5001 | 3 | 1.049 | 1.050 | 0.010 | 1.460 | 0.003 | 2.935 | 209.7 |
+| 10001 | 3 | 1.151 | 1.159 | 0.007 | 2.098 | 0.002 | 4.046 | 115.1 |
+| 20001 | 3 | 1.552 | 1.565 | 0.010 | 2.735 | 0.002 | 5.122 | 77.6 |
+| 40001 | 3 | 2.391 | 2.405 | 0.014 | 5.265 | 0.003 | 8.340 | 59.8 |
+| 80001 | 3 | 4.096 | 4.116 | 0.012 | 5.393 | 0.002 | 10.497 | 51.2 |
+| 102401 | 3 | 5.060 | 5.094 | 0.025 | 5.341 | 0.002 | 11.054 | 49.4 |
+
+fit: gpu p50 = 0.802 ms + 41.18 ns/dot x dots (R^2 0.998); dots for a 16.7 ms frame alone: 385321, for 8 ms (half budget): 174783
+cpu fit: cpu p50 = 1.618 ms + 44.89 ns/dot x dots (R^2 0.776)
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / cpu x1 threads / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 1.756 | 1.766 | 0.002 | 0.852 | 0.003 | 2.495 | 877.5 |
+| 5001 | 3 | 1.818 | 1.828 | 0.002 | 1.628 | 0.003 | 3.832 | 363.6 |
+| 10001 | 3 | 1.960 | 1.976 | 0.013 | 2.227 | 0.002 | 4.844 | 196.0 |
+| 20001 | 3 | 2.415 | 2.437 | 0.007 | 3.085 | 0.003 | 6.126 | 120.8 |
+| 40001 | 3 | 3.264 | 3.290 | 0.007 | 5.379 | 0.003 | 9.495 | 81.6 |
+| 80001 | 3 | 4.956 | 4.994 | 0.017 | 4.961 | 0.002 | 10.623 | 61.9 |
+| 102401 | 3 | 5.917 | 5.973 | 0.024 | 4.716 | 0.002 | 11.240 | 57.8 |
+
+fit: gpu p50 = 1.598 ms + 42.01 ns/dot x dots (R^2 0.999); dots for a 16.7 ms frame alone: 358768, for 8 ms (half budget): 152385
+cpu fit: cpu p50 = 1.916 ms + 36.38 ns/dot x dots (R^2 0.653)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone18,2 | Apple A19 Pro GPU | cpu | 1 | flow | ring | 0.034 | 1 | 0 | 0.802 | 41.18 | 0.998 | 174783 | 1.618 | 44.89 |
+| iPhone18,2 | Apple A19 Pro GPU | cpu | 1 | flow | ring | 0.034 | 1 | 1 | 1.598 | 42.01 | 0.999 | 152385 | 1.916 | 36.38 |
+
+written results/bench/20261031T171028Z-ks-e2-flow-cpu1/summary.md
+utc 2026-10-31T17:10:28.779315+00:00
+device <device-name> 17 Pro Max iPhone18,2 cpu arm64e os 26.6.2 build 23G90 thinning iPhone18,2
+args --udid <udid-iphone17promax> --repeat 3 --size 1170x2532 --label ks-e2-flow-cpu1 --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+
+[00:10:28] repeat 1/3 launching
+  finished in 52 s
+[00:11:21] repeat 2/3 launching
+  finished in 53 s
+[00:12:14] repeat 3/3 launching
+  finished in 52 s
+pulled
+results: results/bench/20261031T171028Z-ks-e2-flow-cpu1
+[00:13:09 WIB] --label ks-e2-assemble-stateless --method stateless --phase assemble --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase assemble / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 20001 | 3 | 0.696 | 2.419 | 0.071 | 0.344 | 0.003 | 1.777 | 34.8 |
+| 80001 | 3 | 1.339 | 1.492 | 0.047 | 0.344 | 0.003 | 1.911 | 16.7 |
+
+fit: gpu p50 = 0.482 ms + 10.72 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 1509881, for 8 ms (half budget): 701238
+cpu fit: cpu p50 = 0.344 ms + 0.01 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone18,2 | Apple A19 Pro GPU | stateless | 0 | assemble | ring | 0.034 | 1 | 1 | 0.482 | 10.72 | 1.000 | 701238 | 0.344 | 0.01 |
+
+written results/bench/20261031T171309Z-ks-e2-assemble-stateless/summary.md
+utc 2026-10-31T17:13:09.625913+00:00
+device <device-name> 17 Pro Max iPhone18,2 cpu arm64e os 26.6.2 build 23G90 thinning iPhone18,2
+args --udid <udid-iphone17promax> --repeat 3 --size 1170x2532 --label ks-e2-assemble-stateless --method stateless --phase assemble --dots 20000,80000
+
+[00:13:09] repeat 1/3 launching
+  finished in 20 s
+[00:13:29] repeat 2/3 launching
+  finished in 24 s
+[00:13:53] repeat 3/3 launching
+  finished in 25 s
+pulled
+results: results/bench/20261031T171309Z-ks-e2-assemble-stateless
+[00:14:25 WIB] --label ks-e2-death-stateless --method stateless --phase death --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase death / ring x200 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 21387 | 3 | 0.770 | 1.980 | 0.293 | 0.344 | 0.005 | 1.799 | 36.0 |
+| 81387 | 3 | 1.621 | 1.675 | 0.008 | 0.345 | 0.005 | 2.194 | 19.9 |
+
+fit: gpu p50 = 0.467 ms + 14.18 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 1142552, for 8 ms (half budget): 531200
+cpu fit: cpu p50 = 0.344 ms + 0.02 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone18,2 | Apple A19 Pro GPU | stateless | 0 | death | ring | 0.034 | 1 | 1 | 0.467 | 14.18 | 1.000 | 531200 | 0.344 | 0.02 |
+
+written results/bench/20261031T171425Z-ks-e2-death-stateless/summary.md
+utc 2026-10-31T17:14:26.316678+00:00
+device <device-name> 17 Pro Max iPhone18,2 cpu arm64e os 26.6.2 build 23G90 thinning iPhone18,2
+args --udid <udid-iphone17promax> --repeat 3 --size 1170x2532 --label ks-e2-death-stateless --method stateless --phase death --dots 20000,80000
+
+[00:14:26] repeat 1/3 launching
+  finished in 25 s
+[00:14:50] repeat 2/3 launching
+  finished in 23 s
+[00:15:14] repeat 3/3 launching
+  finished in 25 s
+pulled
+results: results/bench/20261031T171425Z-ks-e2-death-stateless
+[00:15:45 WIB] --label ks-e2-boss-stateless --method stateless --shape mandala --tier 2 --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / stateless / phase flow / mandala x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 20001 | 3 | 0.869 | 2.472 | 0.234 | 0.344 | 0.003 | 1.891 | 43.4 |
+| 80001 | 3 | 1.302 | 1.391 | 0.004 | 0.346 | 0.003 | 1.894 | 16.3 |
+
+fit: gpu p50 = 0.724 ms + 7.22 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 2208532, for 8 ms (half budget): 1007701
+cpu fit: cpu p50 = 0.344 ms + 0.03 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone18,2 | Apple A19 Pro GPU | stateless | 0 | flow | mandala | 0.034 | 1 | 1 | 0.724 | 7.22 | 1.000 | 1007701 | 0.344 | 0.03 |
+
+written results/bench/20261031T171545Z-ks-e2-boss-stateless/summary.md
+utc 2026-10-31T17:15:46.527275+00:00
+device <device-name> 17 Pro Max iPhone18,2 cpu arm64e os 26.6.2 build 23G90 thinning iPhone18,2
+args --udid <udid-iphone17promax> --repeat 3 --size 1170x2532 --label ks-e2-boss-stateless --method stateless --shape mandala --tier 2 --dots 20000,80000
+
+[00:15:46] repeat 1/3 launching
+  finished in 24 s
+[00:16:10] repeat 2/3 launching
+  finished in 24 s
+[00:16:35] repeat 3/3 launching
+  finished in 24 s
+pulled
+results: results/bench/20261031T171545Z-ks-e2-boss-stateless
+[00:17:05 WIB] --label ks-e2-assemble-compute --method compute --phase assemble --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / compute / phase assemble / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 20001 | 3 | 0.698 | 2.457 | 0.958 | 0.386 | 0.003 | 1.907 | 34.9 |
+| 80001 | 3 | 1.391 | 1.633 | 0.009 | 0.386 | 0.003 | 2.036 | 17.4 |
+
+fit: gpu p50 = 0.467 ms + 11.56 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 1401869, for 8 ms (half budget): 651761
+cpu fit: cpu p50 = 0.386 ms + -0.00 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone18,2 | Apple A19 Pro GPU | compute | 0 | assemble | ring | 0.034 | 1 | 1 | 0.467 | 11.56 | 1.000 | 651761 | 0.386 | -0.00 |
+
+written results/bench/20261031T171705Z-ks-e2-assemble-compute/summary.md
+utc 2026-10-31T17:17:07.141518+00:00
+device <device-name> 17 Pro Max iPhone18,2 cpu arm64e os 26.6.2 build 23G90 thinning iPhone18,2
+args --udid <udid-iphone17promax> --repeat 3 --size 1170x2532 --label ks-e2-assemble-compute --method compute --phase assemble --dots 20000,80000
+
+[00:17:07] repeat 1/3 launching
+  finished in 23 s
+[00:17:30] repeat 2/3 launching
+  finished in 24 s
+[00:17:53] repeat 3/3 launching
+  finished in 25 s
+pulled
+results: results/bench/20261031T171705Z-ks-e2-assemble-compute
+[00:18:22 WIB] --label ks-e2-death-compute --method compute --phase death --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / compute / phase death / ring x200 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 21387 | 3 | 0.790 | 2.472 | 0.739 | 0.408 | 0.005 | 1.895 | 36.9 |
+| 81387 | 3 | 1.681 | 1.754 | 0.007 | 0.406 | 0.005 | 2.327 | 20.7 |
+
+fit: gpu p50 = 0.472 ms + 14.86 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 1090047, for 8 ms (half budget): 506602
+cpu fit: cpu p50 = 0.408 ms + -0.03 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone18,2 | Apple A19 Pro GPU | compute | 0 | death | ring | 0.034 | 1 | 1 | 0.472 | 14.86 | 1.000 | 506602 | 0.408 | -0.03 |
+
+written results/bench/20261031T171822Z-ks-e2-death-compute/summary.md
+utc 2026-10-31T17:18:23.419911+00:00
+device <device-name> 17 Pro Max iPhone18,2 cpu arm64e os 26.6.2 build 23G90 thinning iPhone18,2
+args --udid <udid-iphone17promax> --repeat 3 --size 1170x2532 --label ks-e2-death-compute --method compute --phase death --dots 20000,80000
+
+[00:18:23] repeat 1/3 launching
+  finished in 23 s
+[00:18:46] repeat 2/3 launching
+  finished in 24 s
+[00:19:10] repeat 3/3 launching
+  finished in 24 s
+pulled
+results: results/bench/20261031T171822Z-ks-e2-death-compute
+[00:19:40 WIB] --label ks-e2-boss-compute --method compute --shape mandala --tier 2 --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / compute / phase flow / mandala x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 20001 | 3 | 0.692 | 2.503 | 0.294 | 0.385 | 0.003 | 1.917 | 34.6 |
+| 80001 | 3 | 1.286 | 1.645 | 0.020 | 0.386 | 0.003 | 2.007 | 16.1 |
+
+fit: gpu p50 = 0.493 ms + 9.91 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 1632623, for 8 ms (half budget): 757602
+cpu fit: cpu p50 = 0.385 ms + 0.02 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone18,2 | Apple A19 Pro GPU | compute | 0 | flow | mandala | 0.034 | 1 | 1 | 0.493 | 9.91 | 1.000 | 757602 | 0.385 | 0.02 |
+
+written results/bench/20261031T171941Z-ks-e2-boss-compute/summary.md
+utc 2026-10-31T17:19:43.027513+00:00
+device <device-name> 17 Pro Max iPhone18,2 cpu arm64e os 26.6.2 build 23G90 thinning iPhone18,2
+args --udid <udid-iphone17promax> --repeat 3 --size 1170x2532 --label ks-e2-boss-compute --method compute --shape mandala --tier 2 --dots 20000,80000
+
+[00:19:43] repeat 1/3 launching
+  finished in 24 s
+[00:20:07] repeat 2/3 launching
+  finished in 26 s
+[00:20:33] repeat 3/3 launching
+  finished in 26 s
+pulled
+results: results/bench/20261031T171941Z-ks-e2-boss-compute
+[00:21:05 WIB] --label ks-e2-assemble-cpu --method cpu --phase assemble --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / cpu x6 threads / phase assemble / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 20001 | 3 | 2.406 | 2.554 | 0.016 | 1.563 | 0.003 | 4.480 | 120.3 |
+| 80001 | 3 | 5.496 | 5.829 | 0.061 | 2.118 | 0.003 | 8.968 | 68.7 |
+
+fit: gpu p50 = 1.376 ms + 51.49 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 297010, for 8 ms (half budget): 128634
+cpu fit: cpu p50 = 1.378 ms + 9.26 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone18,2 | Apple A19 Pro GPU | cpu | 6 | assemble | ring | 0.034 | 1 | 1 | 1.376 | 51.49 | 1.000 | 128634 | 1.378 | 9.26 |
+
+written results/bench/20261031T172105Z-ks-e2-assemble-cpu/summary.md
+utc 2026-10-31T17:21:06.747064+00:00
+device <device-name> 17 Pro Max iPhone18,2 cpu arm64e os 26.6.2 build 23G90 thinning iPhone18,2
+args --udid <udid-iphone17promax> --repeat 3 --size 1170x2532 --label ks-e2-assemble-cpu --method cpu --phase assemble --dots 20000,80000
+
+[00:21:06] repeat 1/3 launching
+  finished in 23 s
+[00:21:29] repeat 2/3 launching
+  finished in 24 s
+[00:21:53] repeat 3/3 launching
+  finished in 25 s
+pulled
+results: results/bench/20261031T172105Z-ks-e2-assemble-cpu
+[00:22:25 WIB] --label ks-e2-death-cpu --method cpu --phase death --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / cpu x6 threads / phase death / ring x200 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 21387 | 3 | 2.791 | 3.023 | 0.071 | 1.814 | 0.005 | 5.066 | 130.5 |
+| 81387 | 3 | 6.814 | 6.996 | 0.108 | 2.833 | 0.005 | 11.302 | 83.7 |
+
+fit: gpu p50 = 1.357 ms + 67.05 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 228378, for 8 ms (half budget): 99072
+cpu fit: cpu p50 = 1.451 ms + 16.98 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone18,2 | Apple A19 Pro GPU | cpu | 6 | death | ring | 0.034 | 1 | 1 | 1.357 | 67.05 | 1.000 | 99072 | 1.451 | 16.98 |
+
+written results/bench/20261031T172225Z-ks-e2-death-cpu/summary.md
+utc 2026-10-31T17:22:25.656851+00:00
+device <device-name> 17 Pro Max iPhone18,2 cpu arm64e os 26.6.2 build 23G90 thinning iPhone18,2
+args --udid <udid-iphone17promax> --repeat 3 --size 1170x2532 --label ks-e2-death-cpu --method cpu --phase death --dots 20000,80000
+
+[00:22:25] repeat 1/3 launching
+  finished in 24 s
+[00:22:49] repeat 2/3 launching
+  finished in 23 s
+[00:23:12] repeat 3/3 launching
+  finished in 25 s
+pulled
+results: results/bench/20261031T172225Z-ks-e2-death-cpu
+[00:23:42 WIB] --label ks-e2-boss-cpu --method cpu --shape mandala --tier 2 --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## iPhone18,2 / Apple A19 Pro GPU / 1.0 (1) release / cpu x6 threads / phase flow / mandala x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 20001 | 3 | 2.398 | 2.428 | 0.007 | 1.644 | 0.002 | 4.646 | 119.9 |
+| 80001 | 3 | 4.987 | 5.072 | 0.023 | 2.618 | 0.002 | 9.190 | 62.3 |
+
+fit: gpu p50 = 1.535 ms + 43.16 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 350703, for 8 ms (half budget): 149807
+cpu fit: cpu p50 = 1.319 ms + 16.24 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| iPhone18,2 | Apple A19 Pro GPU | cpu | 6 | flow | mandala | 0.034 | 1 | 1 | 1.535 | 43.16 | 1.000 | 149807 | 1.319 | 16.24 |
+
+written results/bench/20261031T172343Z-ks-e2-boss-cpu/summary.md
+utc 2026-10-31T17:23:45.402608+00:00
+device <device-name> 17 Pro Max iPhone18,2 cpu arm64e os 26.6.2 build 23G90 thinning iPhone18,2
+args --udid <udid-iphone17promax> --repeat 3 --size 1170x2532 --label ks-e2-boss-cpu --method cpu --shape mandala --tier 2 --dots 20000,80000
+
+[00:23:45] repeat 1/3 launching
+  finished in 25 s
+[00:24:10] repeat 2/3 launching
+  finished in 22 s
+[00:24:33] repeat 3/3 launching
+  finished in 26 s
+pulled
+results: results/bench/20261031T172343Z-ks-e2-boss-cpu
+[00:25:07 WIB] --label ks-e2-paced-stateless --method stateless --paced 60 --repeat 1
+utc 2026-10-31T17:25:09.665813+00:00
+device <device-name> 17 Pro Max iPhone18,2 cpu arm64e os 26.6.2 build 23G90 thinning iPhone18,2
+args --udid <udid-iphone17promax> --repeat 3 --size 1170x2532 --label ks-e2-paced-stateless --method stateless --paced 60 --repeat 1
+
+paced run 1/1: 60.0 s
+pulled
+results: results/bench/20261031T172507Z-ks-e2-paced-stateless
+[00:26:38 WIB] --label ks-e2-paced-compute --method compute --paced 60 --repeat 1
+utc 2026-10-31T17:26:40.137333+00:00
+device <device-name> 17 Pro Max iPhone18,2 cpu arm64e os 26.6.2 build 23G90 thinning iPhone18,2
+args --udid <udid-iphone17promax> --repeat 3 --size 1170x2532 --label ks-e2-paced-compute --method compute --paced 60 --repeat 1
+
+paced run 1/1: 60.0 s
+pulled
+results: results/bench/20261031T172638Z-ks-e2-paced-compute
+[00:27:57 WIB] --label ks-e2-paced-cpu --method cpu --paced 60 --repeat 1
+utc 2026-10-31T17:27:59.571611+00:00
+device <device-name> 17 Pro Max iPhone18,2 cpu arm64e os 26.6.2 build 23G90 thinning iPhone18,2
+args --udid <udid-iphone17promax> --repeat 3 --size 1170x2532 --label ks-e2-paced-cpu --method cpu --paced 60 --repeat 1
+
+paced run 1/1: 60.0 s
+pulled
+results: results/bench/20261031T172757Z-ks-e2-paced-cpu
+[00:29:26 WIB] eval2 done
+[00:29:36 WIB] app terminated, gone
+[00:29:36 WIB] ipad_eval exit

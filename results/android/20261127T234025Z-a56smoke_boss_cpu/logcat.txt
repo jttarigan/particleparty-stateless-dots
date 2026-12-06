@@ -1,0 +1,16 @@
+--------- beginning of main
+11-28 06:40:28.001 28052 28065 D vulkan  : searching for layers in '/data/app/~~i16RGJhfD3JkNo1n4VsLDA==/com.josta.particleparty-bsj5EkM7kzh5nIAmVkGGeQ==/lib/arm64'
+11-28 06:40:28.005 28052 28065 D vulkan  : added global layer 'VK_LAYER_KHRONOS_validation' from library '/data/app/~~i16RGJhfD3JkNo1n4VsLDA==/com.josta.particleparty-bsj5EkM7kzh5nIAmVkGGeQ==/lib/arm64/libVkLayer_khronos_validation.so'
+11-28 06:40:28.007 28052 28065 D vulkan  : searching for layers in '/data/app/~~i16RGJhfD3JkNo1n4VsLDA==/com.josta.particleparty-bsj5EkM7kzh5nIAmVkGGeQ==/base.apk!/lib/arm64-v8a'
+11-28 06:40:28.026 28052 28070 I ParticleParty: launch args: --capture 20261127T234025Z-a56smoke_boss_cpu/a56smoke_boss_cpu.png --scene boss --tick 240 --method cpu --warm 60 --validate 
+11-28 06:40:28.027 28052 28070 I ParticleParty: device samsung SM-A566B (soc s5e8855) | Android 15 (API 35) AP3A.240905.015.A2.A566BXXU1AYB7 | build ea0b1f9-dirty 20261125T0737Z
+11-28 06:40:28.032 28052 28071 I vulkan  : Loaded layer VK_LAYER_KHRONOS_validation
+11-28 06:40:29.076 28052 28071 I ParticleParty: capture a56smoke_boss_cpu.png
+11-28 06:40:29.076 28052 28071 I ParticleParty: core 0.1.0 device samsung SM-A566B (soc s5e8855) os Android 15 (API 35) AP3A.240905.015.A2.A566BXXU1AYB7
+11-28 06:40:29.076 28052 28071 I ParticleParty: seed 12345 mode 0 tick 240 warm 60 method cpu simTime 4 size 1170x2532
+11-28 06:40:29.076 28052 28071 I ParticleParty: entities 3 dots 1929 stateHash d39ecbda88d07ad8
+11-28 06:40:29.076 28052 28071 I ParticleParty: score 0 absorbed 0 ammo 80 motes 0 enemies 2 hp 1
+11-28 06:40:29.076 28052 28071 I ParticleParty: simMs 476.25 gpuMs 6.675
+11-28 06:40:29.076 28052 28071 I ParticleParty: gpu Samsung Xclipse 540 driver Samsung Proprietary driver Driver version: 24.0.458, git hash: 03b3cb6cd1  vulkan 1.3.279 build ea0b1f9-dirty 20261125T0737Z
+11-28 06:40:29.076 28052 28071 I ParticleParty: knobs dotScale=1.0 dotSize=0.034 intensity=1.5 trailDt=0.03 trailScale=0.25 scatterRadius=8.0 assembleDuration=0.9 delaySpread=2.0 swirl=0.6 flowMul=1.0 deviation=0.35 helixMul=1.2 helixSpeedMul=1.0 hitRadius=0.4 hitPush=0.9 burstSpeed=4.0 deathSpread=0.8 deathDecay=2.8 deathLinger=2.0 wander=0.6 shotBias=0.5 hitDirMix=0.7 hitFlinch=0.15 hitFlash=1.5 stray=0.15 strayDist=0.8 absorbRange=2.6 absorbRate=8.0 destroyFraction=0.3 moteSpeed=11.0 hitKnock=6.0 moteLife=5.0 fireRate=8.0 enemySpeedMul=1.0 bloomStrength=0.8 exposure=1.0 vignet
+11-28 06:40:29.097 28052 28070 I ParticleParty: exit 0

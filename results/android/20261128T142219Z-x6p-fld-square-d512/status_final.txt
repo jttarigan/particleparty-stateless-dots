@@ -1,0 +1,1 @@
+done capture x6p-fld-square-d512.png validation-errors 0

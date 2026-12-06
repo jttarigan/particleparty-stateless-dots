@@ -1,0 +1,25 @@
+[05:33:25 WIB] a56 evening chain: e2 e1t cap (PERFETTO=0); systemstate: Current System Capabilities are: CPU Graphics Audio Network  Current Power State: 4 
+runner nice 0 (Mac side; the timings are taken on the phone)
+[05:33:25 WIB] series a56 e2 on serial-<redacted>, deadline 2026-11-29 06:55 WIB (1795910125)
+apk: want ParticleParty.apk 3d3cf190dd95019b03ffe119e4246a91, installed 3d3cf190dd95019b03ffe119e4246a91
+screen: stay_on_while_plugged_in=15 screen_off_timeout=600000 ms
+GATE: screen not awake
+[05:33:26 WIB] series stopped before a56-flow-stateless-r0
+[05:33:26 WIB] e2 done: 39 planned launches, 39 not ok (failed, gated, skipped); stopped early: 1
+[05:33:28 WIB] series end (e2)
+[05:33:28 WIB] a56 e2 exit 0
+runner nice 0 (Mac side; the timings are taken on the phone)
+[05:33:28 WIB] series a56 e1t on serial-<redacted>, deadline 2026-11-29 07:15 WIB (1795911328)
+apk: want ParticleParty.apk 3d3cf190dd95019b03ffe119e4246a91, installed 3d3cf190dd95019b03ffe119e4246a91
+screen: stay_on_while_plugged_in=15 screen_off_timeout=600000 ms
+GATE: screen not awake
+[05:33:28 WIB] series stopped before a56-e1lite-r0
+[05:33:28 WIB] e1t done: 3 planned launches, 3 not ok (failed, gated, skipped); stopped early: 1
+[05:33:30 WIB] series end (e1t)
+[05:33:30 WIB] a56 e1t exit 0
+local 68496d328411902a73adeeb7437bbf43 android/build/ParticleParty-validation.apk
+Performing Streamed Install
+Success
+device 68496d328411902a73adeeb7437bbf43 /data/app/~~vwLwejafS66QdoE1AwNATQ==/com.josta.particleparty-117Hz9afVA54cnthTtCV4A==/base.apk
+    versionName=0.1.0
+    lastUpdateTime=2026-11-29 05:33:47

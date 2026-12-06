@@ -1,0 +1,55 @@
+[2026-10-25T00:14:43.066834+00:00] repeat 0: loadavg { 2.00 2.06 1.87 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001442Z-m5-e2-flow-cpu --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1,0 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --label m5-e2-flow-cpu_r0
+bench m5-e2-flow-cpu_r0: 14 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/14 cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 0.259 p95 0.480 ms  cpu 0.082  sim 0.000  wall 0.513 ms/frame  (7 passes)  thermal=fair
+run   2/14 cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 0.145 p95 0.269 ms  cpu 0.057  sim 0.000  wall 0.363 ms/frame  (10 passes)  thermal=fair
+run   3/14 cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=1  gpu p50 0.280 p95 0.507 ms  cpu 0.121  sim 0.000  wall 0.581 ms/frame  (6 passes)  thermal=fair
+run   4/14 cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=0  gpu p50 0.155 p95 0.362 ms  cpu 0.099  sim 0.000  wall 0.417 ms/frame  (8 passes)  thermal=fair
+run   5/14 cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 0.323 p95 0.524 ms  cpu 0.175  sim 0.000  wall 0.680 ms/frame  (5 passes)  thermal=fair
+run   6/14 cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=0  gpu p50 0.179 p95 0.404 ms  cpu 0.157  sim 0.000  wall 0.499 ms/frame  (7 passes)  thermal=fair
+run   7/14 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.407 p95 0.628 ms  cpu 0.258  sim 0.000  wall 0.870 ms/frame  (4 passes)  thermal=fair
+run   8/14 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 0.247 p95 0.473 ms  cpu 0.230  sim 0.000  wall 0.653 ms/frame  (6 passes)  thermal=fair
+run   9/14 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.577 p95 0.783 ms  cpu 0.445  sim 0.001  wall 1.240 ms/frame  (3 passes)  thermal=fair
+run  10/14 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=0  gpu p50 0.412 p95 0.611 ms  cpu 0.410  sim 0.001  wall 1.021 ms/frame  (4 passes)  thermal=fair
+run  11/14 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.899 p95 1.112 ms  cpu 0.685  sim 0.001  wall 1.841 ms/frame  (2 passes)  thermal=fair
+run  12/14 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=0  gpu p50 0.726 p95 0.941 ms  cpu 0.649  sim 0.001  wall 1.616 ms/frame  (3 passes)  thermal=fair
+run  13/14 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.059 p95 1.270 ms  cpu 0.823  sim 0.001  wall 2.154 ms/frame  (2 passes)  thermal=fair
+run  14/14 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=0  gpu p50 0.883 p95 1.098 ms  cpu 0.807  sim 0.001  wall 1.952 ms/frame  (2 passes)  thermal=fair
+summary: results/bench/20261025T001442Z-m5-e2-flow-cpu/summary.csv
+[2026-10-25T00:15:06.041689+00:00] repeat 1: loadavg { 1.88 2.02 1.86 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001442Z-m5-e2-flow-cpu --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1,0 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --label m5-e2-flow-cpu_r1
+bench m5-e2-flow-cpu_r1: 14 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/14 cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 0.262 p95 0.491 ms  cpu 0.083  sim 0.000  wall 0.525 ms/frame  (7 passes)  thermal=fair
+run   2/14 cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 0.146 p95 0.350 ms  cpu 0.057  sim 0.000  wall 0.368 ms/frame  (10 passes)  thermal=fair
+run   3/14 cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=1  gpu p50 0.281 p95 0.512 ms  cpu 0.121  sim 0.000  wall 0.586 ms/frame  (6 passes)  thermal=fair
+run   4/14 cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=0  gpu p50 0.155 p95 0.372 ms  cpu 0.099  sim 0.000  wall 0.420 ms/frame  (8 passes)  thermal=fair
+run   5/14 cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 0.329 p95 0.532 ms  cpu 0.176  sim 0.000  wall 0.682 ms/frame  (5 passes)  thermal=fair
+run   6/14 cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=0  gpu p50 0.187 p95 0.401 ms  cpu 0.157  sim 0.000  wall 0.505 ms/frame  (7 passes)  thermal=fair
+run   7/14 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.408 p95 0.600 ms  cpu 0.257  sim 0.000  wall 0.871 ms/frame  (4 passes)  thermal=fair
+run   8/14 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 0.250 p95 0.478 ms  cpu 0.231  sim 0.000  wall 0.663 ms/frame  (6 passes)  thermal=fair
+run   9/14 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.576 p95 0.789 ms  cpu 0.447  sim 0.001  wall 1.242 ms/frame  (3 passes)  thermal=fair
+run  10/14 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=0  gpu p50 0.411 p95 0.608 ms  cpu 0.409  sim 0.001  wall 1.011 ms/frame  (4 passes)  thermal=fair
+run  11/14 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.897 p95 1.112 ms  cpu 0.676  sim 0.001  wall 1.828 ms/frame  (2 passes)  thermal=fair
+run  12/14 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=0  gpu p50 0.726 p95 0.944 ms  cpu 0.654  sim 0.001  wall 1.632 ms/frame  (3 passes)  thermal=fair
+run  13/14 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.056 p95 1.267 ms  cpu 0.845  sim 0.001  wall 2.184 ms/frame  (2 passes)  thermal=fair
+run  14/14 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=0  gpu p50 0.883 p95 1.100 ms  cpu 0.855  sim 0.001  wall 1.998 ms/frame  (2 passes)  thermal=fair
+summary: results/bench/20261025T001442Z-m5-e2-flow-cpu/summary.csv
+[2026-10-25T00:15:29.153209+00:00] repeat 2: loadavg { 2.39 2.13 1.90 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001442Z-m5-e2-flow-cpu --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1,0 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --label m5-e2-flow-cpu_r2
+bench m5-e2-flow-cpu_r2: 14 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/14 cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 0.262 p95 0.492 ms  cpu 0.085  sim 0.000  wall 0.527 ms/frame  (7 passes)  thermal=fair
+run   2/14 cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 0.147 p95 0.332 ms  cpu 0.057  sim 0.000  wall 0.366 ms/frame  (10 passes)  thermal=fair
+run   3/14 cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=1  gpu p50 0.282 p95 0.510 ms  cpu 0.121  sim 0.000  wall 0.586 ms/frame  (6 passes)  thermal=fair
+run   4/14 cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=0  gpu p50 0.155 p95 0.373 ms  cpu 0.099  sim 0.000  wall 0.421 ms/frame  (8 passes)  thermal=fair
+run   5/14 cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 0.331 p95 0.538 ms  cpu 0.175  sim 0.000  wall 0.686 ms/frame  (5 passes)  thermal=fair
+run   6/14 cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=0  gpu p50 0.186 p95 0.400 ms  cpu 0.157  sim 0.000  wall 0.507 ms/frame  (7 passes)  thermal=fair
+run   7/14 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.418 p95 0.634 ms  cpu 0.278  sim 0.000  wall 0.905 ms/frame  (4 passes)  thermal=fair
+run   8/14 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 0.255 p95 0.409 ms  cpu 0.246  sim 0.001  wall 0.678 ms/frame  (5 passes)  thermal=fair
+run   9/14 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.597 p95 0.820 ms  cpu 0.465  sim 0.001  wall 1.300 ms/frame  (3 passes)  thermal=fair
+run  10/14 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=0  gpu p50 0.426 p95 0.644 ms  cpu 0.436  sim 0.001  wall 1.077 ms/frame  (4 passes)  thermal=fair
+run  11/14 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.930 p95 1.147 ms  cpu 0.738  sim 0.001  wall 1.951 ms/frame  (2 passes)  thermal=fair
+run  12/14 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=0  gpu p50 0.758 p95 0.952 ms  cpu 0.713  sim 0.001  wall 1.744 ms/frame  (2 passes)  thermal=fair
+run  13/14 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.096 p95 1.312 ms  cpu 0.948  sim 0.001  wall 2.354 ms/frame  (2 passes)  thermal=fair
+run  14/14 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=0  gpu p50 0.921 p95 1.138 ms  cpu 0.916  sim 0.001  wall 2.130 ms/frame  (2 passes)  thermal=fair
+summary: results/bench/20261025T001442Z-m5-e2-flow-cpu/summary.csv
+done in 69.0 s

@@ -1,0 +1,3 @@
+[2026-10-28T11:23:09.451404+00:00] xcrun devicectl device process launch --terminate-existing --device <udid-ipadmini6> com.josta.particleparty --bench ipmini6-preflight --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 2000 --label ipmini6-preflight_r0
+pull Documents/bench/ipmini6-preflight -> results/bench/20261028T112307Z-ipmini6-preflight: rc 0 
+pull Documents/logs -> results/bench/20261028T112307Z-ipmini6-preflight/logs: rc 0 

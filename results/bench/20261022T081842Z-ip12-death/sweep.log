@@ -1,0 +1,4 @@
+[2026-10-22T08:18:42.900868+00:00] xcrun devicectl device process launch --terminate-existing --device <udid-iphone12> com.josta.particleparty --bench ip12-death --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase death --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --dots 20000,80000 --label ip12-death_r0
+[2026-10-22T08:19:02.418270+00:00] xcrun devicectl device process launch --terminate-existing --device <udid-iphone12> com.josta.particleparty --bench ip12-death --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase death --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --dots 20000,80000 --label ip12-death_r1
+pull Documents/bench/ip12-death -> results/bench/20261022T081842Z-ip12-death: rc 0 
+pull Documents/logs -> results/bench/20261022T081842Z-ip12-death/logs: rc 0 

@@ -1,0 +1,125 @@
+runner nice 0 (Mac side; the timings are taken on the phone)
+[18:10:32 WIB] series fold8 e2 on serial-<redacted>, deadline 2026-12-01 20:22 WIB (1796131347)
+apk dir: android/build
+apk: want ParticleParty.apk 0242c7448622198f8e1bd77e01734a90, installed 0242c7448622198f8e1bd77e01734a90
+screen: stay_on_while_plugged_in=15 screen_off_timeout=600000 ms
+note: keyguard state not reported by this OS (not gated)
+gate ok: battery 97 %, thermal 0
+[18:10:33 WIB] bench fold8-flow-stateless-r0: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261201T111033Z-fold8-flow-stateless-r0: done 14 -> results/android/20261201T111033Z-fold8-flow-stateless-r0
+gate ok: battery 98 %, thermal 0
+[18:12:06 WIB] bench fold8-flow-compute-r0: --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261201T111206Z-fold8-flow-compute-r0: done 14 -> results/android/20261201T111206Z-fold8-flow-compute-r0
+gate ok: battery 98 %, thermal 0
+[18:13:39 WIB] bench fold8-flow-cpu-r0: --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261201T111339Z-fold8-flow-cpu-r0: done 14 -> results/android/20261201T111339Z-fold8-flow-cpu-r0
+gate ok: battery 99 %, thermal 0
+[18:15:33 WIB] bench fold8-flow-cpu1-r0: --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261201T111533Z-fold8-flow-cpu1-r0: done 14 -> results/android/20261201T111533Z-fold8-flow-cpu1-r0
+gate ok: battery 99 %, thermal 0
+[18:17:45 WIB] bench fold8-assemble-stateless-r0: --method stateless --phase assemble --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261201T111745Z-fold8-assemble-stateless-r0: done 2 -> results/android/20261201T111745Z-fold8-assemble-stateless-r0
+gate ok: battery 100 %, thermal 0
+[18:18:30 WIB] bench fold8-death-stateless-r0: --method stateless --phase death --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261201T111830Z-fold8-death-stateless-r0: done 2 -> results/android/20261201T111830Z-fold8-death-stateless-r0
+gate ok: battery 100 %, thermal 0
+[18:19:16 WIB] bench fold8-boss-stateless-r0: --method stateless --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261201T111916Z-fold8-boss-stateless-r0: done 2 -> results/android/20261201T111916Z-fold8-boss-stateless-r0
+gate ok: battery 100 %, thermal 0
+[18:20:01 WIB] bench fold8-assemble-compute-r0: --method compute --phase assemble --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261201T112001Z-fold8-assemble-compute-r0: done 2 -> results/android/20261201T112001Z-fold8-assemble-compute-r0
+gate ok: battery 100 %, thermal 0
+[18:20:46 WIB] bench fold8-death-compute-r0: --method compute --phase death --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261201T112046Z-fold8-death-compute-r0: done 2 -> results/android/20261201T112046Z-fold8-death-compute-r0
+gate ok: battery 100 %, thermal 0
+[18:21:30 WIB] bench fold8-boss-compute-r0: --method compute --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261201T112130Z-fold8-boss-compute-r0: done 2 -> results/android/20261201T112130Z-fold8-boss-compute-r0
+gate ok: battery 100 %, thermal 0
+[18:22:15 WIB] bench fold8-assemble-cpu-r0: --method cpu --phase assemble --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261201T112215Z-fold8-assemble-cpu-r0: done 2 -> results/android/20261201T112215Z-fold8-assemble-cpu-r0
+gate ok: battery 100 %, thermal 0
+[18:23:05 WIB] bench fold8-death-cpu-r0: --method cpu --phase death --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261201T112305Z-fold8-death-cpu-r0: done 2 -> results/android/20261201T112305Z-fold8-death-cpu-r0
+gate ok: battery 100 %, thermal 0
+[18:23:55 WIB] bench fold8-boss-cpu-r0: --method cpu --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261201T112355Z-fold8-boss-cpu-r0: done 2 -> results/android/20261201T112355Z-fold8-boss-cpu-r0
+gate ok: battery 100 %, thermal 0
+[18:24:45 WIB] bench fold8-flow-compute-r1: --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261201T112445Z-fold8-flow-compute-r1: done 14 -> results/android/20261201T112445Z-fold8-flow-compute-r1
+gate ok: battery 100 %, thermal 0
+[18:26:18 WIB] bench fold8-flow-cpu-r1: --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261201T112618Z-fold8-flow-cpu-r1: done 14 -> results/android/20261201T112618Z-fold8-flow-cpu-r1
+gate ok: battery 100 %, thermal 0
+[18:28:13 WIB] bench fold8-flow-cpu1-r1: --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261201T112813Z-fold8-flow-cpu1-r1: done 14 -> results/android/20261201T112813Z-fold8-flow-cpu1-r1
+gate ok: battery 100 %, thermal 0
+[18:30:25 WIB] bench fold8-flow-stateless-r1: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261201T113025Z-fold8-flow-stateless-r1: done 14 -> results/android/20261201T113025Z-fold8-flow-stateless-r1
+gate ok: battery 100 %, thermal 0
+[18:31:57 WIB] bench fold8-assemble-compute-r1: --method compute --phase assemble --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261201T113157Z-fold8-assemble-compute-r1: done 2 -> results/android/20261201T113157Z-fold8-assemble-compute-r1
+gate ok: battery 100 %, thermal 0
+[18:32:42 WIB] bench fold8-death-compute-r1: --method compute --phase death --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261201T113242Z-fold8-death-compute-r1: done 2 -> results/android/20261201T113242Z-fold8-death-compute-r1
+gate ok: battery 100 %, thermal 0
+[18:33:27 WIB] bench fold8-boss-compute-r1: --method compute --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261201T113327Z-fold8-boss-compute-r1: done 2 -> results/android/20261201T113327Z-fold8-boss-compute-r1
+gate ok: battery 100 %, thermal 0
+[18:34:17 WIB] bench fold8-assemble-cpu-r1: --method cpu --phase assemble --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261201T113417Z-fold8-assemble-cpu-r1: done 2 -> results/android/20261201T113417Z-fold8-assemble-cpu-r1
+gate ok: battery 100 %, thermal 0
+[18:35:08 WIB] bench fold8-death-cpu-r1: --method cpu --phase death --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261201T113508Z-fold8-death-cpu-r1: done 2 -> results/android/20261201T113508Z-fold8-death-cpu-r1
+gate ok: battery 100 %, thermal 0
+[18:35:57 WIB] bench fold8-boss-cpu-r1: --method cpu --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261201T113557Z-fold8-boss-cpu-r1: done 2 -> results/android/20261201T113557Z-fold8-boss-cpu-r1
+gate ok: battery 100 %, thermal 0
+[18:36:48 WIB] bench fold8-assemble-stateless-r1: --method stateless --phase assemble --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261201T113648Z-fold8-assemble-stateless-r1: done 2 -> results/android/20261201T113648Z-fold8-assemble-stateless-r1
+gate ok: battery 100 %, thermal 0
+[18:37:32 WIB] bench fold8-death-stateless-r1: --method stateless --phase death --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261201T113732Z-fold8-death-stateless-r1: done 2 -> results/android/20261201T113732Z-fold8-death-stateless-r1
+gate ok: battery 100 %, thermal 0
+[18:38:17 WIB] bench fold8-boss-stateless-r1: --method stateless --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261201T113817Z-fold8-boss-stateless-r1: done 2 -> results/android/20261201T113817Z-fold8-boss-stateless-r1
+gate ok: battery 100 %, thermal 0
+[18:39:02 WIB] bench fold8-flow-cpu-r2: --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261201T113902Z-fold8-flow-cpu-r2: done 14 -> results/android/20261201T113902Z-fold8-flow-cpu-r2
+gate ok: battery 100 %, thermal 0
+[18:40:52 WIB] bench fold8-flow-cpu1-r2: --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261201T114052Z-fold8-flow-cpu1-r2: done 14 -> results/android/20261201T114052Z-fold8-flow-cpu1-r2
+gate ok: battery 100 %, thermal 0
+[18:43:02 WIB] bench fold8-flow-stateless-r2: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261201T114302Z-fold8-flow-stateless-r2: done 14 -> results/android/20261201T114302Z-fold8-flow-stateless-r2
+gate ok: battery 100 %, thermal 0
+[18:44:35 WIB] bench fold8-flow-compute-r2: --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261201T114435Z-fold8-flow-compute-r2: done 14 -> results/android/20261201T114435Z-fold8-flow-compute-r2
+gate ok: battery 100 %, thermal 0
+[18:46:09 WIB] bench fold8-assemble-cpu-r2: --method cpu --phase assemble --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261201T114609Z-fold8-assemble-cpu-r2: done 2 -> results/android/20261201T114609Z-fold8-assemble-cpu-r2
+gate ok: battery 100 %, thermal 0
+[18:47:00 WIB] bench fold8-death-cpu-r2: --method cpu --phase death --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261201T114700Z-fold8-death-cpu-r2: done 2 -> results/android/20261201T114700Z-fold8-death-cpu-r2
+gate ok: battery 100 %, thermal 0
+[18:47:50 WIB] bench fold8-boss-cpu-r2: --method cpu --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261201T114750Z-fold8-boss-cpu-r2: done 2 -> results/android/20261201T114750Z-fold8-boss-cpu-r2
+gate ok: battery 100 %, thermal 0
+[18:48:41 WIB] bench fold8-assemble-stateless-r2: --method stateless --phase assemble --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261201T114841Z-fold8-assemble-stateless-r2: done 2 -> results/android/20261201T114841Z-fold8-assemble-stateless-r2
+gate ok: battery 100 %, thermal 0
+[18:49:26 WIB] bench fold8-death-stateless-r2: --method stateless --phase death --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261201T114926Z-fold8-death-stateless-r2: done 2 -> results/android/20261201T114926Z-fold8-death-stateless-r2
+gate ok: battery 100 %, thermal 0
+[18:50:11 WIB] bench fold8-boss-stateless-r2: --method stateless --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261201T115011Z-fold8-boss-stateless-r2: done 2 -> results/android/20261201T115011Z-fold8-boss-stateless-r2
+gate ok: battery 100 %, thermal 0
+[18:51:02 WIB] bench fold8-assemble-compute-r2: --method compute --phase assemble --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261201T115102Z-fold8-assemble-compute-r2: done 2 -> results/android/20261201T115102Z-fold8-assemble-compute-r2
+gate ok: battery 100 %, thermal 0
+[18:51:47 WIB] bench fold8-death-compute-r2: --method compute --phase death --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261201T115147Z-fold8-death-compute-r2: done 2 -> results/android/20261201T115147Z-fold8-death-compute-r2
+gate ok: battery 100 %, thermal 0
+[18:52:32 WIB] bench fold8-boss-compute-r2: --method compute --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261201T115232Z-fold8-boss-compute-r2: done 2 -> results/android/20261201T115232Z-fold8-boss-compute-r2
+[18:53:17 WIB] e2 done: 39 planned launches, 0 not ok (failed, gated, skipped); stopped early: 0
+[18:53:18 WIB] series end (e2)

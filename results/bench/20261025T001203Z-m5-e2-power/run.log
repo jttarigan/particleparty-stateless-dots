@@ -1,0 +1,1573 @@
+powermetrics triggered 1792887123 via /tmp/labpm_go/particleparty
+[07:12:06 WIB] --label m5-e2-flow-stateless --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+# Bench summary (42 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## Mac17,4 (arm64) / Apple M5 / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 0 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 0.147 | 0.273 | 0.004 | 0.018 | 0.001 | 0.346 | 73.7 |
+| 5001 | 3 | 0.156 | 0.298 | 0.004 | 0.018 | 0.001 | 0.354 | 31.2 |
+| 10001 | 3 | 0.181 | 0.395 | 0.003 | 0.019 | 0.001 | 0.382 | 18.1 |
+| 20001 | 3 | 0.251 | 0.462 | 0.001 | 0.018 | 0.001 | 0.459 | 12.5 |
+| 40001 | 3 | 0.416 | 0.630 | 0.002 | 0.045 | 0.001 | 0.672 | 10.4 |
+| 80001 | 3 | 0.728 | 0.948 | 0.001 | 0.043 | 0.001 | 0.993 | 9.1 |
+| 102401 | 3 | 0.882 | 1.103 | 0.002 | 0.046 | 0.001 | 1.150 | 8.6 |
+
+fit: gpu p50 = 0.116 ms + 7.53 ns/dot x dots (R^2 0.999); dots for a 16.7 ms frame alone: 2198441, for 8 ms (half budget): 1047058
+cpu fit: cpu p50 = 0.018 ms + 0.31 ns/dot x dots (R^2 0.772)
+
+## Mac17,4 (arm64) / Apple M5 / 1.0 (1) release / stateless / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 0.262 | 0.496 | 0.006 | 0.041 | 0.001 | 0.498 | 130.8 |
+| 5001 | 3 | 0.283 | 0.505 | 0.002 | 0.041 | 0.001 | 0.518 | 56.6 |
+| 10001 | 3 | 0.325 | 0.535 | 0.007 | 0.041 | 0.001 | 0.566 | 32.5 |
+| 20001 | 3 | 0.412 | 0.624 | 0.001 | 0.041 | 0.001 | 0.676 | 20.6 |
+| 40001 | 3 | 0.582 | 0.780 | 0.001 | 0.066 | 0.001 | 0.867 | 14.5 |
+| 80001 | 3 | 0.902 | 1.116 | 0.002 | 0.067 | 0.001 | 1.196 | 11.3 |
+| 102401 | 3 | 1.058 | 1.268 | 0.002 | 0.068 | 0.001 | 1.350 | 10.3 |
+
+fit: gpu p50 = 0.249 ms + 8.03 ns/dot x dots (R^2 0.999); dots for a 16.7 ms frame alone: 2044378, for 8 ms (half budget): 965012
+cpu fit: cpu p50 = 0.040 ms + 0.32 ns/dot x dots (R^2 0.807)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Mac17,4 (arm64) | Apple M5 | stateless | 0 | flow | ring | 0.034 | 1 | 0 | 0.116 | 7.53 | 0.999 | 1047058 | 0.018 | 0.31 |
+| Mac17,4 (arm64) | Apple M5 | stateless | 0 | flow | ring | 0.034 | 1 | 1 | 0.249 | 8.03 | 0.999 | 965012 | 0.040 | 0.32 |
+
+written results/bench/20261025T001206Z-m5-e2-flow-stateless/summary.md
+utc 2026-10-25T00:12:06.560745+00:00  wib 2026-10-25 07:12
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+hw.model Mac17,4  cpu Apple M5
+pmset -g ac:
+Wattage = 40W
+ Current = 2000mA
+ Voltage = 20000mV
+ AdapterID = 0
+ Family Code = 0xe000400a
+pmset -g batt:
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23920739)	80%; AC attached; not charging present: true
+battery InstantAmperage mA: 0
+pmset -g systemstate:
+Current System Capabilities are: CPU Graphics Audio Network 
+Current Power State: 4
+displays:
+Apple M5:
+Displays:
+Color LCD:
+Display Type: Built-in Liquid Retina Display
+Resolution: 2880 x 1864 Retina
+Main Display: Yes
+Connection Type: Internal
+U34G3G3R3:
+Resolution: 3440 x 1440 (UWQHD - Ultra-Wide Quad HD)
+UI Looks like: 3440 x 1440 @ 165.00Hz
+loadavg { 2.41 2.14 1.86 }
+top processes (%cpu):
+%CPU COMM
+ 29.2 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  3.7 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+  3.7 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper
+  3.1 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer)
+  2.1 claude
+  1.4 claude
+  1.4 /usr/bin/powermetrics
+  0.9 claude
+check PASS: charger >= 35 W
+check PASS: battery current within +-100 mA
+check PASS: full wake (Graphics in systemstate)
+app build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty (mtime 2026-10-25T00:12:02.918094+00:00)
+args --strict --repeat 3 --label m5-e2-flow-stateless --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+
+[2026-10-25T00:12:07.027890+00:00] repeat 0: loadavg { 2.41 2.14 1.86 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001206Z-m5-e2-flow-stateless --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1,0 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --label m5-e2-flow-stateless_r0
+bench m5-e2-flow-stateless_r0: 14 runs, method stateless, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/14 stateless E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 0.256 p95 0.387 ms  cpu 0.036  sim 0.000  wall 0.474 ms/frame  (8 passes)  thermal=nominal
+run   2/14 stateless E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 0.144 p95 0.173 ms  cpu 0.014  sim 0.000  wall 0.332 ms/frame  (11 passes)  thermal=nominal
+run   3/14 stateless E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=1  gpu p50 0.282 p95 0.417 ms  cpu 0.036  sim 0.000  wall 0.512 ms/frame  (7 passes)  thermal=nominal
+run   4/14 stateless E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=0  gpu p50 0.153 p95 0.209 ms  cpu 0.014  sim 0.000  wall 0.343 ms/frame  (10 passes)  thermal=nominal
+run   5/14 stateless E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 0.322 p95 0.463 ms  cpu 0.036  sim 0.000  wall 0.544 ms/frame  (7 passes)  thermal=nominal
+run   6/14 stateless E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=0  gpu p50 0.178 p95 0.395 ms  cpu 0.014  sim 0.000  wall 0.379 ms/frame  (9 passes)  thermal=nominal
+run   7/14 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.412 p95 0.620 ms  cpu 0.041  sim 0.001  wall 0.667 ms/frame  (6 passes)  thermal=nominal
+run   8/14 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 0.250 p95 0.462 ms  cpu 0.018  sim 0.000  wall 0.458 ms/frame  (8 passes)  thermal=nominal
+run   9/14 stateless E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.582 p95 0.778 ms  cpu 0.064  sim 0.001  wall 0.865 ms/frame  (4 passes)  thermal=nominal
+run  10/14 stateless E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=0  gpu p50 0.416 p95 0.625 ms  cpu 0.042  sim 0.001  wall 0.672 ms/frame  (5 passes)  thermal=nominal
+run  11/14 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.902 p95 1.116 ms  cpu 0.067  sim 0.001  wall 1.197 ms/frame  (3 passes)  thermal=nominal
+run  12/14 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=0  gpu p50 0.728 p95 0.949 ms  cpu 0.043  sim 0.001  wall 0.995 ms/frame  (4 passes)  thermal=nominal
+run  13/14 stateless E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.058 p95 1.268 ms  cpu 0.068  sim 0.001  wall 1.350 ms/frame  (3 passes)  thermal=nominal
+run  14/14 stateless E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=0  gpu p50 0.883 p95 1.102 ms  cpu 0.045  sim 0.001  wall 1.151 ms/frame  (3 passes)  thermal=nominal
+summary: results/bench/20261025T001206Z-m5-e2-flow-stateless/summary.csv
+[2026-10-25T00:12:29.551290+00:00] repeat 1: loadavg { 2.60 2.19 1.89 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001206Z-m5-e2-flow-stateless --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1,0 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --label m5-e2-flow-stateless_r1
+bench m5-e2-flow-stateless_r1: 14 runs, method stateless, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/14 stateless E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 0.262 p95 0.496 ms  cpu 0.041  sim 0.000  wall 0.502 ms/frame  (7 passes)  thermal=nominal
+run   2/14 stateless E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 0.148 p95 0.273 ms  cpu 0.018  sim 0.000  wall 0.346 ms/frame  (10 passes)  thermal=nominal
+run   3/14 stateless E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=1  gpu p50 0.285 p95 0.505 ms  cpu 0.041  sim 0.001  wall 0.518 ms/frame  (7 passes)  thermal=nominal
+run   4/14 stateless E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=0  gpu p50 0.156 p95 0.298 ms  cpu 0.018  sim 0.000  wall 0.355 ms/frame  (10 passes)  thermal=nominal
+run   5/14 stateless E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 0.325 p95 0.535 ms  cpu 0.041  sim 0.001  wall 0.566 ms/frame  (6 passes)  thermal=nominal
+run   6/14 stateless E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=0  gpu p50 0.181 p95 0.332 ms  cpu 0.019  sim 0.001  wall 0.382 ms/frame  (9 passes)  thermal=nominal
+run   7/14 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.412 p95 0.623 ms  cpu 0.042  sim 0.001  wall 0.676 ms/frame  (5 passes)  thermal=nominal
+run   8/14 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 0.251 p95 0.462 ms  cpu 0.019  sim 0.001  wall 0.461 ms/frame  (8 passes)  thermal=nominal
+run   9/14 stateless E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.581 p95 0.791 ms  cpu 0.066  sim 0.001  wall 0.867 ms/frame  (4 passes)  thermal=nominal
+run  10/14 stateless E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=0  gpu p50 0.417 p95 0.630 ms  cpu 0.045  sim 0.001  wall 0.673 ms/frame  (5 passes)  thermal=nominal
+run  11/14 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.901 p95 1.116 ms  cpu 0.068  sim 0.001  wall 1.196 ms/frame  (3 passes)  thermal=nominal
+run  12/14 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=0  gpu p50 0.727 p95 0.947 ms  cpu 0.042  sim 0.001  wall 0.990 ms/frame  (4 passes)  thermal=nominal
+run  13/14 stateless E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.057 p95 1.265 ms  cpu 0.068  sim 0.001  wall 1.351 ms/frame  (3 passes)  thermal=nominal
+run  14/14 stateless E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=0  gpu p50 0.881 p95 1.102 ms  cpu 0.046  sim 0.001  wall 1.150 ms/frame  (3 passes)  thermal=nominal
+summary: results/bench/20261025T001206Z-m5-e2-flow-stateless/summary.csv
+[2026-10-25T00:12:51.649238+00:00] repeat 2: loadavg { 2.29 2.16 1.88 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001206Z-m5-e2-flow-stateless --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1,0 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --label m5-e2-flow-stateless_r2
+bench m5-e2-flow-stateless_r2: 14 runs, method stateless, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/14 stateless E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 0.262 p95 0.501 ms  cpu 0.041  sim 0.001  wall 0.498 ms/frame  (7 passes)  thermal=nominal
+run   2/14 stateless E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 0.148 p95 0.295 ms  cpu 0.019  sim 0.000  wall 0.349 ms/frame  (10 passes)  thermal=nominal
+run   3/14 stateless E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=1  gpu p50 0.283 p95 0.513 ms  cpu 0.041  sim 0.001  wall 0.519 ms/frame  (7 passes)  thermal=nominal
+run   4/14 stateless E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=0  gpu p50 0.156 p95 0.322 ms  cpu 0.019  sim 0.000  wall 0.358 ms/frame  (10 passes)  thermal=nominal
+run   5/14 stateless E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 0.329 p95 0.541 ms  cpu 0.041  sim 0.001  wall 0.566 ms/frame  (6 passes)  thermal=nominal
+run   6/14 stateless E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=0  gpu p50 0.181 p95 0.398 ms  cpu 0.019  sim 0.001  wall 0.386 ms/frame  (9 passes)  thermal=nominal
+run   7/14 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.413 p95 0.628 ms  cpu 0.041  sim 0.001  wall 0.679 ms/frame  (5 passes)  thermal=nominal
+run   8/14 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 0.251 p95 0.463 ms  cpu 0.018  sim 0.001  wall 0.459 ms/frame  (8 passes)  thermal=nominal
+run   9/14 stateless E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.583 p95 0.780 ms  cpu 0.067  sim 0.001  wall 0.867 ms/frame  (4 passes)  thermal=nominal
+run  10/14 stateless E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=0  gpu p50 0.414 p95 0.633 ms  cpu 0.045  sim 0.001  wall 0.673 ms/frame  (5 passes)  thermal=nominal
+run  11/14 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.903 p95 1.115 ms  cpu 0.067  sim 0.001  wall 1.194 ms/frame  (3 passes)  thermal=nominal
+run  12/14 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=0  gpu p50 0.729 p95 0.948 ms  cpu 0.045  sim 0.001  wall 0.993 ms/frame  (4 passes)  thermal=nominal
+run  13/14 stateless E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.058 p95 1.268 ms  cpu 0.068  sim 0.001  wall 1.349 ms/frame  (3 passes)  thermal=nominal
+run  14/14 stateless E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=0  gpu p50 0.882 p95 1.103 ms  cpu 0.046  sim 0.001  wall 1.150 ms/frame  (3 passes)  thermal=nominal
+summary: results/bench/20261025T001206Z-m5-e2-flow-stateless/summary.csv
+results: results/bench/20261025T001206Z-m5-e2-flow-stateless
+[07:13:23 WIB] --label m5-e2-flow-compute --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+# Bench summary (42 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## Mac17,4 (arm64) / Apple M5 / 1.0 (1) release / compute / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 0 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 0.151 | 0.333 | 0.002 | 0.024 | 0.001 | 0.364 | 75.3 |
+| 5001 | 3 | 0.161 | 0.355 | 0.002 | 0.024 | 0.001 | 0.373 | 32.2 |
+| 10001 | 3 | 0.188 | 0.395 | 0.002 | 0.024 | 0.001 | 0.406 | 18.8 |
+| 20001 | 3 | 0.264 | 0.461 | 0.002 | 0.023 | 0.001 | 0.486 | 13.2 |
+| 40001 | 3 | 0.442 | 0.667 | 0.001 | 0.049 | 0.001 | 0.716 | 11.1 |
+| 80001 | 3 | 0.790 | 1.004 | 0.001 | 0.049 | 0.001 | 1.065 | 9.9 |
+| 102401 | 3 | 0.963 | 1.176 | 0.000 | 0.050 | 0.001 | 1.245 | 9.4 |
+
+fit: gpu p50 = 0.115 ms + 8.30 ns/dot x dots (R^2 0.999); dots for a 16.7 ms frame alone: 1993714, for 8 ms (half budget): 949590
+cpu fit: cpu p50 = 0.023 ms + 0.31 ns/dot x dots (R^2 0.775)
+
+## Mac17,4 (arm64) / Apple M5 / 1.0 (1) release / compute / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 0.265 | 0.490 | 0.003 | 0.045 | 0.001 | 0.513 | 132.5 |
+| 5001 | 3 | 0.288 | 0.516 | 0.001 | 0.045 | 0.001 | 0.534 | 57.7 |
+| 10001 | 3 | 0.337 | 0.558 | 0.007 | 0.045 | 0.001 | 0.588 | 33.7 |
+| 20001 | 3 | 0.428 | 0.640 | 0.004 | 0.049 | 0.001 | 0.715 | 21.4 |
+| 40001 | 3 | 0.615 | 0.835 | 0.005 | 0.071 | 0.001 | 0.911 | 15.4 |
+| 80001 | 3 | 0.966 | 1.170 | 0.005 | 0.072 | 0.001 | 1.271 | 12.1 |
+| 102401 | 3 | 1.142 | 1.344 | 0.007 | 0.072 | 0.001 | 1.446 | 11.1 |
+
+fit: gpu p50 = 0.251 ms + 8.82 ns/dot x dots (R^2 0.999); dots for a 16.7 ms frame alone: 1861836, for 8 ms (half budget): 878725
+cpu fit: cpu p50 = 0.046 ms + 0.31 ns/dot x dots (R^2 0.796)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Mac17,4 (arm64) | Apple M5 | compute | 0 | flow | ring | 0.034 | 1 | 0 | 0.115 | 8.30 | 0.999 | 949590 | 0.023 | 0.31 |
+| Mac17,4 (arm64) | Apple M5 | compute | 0 | flow | ring | 0.034 | 1 | 1 | 0.251 | 8.82 | 0.999 | 878725 | 0.046 | 0.31 |
+
+written results/bench/20261025T001323Z-m5-e2-flow-compute/summary.md
+utc 2026-10-25T00:13:23.863752+00:00  wib 2026-10-25 07:13
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+hw.model Mac17,4  cpu Apple M5
+pmset -g ac:
+Wattage = 40W
+ Current = 2000mA
+ Voltage = 20000mV
+ AdapterID = 0
+ Family Code = 0xe000400a
+pmset -g batt:
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23920739)	80%; AC attached; not charging present: true
+battery InstantAmperage mA: 0
+pmset -g systemstate:
+Current System Capabilities are: CPU Graphics Audio Network 
+Current Power State: 4
+displays:
+Apple M5:
+Displays:
+Color LCD:
+Display Type: Built-in Liquid Retina Display
+Resolution: 2880 x 1864 Retina
+Main Display: Yes
+Connection Type: Internal
+U34G3G3R3:
+Resolution: 3440 x 1440 (UWQHD - Ultra-Wide Quad HD)
+UI Looks like: 3440 x 1440 @ 165.00Hz
+loadavg { 1.94 2.08 1.86 }
+top processes (%cpu):
+%CPU COMM
+ 33.7 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  3.4 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper
+  3.4 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+  2.4 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer)
+  0.6 /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+  0.6 /usr/bin/powermetrics
+  0.4 /System/Library/PrivateFrameworks/TCC.framework/Support/tccd
+  0.4 /usr/sbin/notifyd
+check PASS: charger >= 35 W
+check PASS: battery current within +-100 mA
+check PASS: full wake (Graphics in systemstate)
+app build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty (mtime 2026-10-25T00:12:02.918094+00:00)
+args --strict --repeat 3 --label m5-e2-flow-compute --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+
+[2026-10-25T00:13:24.399365+00:00] repeat 0: loadavg { 1.94 2.08 1.86 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001323Z-m5-e2-flow-compute --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1,0 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --label m5-e2-flow-compute_r0
+bench m5-e2-flow-compute_r0: 14 runs, method compute, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/14 compute E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 0.263 p95 0.483 ms  cpu 0.040  sim 0.000  wall 0.499 ms/frame  (7 passes)  thermal=nominal
+run   2/14 compute E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 0.149 p95 0.292 ms  cpu 0.023  sim 0.000  wall 0.359 ms/frame  (10 passes)  thermal=nominal
+run   3/14 compute E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=1  gpu p50 0.288 p95 0.514 ms  cpu 0.046  sim 0.000  wall 0.533 ms/frame  (7 passes)  thermal=nominal
+run   4/14 compute E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=0  gpu p50 0.159 p95 0.322 ms  cpu 0.023  sim 0.000  wall 0.366 ms/frame  (10 passes)  thermal=nominal
+run   5/14 compute E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 0.331 p95 0.550 ms  cpu 0.045  sim 0.000  wall 0.580 ms/frame  (6 passes)  thermal=nominal
+run   6/14 compute E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=0  gpu p50 0.187 p95 0.390 ms  cpu 0.023  sim 0.000  wall 0.400 ms/frame  (9 passes)  thermal=nominal
+run   7/14 compute E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.425 p95 0.637 ms  cpu 0.047  sim 0.001  wall 0.709 ms/frame  (5 passes)  thermal=nominal
+run   8/14 compute E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 0.263 p95 0.461 ms  cpu 0.023  sim 0.000  wall 0.485 ms/frame  (7 passes)  thermal=nominal
+run   9/14 compute E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.611 p95 0.835 ms  cpu 0.071  sim 0.001  wall 0.907 ms/frame  (4 passes)  thermal=nominal
+run  10/14 compute E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=0  gpu p50 0.443 p95 0.669 ms  cpu 0.049  sim 0.001  wall 0.716 ms/frame  (5 passes)  thermal=nominal
+run  11/14 compute E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.962 p95 1.169 ms  cpu 0.072  sim 0.001  wall 1.269 ms/frame  (3 passes)  thermal=nominal
+run  12/14 compute E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=0  gpu p50 0.789 p95 1.003 ms  cpu 0.049  sim 0.001  wall 1.065 ms/frame  (4 passes)  thermal=nominal
+run  13/14 compute E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.138 p95 1.344 ms  cpu 0.072  sim 0.001  wall 1.443 ms/frame  (3 passes)  thermal=nominal
+run  14/14 compute E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=0  gpu p50 0.963 p95 1.176 ms  cpu 0.050  sim 0.001  wall 1.246 ms/frame  (3 passes)  thermal=nominal
+summary: results/bench/20261025T001323Z-m5-e2-flow-compute/summary.csv
+[2026-10-25T00:13:47.060980+00:00] repeat 1: loadavg { 1.87 2.06 1.86 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001323Z-m5-e2-flow-compute --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1,0 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --label m5-e2-flow-compute_r1
+bench m5-e2-flow-compute_r1: 14 runs, method compute, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/14 compute E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 0.265 p95 0.495 ms  cpu 0.046  sim 0.001  wall 0.513 ms/frame  (7 passes)  thermal=nominal
+run   2/14 compute E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 0.151 p95 0.333 ms  cpu 0.024  sim 0.001  wall 0.364 ms/frame  (10 passes)  thermal=nominal
+run   3/14 compute E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=1  gpu p50 0.288 p95 0.516 ms  cpu 0.045  sim 0.001  wall 0.534 ms/frame  (7 passes)  thermal=nominal
+run   4/14 compute E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=0  gpu p50 0.161 p95 0.355 ms  cpu 0.023  sim 0.001  wall 0.373 ms/frame  (9 passes)  thermal=nominal
+run   5/14 compute E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 0.337 p95 0.559 ms  cpu 0.045  sim 0.001  wall 0.588 ms/frame  (6 passes)  thermal=nominal
+run   6/14 compute E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=0  gpu p50 0.188 p95 0.395 ms  cpu 0.023  sim 0.001  wall 0.406 ms/frame  (9 passes)  thermal=nominal
+run   7/14 compute E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.429 p95 0.640 ms  cpu 0.055  sim 0.001  wall 0.718 ms/frame  (5 passes)  thermal=nominal
+run   8/14 compute E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 0.264 p95 0.464 ms  cpu 0.023  sim 0.001  wall 0.487 ms/frame  (7 passes)  thermal=nominal
+run   9/14 compute E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.615 p95 0.834 ms  cpu 0.072  sim 0.001  wall 0.911 ms/frame  (4 passes)  thermal=nominal
+run  10/14 compute E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=0  gpu p50 0.442 p95 0.661 ms  cpu 0.050  sim 0.001  wall 0.715 ms/frame  (5 passes)  thermal=nominal
+run  11/14 compute E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.966 p95 1.170 ms  cpu 0.072  sim 0.001  wall 1.271 ms/frame  (3 passes)  thermal=nominal
+run  12/14 compute E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=0  gpu p50 0.790 p95 1.004 ms  cpu 0.050  sim 0.001  wall 1.064 ms/frame  (4 passes)  thermal=nominal
+run  13/14 compute E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.142 p95 1.343 ms  cpu 0.072  sim 0.001  wall 1.446 ms/frame  (3 passes)  thermal=nominal
+run  14/14 compute E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=0  gpu p50 0.962 p95 1.176 ms  cpu 0.050  sim 0.001  wall 1.245 ms/frame  (3 passes)  thermal=nominal
+summary: results/bench/20261025T001323Z-m5-e2-flow-compute/summary.csv
+[2026-10-25T00:14:09.738722+00:00] repeat 2: loadavg { 1.90 2.05 1.86 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001323Z-m5-e2-flow-compute --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1,0 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --label m5-e2-flow-compute_r2
+bench m5-e2-flow-compute_r2: 14 runs, method compute, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/14 compute E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 0.266 p95 0.490 ms  cpu 0.046  sim 0.000  wall 0.515 ms/frame  (7 passes)  thermal=nominal
+run   2/14 compute E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 0.151 p95 0.344 ms  cpu 0.024  sim 0.000  wall 0.364 ms/frame  (10 passes)  thermal=nominal
+run   3/14 compute E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=1  gpu p50 0.289 p95 0.518 ms  cpu 0.046  sim 0.000  wall 0.537 ms/frame  (7 passes)  thermal=nominal
+run   4/14 compute E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=0  gpu p50 0.161 p95 0.369 ms  cpu 0.023  sim 0.000  wall 0.374 ms/frame  (9 passes)  thermal=nominal
+run   5/14 compute E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 0.338 p95 0.558 ms  cpu 0.046  sim 0.000  wall 0.588 ms/frame  (6 passes)  thermal=fair
+run   6/14 compute E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=0  gpu p50 0.189 p95 0.397 ms  cpu 0.024  sim 0.000  wall 0.407 ms/frame  (9 passes)  thermal=fair
+run   7/14 compute E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.429 p95 0.642 ms  cpu 0.049  sim 0.001  wall 0.715 ms/frame  (5 passes)  thermal=fair
+run   8/14 compute E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 0.265 p95 0.461 ms  cpu 0.023  sim 0.000  wall 0.486 ms/frame  (7 passes)  thermal=fair
+run   9/14 compute E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.616 p95 0.840 ms  cpu 0.072  sim 0.001  wall 0.916 ms/frame  (4 passes)  thermal=fair
+run  10/14 compute E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=0  gpu p50 0.442 p95 0.667 ms  cpu 0.049  sim 0.001  wall 0.716 ms/frame  (5 passes)  thermal=fair
+run  11/14 compute E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.967 p95 1.172 ms  cpu 0.072  sim 0.001  wall 1.271 ms/frame  (3 passes)  thermal=fair
+run  12/14 compute E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=0  gpu p50 0.790 p95 1.004 ms  cpu 0.048  sim 0.001  wall 1.065 ms/frame  (4 passes)  thermal=fair
+run  13/14 compute E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.145 p95 1.347 ms  cpu 0.073  sim 0.001  wall 1.451 ms/frame  (3 passes)  thermal=fair
+run  14/14 compute E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=0  gpu p50 0.963 p95 1.177 ms  cpu 0.050  sim 0.001  wall 1.244 ms/frame  (3 passes)  thermal=fair
+summary: results/bench/20261025T001323Z-m5-e2-flow-compute/summary.csv
+results: results/bench/20261025T001323Z-m5-e2-flow-compute
+[07:14:42 WIB] --label m5-e2-flow-cpu --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+# Bench summary (42 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## Mac17,4 (arm64) / Apple M5 / 1.0 (1) release / cpu x10 threads / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 0 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 0.146 | 0.333 | 0.002 | 0.057 | 0.000 | 0.366 | 73.0 |
+| 5001 | 3 | 0.155 | 0.372 | 0.001 | 0.099 | 0.000 | 0.420 | 31.0 |
+| 10001 | 3 | 0.186 | 0.401 | 0.008 | 0.157 | 0.000 | 0.505 | 18.6 |
+| 20001 | 3 | 0.249 | 0.473 | 0.008 | 0.231 | 0.001 | 0.663 | 12.5 |
+| 40001 | 3 | 0.412 | 0.611 | 0.015 | 0.410 | 0.001 | 1.021 | 10.3 |
+| 80001 | 3 | 0.726 | 0.944 | 0.032 | 0.654 | 0.001 | 1.632 | 9.1 |
+| 102401 | 3 | 0.883 | 1.100 | 0.038 | 0.855 | 0.001 | 1.998 | 8.6 |
+
+fit: gpu p50 = 0.115 ms + 7.52 ns/dot x dots (R^2 0.999); dots for a 16.7 ms frame alone: 2200841, for 8 ms (half budget): 1048221
+cpu fit: cpu p50 = 0.069 ms + 7.64 ns/dot x dots (R^2 0.995)
+
+## Mac17,4 (arm64) / Apple M5 / 1.0 (1) release / cpu x10 threads / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 0.262 | 0.491 | 0.004 | 0.083 | 0.000 | 0.525 | 130.7 |
+| 5001 | 3 | 0.281 | 0.510 | 0.002 | 0.121 | 0.000 | 0.586 | 56.1 |
+| 10001 | 3 | 0.329 | 0.532 | 0.008 | 0.175 | 0.000 | 0.682 | 32.9 |
+| 20001 | 3 | 0.408 | 0.628 | 0.011 | 0.258 | 0.001 | 0.871 | 20.4 |
+| 40001 | 3 | 0.578 | 0.789 | 0.021 | 0.447 | 0.001 | 1.242 | 14.4 |
+| 80001 | 3 | 0.899 | 1.112 | 0.033 | 0.684 | 0.001 | 1.841 | 11.2 |
+| 102401 | 3 | 1.059 | 1.270 | 0.040 | 0.845 | 0.001 | 2.184 | 10.3 |
+
+fit: gpu p50 = 0.248 ms + 8.03 ns/dot x dots (R^2 0.999); dots for a 16.7 ms frame alone: 2046212, for 8 ms (half budget): 965943
+cpu fit: cpu p50 = 0.097 ms + 7.45 ns/dot x dots (R^2 0.992)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Mac17,4 (arm64) | Apple M5 | cpu | 10 | flow | ring | 0.034 | 1 | 0 | 0.115 | 7.52 | 0.999 | 1048221 | 0.069 | 7.64 |
+| Mac17,4 (arm64) | Apple M5 | cpu | 10 | flow | ring | 0.034 | 1 | 1 | 0.248 | 8.03 | 0.999 | 965943 | 0.097 | 7.45 |
+
+written results/bench/20261025T001442Z-m5-e2-flow-cpu/summary.md
+utc 2026-10-25T00:14:42.532469+00:00  wib 2026-10-25 07:14
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+hw.model Mac17,4  cpu Apple M5
+pmset -g ac:
+Wattage = 40W
+ Current = 2000mA
+ Voltage = 20000mV
+ AdapterID = 0
+ Family Code = 0xe000400a
+pmset -g batt:
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23920739)	80%; AC attached; not charging present: true
+battery InstantAmperage mA: 0
+pmset -g systemstate:
+Current System Capabilities are: CPU Graphics Audio Network 
+Current Power State: 4
+displays:
+Apple M5:
+Displays:
+Color LCD:
+Display Type: Built-in Liquid Retina Display
+Resolution: 2880 x 1864 Retina
+Main Display: Yes
+Connection Type: Internal
+U34G3G3R3:
+Resolution: 3440 x 1440 (UWQHD - Ultra-Wide Quad HD)
+UI Looks like: 3440 x 1440 @ 165.00Hz
+loadavg { 2.00 2.06 1.87 }
+top processes (%cpu):
+%CPU COMM
+ 35.0 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  3.7 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer)
+  3.7 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper
+  2.2 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+  1.6 /usr/libexec/PerfPowerServices
+  1.0 claude
+  0.6 /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+  0.6 /usr/bin/powermetrics
+check PASS: charger >= 35 W
+check PASS: battery current within +-100 mA
+check PASS: full wake (Graphics in systemstate)
+app build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty (mtime 2026-10-25T00:12:02.918094+00:00)
+args --strict --repeat 3 --label m5-e2-flow-cpu --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+
+[2026-10-25T00:14:43.066834+00:00] repeat 0: loadavg { 2.00 2.06 1.87 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001442Z-m5-e2-flow-cpu --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1,0 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --label m5-e2-flow-cpu_r0
+bench m5-e2-flow-cpu_r0: 14 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/14 cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 0.259 p95 0.480 ms  cpu 0.082  sim 0.000  wall 0.513 ms/frame  (7 passes)  thermal=fair
+run   2/14 cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 0.145 p95 0.269 ms  cpu 0.057  sim 0.000  wall 0.363 ms/frame  (10 passes)  thermal=fair
+run   3/14 cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=1  gpu p50 0.280 p95 0.507 ms  cpu 0.121  sim 0.000  wall 0.581 ms/frame  (6 passes)  thermal=fair
+run   4/14 cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=0  gpu p50 0.155 p95 0.362 ms  cpu 0.099  sim 0.000  wall 0.417 ms/frame  (8 passes)  thermal=fair
+run   5/14 cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 0.323 p95 0.524 ms  cpu 0.175  sim 0.000  wall 0.680 ms/frame  (5 passes)  thermal=fair
+run   6/14 cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=0  gpu p50 0.179 p95 0.404 ms  cpu 0.157  sim 0.000  wall 0.499 ms/frame  (7 passes)  thermal=fair
+run   7/14 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.407 p95 0.628 ms  cpu 0.258  sim 0.000  wall 0.870 ms/frame  (4 passes)  thermal=fair
+run   8/14 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 0.247 p95 0.473 ms  cpu 0.230  sim 0.000  wall 0.653 ms/frame  (6 passes)  thermal=fair
+run   9/14 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.577 p95 0.783 ms  cpu 0.445  sim 0.001  wall 1.240 ms/frame  (3 passes)  thermal=fair
+run  10/14 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=0  gpu p50 0.412 p95 0.611 ms  cpu 0.410  sim 0.001  wall 1.021 ms/frame  (4 passes)  thermal=fair
+run  11/14 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.899 p95 1.112 ms  cpu 0.685  sim 0.001  wall 1.841 ms/frame  (2 passes)  thermal=fair
+run  12/14 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=0  gpu p50 0.726 p95 0.941 ms  cpu 0.649  sim 0.001  wall 1.616 ms/frame  (3 passes)  thermal=fair
+run  13/14 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.059 p95 1.270 ms  cpu 0.823  sim 0.001  wall 2.154 ms/frame  (2 passes)  thermal=fair
+run  14/14 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=0  gpu p50 0.883 p95 1.098 ms  cpu 0.807  sim 0.001  wall 1.952 ms/frame  (2 passes)  thermal=fair
+summary: results/bench/20261025T001442Z-m5-e2-flow-cpu/summary.csv
+[2026-10-25T00:15:06.041689+00:00] repeat 1: loadavg { 1.88 2.02 1.86 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001442Z-m5-e2-flow-cpu --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1,0 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --label m5-e2-flow-cpu_r1
+bench m5-e2-flow-cpu_r1: 14 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/14 cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 0.262 p95 0.491 ms  cpu 0.083  sim 0.000  wall 0.525 ms/frame  (7 passes)  thermal=fair
+run   2/14 cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 0.146 p95 0.350 ms  cpu 0.057  sim 0.000  wall 0.368 ms/frame  (10 passes)  thermal=fair
+run   3/14 cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=1  gpu p50 0.281 p95 0.512 ms  cpu 0.121  sim 0.000  wall 0.586 ms/frame  (6 passes)  thermal=fair
+run   4/14 cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=0  gpu p50 0.155 p95 0.372 ms  cpu 0.099  sim 0.000  wall 0.420 ms/frame  (8 passes)  thermal=fair
+run   5/14 cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 0.329 p95 0.532 ms  cpu 0.176  sim 0.000  wall 0.682 ms/frame  (5 passes)  thermal=fair
+run   6/14 cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=0  gpu p50 0.187 p95 0.401 ms  cpu 0.157  sim 0.000  wall 0.505 ms/frame  (7 passes)  thermal=fair
+run   7/14 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.408 p95 0.600 ms  cpu 0.257  sim 0.000  wall 0.871 ms/frame  (4 passes)  thermal=fair
+run   8/14 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 0.250 p95 0.478 ms  cpu 0.231  sim 0.000  wall 0.663 ms/frame  (6 passes)  thermal=fair
+run   9/14 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.576 p95 0.789 ms  cpu 0.447  sim 0.001  wall 1.242 ms/frame  (3 passes)  thermal=fair
+run  10/14 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=0  gpu p50 0.411 p95 0.608 ms  cpu 0.409  sim 0.001  wall 1.011 ms/frame  (4 passes)  thermal=fair
+run  11/14 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.897 p95 1.112 ms  cpu 0.676  sim 0.001  wall 1.828 ms/frame  (2 passes)  thermal=fair
+run  12/14 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=0  gpu p50 0.726 p95 0.944 ms  cpu 0.654  sim 0.001  wall 1.632 ms/frame  (3 passes)  thermal=fair
+run  13/14 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.056 p95 1.267 ms  cpu 0.845  sim 0.001  wall 2.184 ms/frame  (2 passes)  thermal=fair
+run  14/14 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=0  gpu p50 0.883 p95 1.100 ms  cpu 0.855  sim 0.001  wall 1.998 ms/frame  (2 passes)  thermal=fair
+summary: results/bench/20261025T001442Z-m5-e2-flow-cpu/summary.csv
+[2026-10-25T00:15:29.153209+00:00] repeat 2: loadavg { 2.39 2.13 1.90 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001442Z-m5-e2-flow-cpu --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1,0 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --label m5-e2-flow-cpu_r2
+bench m5-e2-flow-cpu_r2: 14 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/14 cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 0.262 p95 0.492 ms  cpu 0.085  sim 0.000  wall 0.527 ms/frame  (7 passes)  thermal=fair
+run   2/14 cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 0.147 p95 0.332 ms  cpu 0.057  sim 0.000  wall 0.366 ms/frame  (10 passes)  thermal=fair
+run   3/14 cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=1  gpu p50 0.282 p95 0.510 ms  cpu 0.121  sim 0.000  wall 0.586 ms/frame  (6 passes)  thermal=fair
+run   4/14 cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=0  gpu p50 0.155 p95 0.373 ms  cpu 0.099  sim 0.000  wall 0.421 ms/frame  (8 passes)  thermal=fair
+run   5/14 cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 0.331 p95 0.538 ms  cpu 0.175  sim 0.000  wall 0.686 ms/frame  (5 passes)  thermal=fair
+run   6/14 cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=0  gpu p50 0.186 p95 0.400 ms  cpu 0.157  sim 0.000  wall 0.507 ms/frame  (7 passes)  thermal=fair
+run   7/14 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.418 p95 0.634 ms  cpu 0.278  sim 0.000  wall 0.905 ms/frame  (4 passes)  thermal=fair
+run   8/14 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 0.255 p95 0.409 ms  cpu 0.246  sim 0.001  wall 0.678 ms/frame  (5 passes)  thermal=fair
+run   9/14 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.597 p95 0.820 ms  cpu 0.465  sim 0.001  wall 1.300 ms/frame  (3 passes)  thermal=fair
+run  10/14 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=0  gpu p50 0.426 p95 0.644 ms  cpu 0.436  sim 0.001  wall 1.077 ms/frame  (4 passes)  thermal=fair
+run  11/14 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.930 p95 1.147 ms  cpu 0.738  sim 0.001  wall 1.951 ms/frame  (2 passes)  thermal=fair
+run  12/14 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=0  gpu p50 0.758 p95 0.952 ms  cpu 0.713  sim 0.001  wall 1.744 ms/frame  (2 passes)  thermal=fair
+run  13/14 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.096 p95 1.312 ms  cpu 0.948  sim 0.001  wall 2.354 ms/frame  (2 passes)  thermal=fair
+run  14/14 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=0  gpu p50 0.921 p95 1.138 ms  cpu 0.916  sim 0.001  wall 2.130 ms/frame  (2 passes)  thermal=fair
+summary: results/bench/20261025T001442Z-m5-e2-flow-cpu/summary.csv
+results: results/bench/20261025T001442Z-m5-e2-flow-cpu
+[07:16:02 WIB] --label m5-e2-flow-cpu1 --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+utc 2026-10-25T00:16:02.215162+00:00  wib 2026-10-25 07:16
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+hw.model Mac17,4  cpu Apple M5
+pmset -g ac:
+Wattage = 40W
+ Current = 2000mA
+ Voltage = 20000mV
+ AdapterID = 0
+ Family Code = 0xe000400a
+pmset -g batt:
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23920739)	80%; AC attached; not charging present: true
+battery InstantAmperage mA: -115
+pmset -g systemstate:
+Current System Capabilities are: CPU Graphics Audio Network 
+Current Power State: 4
+displays:
+Apple M5:
+Displays:
+Color LCD:
+Display Type: Built-in Liquid Retina Display
+Resolution: 2880 x 1864 Retina
+Main Display: Yes
+Connection Type: Internal
+U34G3G3R3:
+Resolution: 3440 x 1440 (UWQHD - Ultra-Wide Quad HD)
+UI Looks like: 3440 x 1440 @ 165.00Hz
+loadavg { 1.94 2.05 1.88 }
+top processes (%cpu):
+%CPU COMM
+ 32.6 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  3.6 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper
+  3.3 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer)
+  3.1 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+  0.9 /usr/bin/powermetrics
+  0.6 /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+  0.4 claude
+  0.4 /usr/libexec/logd
+check PASS: charger >= 35 W
+check FAIL: battery current within +-100 mA
+check PASS: full wake (Graphics in systemstate)
+app build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty (mtime 2026-10-25T00:12:02.918094+00:00)
+args --strict --repeat 3 --label m5-e2-flow-cpu1 --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+
+lab precondition FAILED (see env.txt)
+FAILED: --label m5-e2-flow-cpu1 --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+[07:16:12 WIB] --label m5-e2-assemble-stateless --method stateless --phase assemble --dots 20000,80000
+utc 2026-10-25T00:16:12.744940+00:00  wib 2026-10-25 07:16
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+hw.model Mac17,4  cpu Apple M5
+pmset -g ac:
+Wattage = 40W
+ Current = 2000mA
+ Voltage = 20000mV
+ AdapterID = 0
+ Family Code = 0xe000400a
+pmset -g batt:
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23920739)	80%; AC attached; not charging present: true
+battery InstantAmperage mA: -115
+pmset -g systemstate:
+Current System Capabilities are: CPU Graphics Audio Network 
+Current Power State: 4
+displays:
+Apple M5:
+Displays:
+Color LCD:
+Display Type: Built-in Liquid Retina Display
+Resolution: 2880 x 1864 Retina
+Main Display: Yes
+Connection Type: Internal
+U34G3G3R3:
+Resolution: 3440 x 1440 (UWQHD - Ultra-Wide Quad HD)
+UI Looks like: 3440 x 1440 @ 165.00Hz
+loadavg { 1.72 2.00 1.87 }
+top processes (%cpu):
+%CPU COMM
+ 30.3 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  6.0 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+  3.5 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper
+  3.1 claude
+  3.0 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer)
+  2.4 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+  1.3 /usr/bin/powermetrics
+  0.5 /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+check PASS: charger >= 35 W
+check FAIL: battery current within +-100 mA
+check PASS: full wake (Graphics in systemstate)
+app build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty (mtime 2026-10-25T00:12:02.918094+00:00)
+args --strict --repeat 3 --label m5-e2-assemble-stateless --method stateless --phase assemble --dots 20000,80000
+
+lab precondition FAILED (see env.txt)
+FAILED: --label m5-e2-assemble-stateless --method stateless --phase assemble --dots 20000,80000
+[07:16:23 WIB] --label m5-e2-death-stateless --method stateless --phase death --dots 20000,80000
+utc 2026-10-25T00:16:23.338330+00:00  wib 2026-10-25 07:16
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+hw.model Mac17,4  cpu Apple M5
+pmset -g ac:
+Wattage = 40W
+ Current = 2000mA
+ Voltage = 20000mV
+ AdapterID = 0
+ Family Code = 0xe000400a
+pmset -g batt:
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23920739)	80%; AC attached; not charging present: true
+battery InstantAmperage mA: -115
+pmset -g systemstate:
+Current System Capabilities are: CPU Graphics Audio Network 
+Current Power State: 4
+displays:
+Apple M5:
+Displays:
+Color LCD:
+Display Type: Built-in Liquid Retina Display
+Resolution: 2880 x 1864 Retina
+Main Display: Yes
+Connection Type: Internal
+U34G3G3R3:
+Resolution: 3440 x 1440 (UWQHD - Ultra-Wide Quad HD)
+UI Looks like: 3440 x 1440 @ 165.00Hz
+loadavg { 1.76 2.00 1.87 }
+top processes (%cpu):
+%CPU COMM
+ 29.6 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  3.5 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper
+  3.1 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer)
+  2.8 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+  1.6 claude
+  1.6 claude
+  0.7 /usr/bin/powermetrics
+  0.6 /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+check PASS: charger >= 35 W
+check FAIL: battery current within +-100 mA
+check PASS: full wake (Graphics in systemstate)
+app build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty (mtime 2026-10-25T00:12:02.918094+00:00)
+args --strict --repeat 3 --label m5-e2-death-stateless --method stateless --phase death --dots 20000,80000
+
+lab precondition FAILED (see env.txt)
+FAILED: --label m5-e2-death-stateless --method stateless --phase death --dots 20000,80000
+[07:16:33 WIB] --label m5-e2-boss-stateless --method stateless --shape mandala --tier 2 --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## Mac17,4 (arm64) / Apple M5 / 1.0 (1) release / stateless / phase flow / mandala x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 20001 | 3 | 0.439 | 0.652 | 0.001 | 0.067 | 0.001 | 0.722 | 21.9 |
+| 80001 | 3 | 1.029 | 1.229 | 0.001 | 0.070 | 0.001 | 1.320 | 12.9 |
+
+fit: gpu p50 = 0.242 ms + 9.83 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 1670641, for 8 ms (half budget): 788946
+cpu fit: cpu p50 = 0.066 ms + 0.04 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Mac17,4 (arm64) | Apple M5 | stateless | 0 | flow | mandala | 0.034 | 1 | 1 | 0.242 | 9.83 | 1.000 | 788946 | 0.066 | 0.04 |
+
+written results/bench/20261025T001633Z-m5-e2-boss-stateless/summary.md
+utc 2026-10-25T00:16:33.866849+00:00  wib 2026-10-25 07:16
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+hw.model Mac17,4  cpu Apple M5
+pmset -g ac:
+Wattage = 40W
+ Current = 2000mA
+ Voltage = 20000mV
+ AdapterID = 0
+ Family Code = 0xe000400a
+pmset -g batt:
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23920739)	80%; AC attached; not charging present: true
+battery InstantAmperage mA: 0
+pmset -g systemstate:
+Current System Capabilities are: CPU Graphics Audio Network 
+Current Power State: 4
+displays:
+Apple M5:
+Displays:
+Color LCD:
+Display Type: Built-in Liquid Retina Display
+Resolution: 2880 x 1864 Retina
+Main Display: Yes
+Connection Type: Internal
+U34G3G3R3:
+Resolution: 3440 x 1440 (UWQHD - Ultra-Wide Quad HD)
+UI Looks like: 3440 x 1440 @ 165.00Hz
+loadavg { 1.87 2.02 1.87 }
+top processes (%cpu):
+%CPU COMM
+ 32.1 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  7.4 claude
+  4.6 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper
+  4.1 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer)
+  2.8 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+  0.9 claude
+  0.9 /usr/bin/powermetrics
+  0.8 claude
+check PASS: charger >= 35 W
+check PASS: battery current within +-100 mA
+check PASS: full wake (Graphics in systemstate)
+app build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty (mtime 2026-10-25T00:12:02.918094+00:00)
+args --strict --repeat 3 --label m5-e2-boss-stateless --method stateless --shape mandala --tier 2 --dots 20000,80000
+
+[2026-10-25T00:16:34.401320+00:00] repeat 0: loadavg { 1.87 2.02 1.87 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001633Z-m5-e2-boss-stateless --entities 100 --shape mandala --tier 2 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 20000,80000 --label m5-e2-boss-stateless_r0
+bench m5-e2-boss-stateless_r0: 2 runs, method stateless, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.439 p95 0.567 ms  cpu 0.065  sim 0.001  wall 0.710 ms/frame  (5 passes)  thermal=fair
+run   2/2 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.029 p95 1.230 ms  cpu 0.069  sim 0.001  wall 1.318 ms/frame  (3 passes)  thermal=fair
+summary: results/bench/20261025T001633Z-m5-e2-boss-stateless/summary.csv
+[2026-10-25T00:16:37.689034+00:00] repeat 1: loadavg { 2.04 2.05 1.89 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001633Z-m5-e2-boss-stateless --entities 100 --shape mandala --tier 2 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 20000,80000 --label m5-e2-boss-stateless_r1
+bench m5-e2-boss-stateless_r1: 2 runs, method stateless, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.439 p95 0.652 ms  cpu 0.067  sim 0.001  wall 0.722 ms/frame  (5 passes)  thermal=fair
+run   2/2 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.029 p95 1.229 ms  cpu 0.070  sim 0.001  wall 1.325 ms/frame  (3 passes)  thermal=fair
+summary: results/bench/20261025T001633Z-m5-e2-boss-stateless/summary.csv
+[2026-10-25T00:16:41.002928+00:00] repeat 2: loadavg { 2.04 2.05 1.89 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001633Z-m5-e2-boss-stateless --entities 100 --shape mandala --tier 2 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 20000,80000 --label m5-e2-boss-stateless_r2
+bench m5-e2-boss-stateless_r2: 2 runs, method stateless, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.440 p95 0.654 ms  cpu 0.068  sim 0.001  wall 0.725 ms/frame  (5 passes)  thermal=fair
+run   2/2 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.028 p95 1.228 ms  cpu 0.069  sim 0.001  wall 1.320 ms/frame  (3 passes)  thermal=fair
+summary: results/bench/20261025T001633Z-m5-e2-boss-stateless/summary.csv
+results: results/bench/20261025T001633Z-m5-e2-boss-stateless
+[07:16:54 WIB] --label m5-e2-assemble-compute --method compute --phase assemble --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## Mac17,4 (arm64) / Apple M5 / 1.0 (1) release / compute / phase assemble / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 20001 | 3 | 0.421 | 0.636 | 0.002 | 0.046 | 0.001 | 0.697 | 21.0 |
+| 80001 | 3 | 0.966 | 1.193 | 0.001 | 0.073 | 0.001 | 1.292 | 12.1 |
+
+fit: gpu p50 = 0.239 ms + 9.09 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 1807602, for 8 ms (half budget): 853807
+cpu fit: cpu p50 = 0.037 ms + 0.45 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Mac17,4 (arm64) | Apple M5 | compute | 0 | assemble | ring | 0.034 | 1 | 1 | 0.239 | 9.09 | 1.000 | 853807 | 0.037 | 0.45 |
+
+written results/bench/20261025T001654Z-m5-e2-assemble-compute/summary.md
+utc 2026-10-25T00:16:54.413633+00:00  wib 2026-10-25 07:16
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+hw.model Mac17,4  cpu Apple M5
+pmset -g ac:
+Wattage = 40W
+ Current = 2000mA
+ Voltage = 20000mV
+ AdapterID = 0
+ Family Code = 0xe000400a
+pmset -g batt:
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23920739)	80%; AC attached; not charging present: true
+battery InstantAmperage mA: 0
+pmset -g systemstate:
+Current System Capabilities are: CPU Graphics Audio Network 
+Current Power State: 4
+displays:
+Apple M5:
+Displays:
+Color LCD:
+Display Type: Built-in Liquid Retina Display
+Resolution: 2880 x 1864 Retina
+Main Display: Yes
+Connection Type: Internal
+U34G3G3R3:
+Resolution: 3440 x 1440 (UWQHD - Ultra-Wide Quad HD)
+UI Looks like: 3440 x 1440 @ 165.00Hz
+loadavg { 2.19 2.08 1.90 }
+top processes (%cpu):
+%CPU COMM
+ 33.2 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  3.7 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper
+  3.2 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer)
+  2.5 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+  0.6 /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+  0.6 /usr/bin/powermetrics
+  0.4 /usr/sbin/notifyd
+  0.3 /System/Library/PrivateFrameworks/TCC.framework/Support/tccd
+check PASS: charger >= 35 W
+check PASS: battery current within +-100 mA
+check PASS: full wake (Graphics in systemstate)
+app build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty (mtime 2026-10-25T00:12:02.918094+00:00)
+args --strict --repeat 3 --label m5-e2-assemble-compute --method compute --phase assemble --dots 20000,80000
+
+[2026-10-25T00:16:54.946420+00:00] repeat 0: loadavg { 2.19 2.08 1.90 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001654Z-m5-e2-assemble-compute --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method compute --dots 20000,80000 --label m5-e2-assemble-compute_r0
+bench m5-e2-assemble-compute_r0: 2 runs, method compute, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 compute E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.421 p95 0.638 ms  cpu 0.041  sim 0.000  wall 0.694 ms/frame  (10 passes)  thermal=fair
+run   2/2 compute E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.966 p95 1.195 ms  cpu 0.074  sim 0.001  wall 1.293 ms/frame  (6 passes)  thermal=fair
+summary: results/bench/20261025T001654Z-m5-e2-assemble-compute/summary.csv
+[2026-10-25T00:16:58.187870+00:00] repeat 1: loadavg { 2.41 2.13 1.92 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001654Z-m5-e2-assemble-compute --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method compute --dots 20000,80000 --label m5-e2-assemble-compute_r1
+bench m5-e2-assemble-compute_r1: 2 runs, method compute, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 compute E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.420 p95 0.633 ms  cpu 0.046  sim 0.001  wall 0.697 ms/frame  (10 passes)  thermal=fair
+run   2/2 compute E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.966 p95 1.192 ms  cpu 0.073  sim 0.001  wall 1.291 ms/frame  (6 passes)  thermal=fair
+summary: results/bench/20261025T001654Z-m5-e2-assemble-compute/summary.csv
+[2026-10-25T00:17:01.433520+00:00] repeat 2: loadavg { 2.41 2.13 1.92 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001654Z-m5-e2-assemble-compute --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method compute --dots 20000,80000 --label m5-e2-assemble-compute_r2
+bench m5-e2-assemble-compute_r2: 2 runs, method compute, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 compute E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.422 p95 0.636 ms  cpu 0.047  sim 0.001  wall 0.706 ms/frame  (10 passes)  thermal=fair
+run   2/2 compute E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.967 p95 1.193 ms  cpu 0.073  sim 0.001  wall 1.292 ms/frame  (6 passes)  thermal=fair
+summary: results/bench/20261025T001654Z-m5-e2-assemble-compute/summary.csv
+results: results/bench/20261025T001654Z-m5-e2-assemble-compute
+[07:17:14 WIB] --label m5-e2-death-compute --method compute --phase death --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## Mac17,4 (arm64) / Apple M5 / 1.0 (1) release / compute / phase death / ring x200 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 21387 | 3 | 0.567 | 0.685 | 0.002 | 0.070 | 0.002 | 0.845 | 26.5 |
+| 81387 | 3 | 1.331 | 1.453 | 0.005 | 0.074 | 0.002 | 1.603 | 16.4 |
+
+fit: gpu p50 = 0.295 ms + 12.73 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 1286020, for 8 ms (half budget): 605130
+cpu fit: cpu p50 = 0.069 ms + 0.06 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Mac17,4 (arm64) | Apple M5 | compute | 0 | death | ring | 0.034 | 1 | 1 | 0.295 | 12.73 | 1.000 | 605130 | 0.069 | 0.06 |
+
+written results/bench/20261025T001714Z-m5-e2-death-compute/summary.md
+utc 2026-10-25T00:17:14.790252+00:00  wib 2026-10-25 07:17
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+hw.model Mac17,4  cpu Apple M5
+pmset -g ac:
+Wattage = 40W
+ Current = 2000mA
+ Voltage = 20000mV
+ AdapterID = 0
+ Family Code = 0xe000400a
+pmset -g batt:
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23920739)	80%; AC attached; not charging present: true
+battery InstantAmperage mA: 0
+pmset -g systemstate:
+Current System Capabilities are: CPU Graphics Audio Network 
+Current Power State: 4
+displays:
+Apple M5:
+Displays:
+Color LCD:
+Display Type: Built-in Liquid Retina Display
+Resolution: 2880 x 1864 Retina
+Main Display: Yes
+Connection Type: Internal
+U34G3G3R3:
+Resolution: 3440 x 1440 (UWQHD - Ultra-Wide Quad HD)
+UI Looks like: 3440 x 1440 @ 165.00Hz
+loadavg { 2.60 2.19 1.94 }
+top processes (%cpu):
+%CPU COMM
+ 30.9 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  3.8 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper
+  3.3 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+  2.9 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer)
+  2.2 claude
+  0.7 /System/Library/DriverExtensions/AppleCentauriAlpha.dext/AppleCentauriAlpha
+  0.6 /usr/bin/powermetrics
+  0.6 /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+check PASS: charger >= 35 W
+check PASS: battery current within +-100 mA
+check PASS: full wake (Graphics in systemstate)
+app build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty (mtime 2026-10-25T00:12:02.918094+00:00)
+args --strict --repeat 3 --label m5-e2-death-compute --method compute --phase death --dots 20000,80000
+
+[2026-10-25T00:17:15.324578+00:00] repeat 0: loadavg { 2.60 2.19 1.94 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001714Z-m5-e2-death-compute --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase death --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method compute --dots 20000,80000 --label m5-e2-death-compute_r0
+bench m5-e2-death-compute_r0: 2 runs, method compute, passes of 120 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase death, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 compute E= 200 d= 200 dots=  21387 size=0.034 res=1.00 bloom=1  gpu p50 0.568 p95 0.685 ms  cpu 0.071  sim 0.002  wall 0.847 ms/frame  (10 passes)  thermal=fair
+run   2/2 compute E= 200 d= 800 dots=  81387 size=0.034 res=1.00 bloom=1  gpu p50 1.335 p95 1.459 ms  cpu 0.070  sim 0.002  wall 1.603 ms/frame  (6 passes)  thermal=fair
+summary: results/bench/20261025T001714Z-m5-e2-death-compute/summary.csv
+[2026-10-25T00:17:18.534851+00:00] repeat 1: loadavg { 2.88 2.25 1.96 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001714Z-m5-e2-death-compute --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase death --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method compute --dots 20000,80000 --label m5-e2-death-compute_r1
+bench m5-e2-death-compute_r1: 2 runs, method compute, passes of 120 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase death, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 compute E= 200 d= 200 dots=  21387 size=0.034 res=1.00 bloom=1  gpu p50 0.567 p95 0.679 ms  cpu 0.070  sim 0.002  wall 0.843 ms/frame  (10 passes)  thermal=fair
+run   2/2 compute E= 200 d= 800 dots=  81387 size=0.034 res=1.00 bloom=1  gpu p50 1.330 p95 1.453 ms  cpu 0.074  sim 0.002  wall 1.600 ms/frame  (6 passes)  thermal=fair
+summary: results/bench/20261025T001714Z-m5-e2-death-compute/summary.csv
+[2026-10-25T00:17:21.737636+00:00] repeat 2: loadavg { 2.81 2.24 1.96 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001714Z-m5-e2-death-compute --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase death --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method compute --dots 20000,80000 --label m5-e2-death-compute_r2
+bench m5-e2-death-compute_r2: 2 runs, method compute, passes of 120 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase death, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 compute E= 200 d= 200 dots=  21387 size=0.034 res=1.00 bloom=1  gpu p50 0.565 p95 0.688 ms  cpu 0.070  sim 0.002  wall 0.845 ms/frame  (10 passes)  thermal=fair
+run   2/2 compute E= 200 d= 800 dots=  81387 size=0.034 res=1.00 bloom=1  gpu p50 1.331 p95 1.453 ms  cpu 0.074  sim 0.002  wall 1.603 ms/frame  (6 passes)  thermal=fair
+summary: results/bench/20261025T001714Z-m5-e2-death-compute/summary.csv
+results: results/bench/20261025T001714Z-m5-e2-death-compute
+[07:17:34 WIB] --label m5-e2-boss-compute --method compute --shape mandala --tier 2 --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## Mac17,4 (arm64) / Apple M5 / 1.0 (1) release / compute / phase flow / mandala x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 20001 | 3 | 0.429 | 0.642 | 0.001 | 0.057 | 0.001 | 0.715 | 21.5 |
+| 80001 | 3 | 0.987 | 1.182 | 0.001 | 0.073 | 0.001 | 1.284 | 12.3 |
+
+fit: gpu p50 = 0.244 ms + 9.29 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 1768171, for 8 ms (half budget): 834909
+cpu fit: cpu p50 = 0.052 ms + 0.27 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Mac17,4 (arm64) | Apple M5 | compute | 0 | flow | mandala | 0.034 | 1 | 1 | 0.244 | 9.29 | 1.000 | 834909 | 0.052 | 0.27 |
+
+written results/bench/20261025T001735Z-m5-e2-boss-compute/summary.md
+utc 2026-10-25T00:17:35.039525+00:00  wib 2026-10-25 07:17
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+hw.model Mac17,4  cpu Apple M5
+pmset -g ac:
+Wattage = 40W
+ Current = 2000mA
+ Voltage = 20000mV
+ AdapterID = 0
+ Family Code = 0xe000400a
+pmset -g batt:
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23920739)	80%; AC attached; not charging present: true
+battery InstantAmperage mA: 0
+pmset -g systemstate:
+Current System Capabilities are: CPU Graphics Audio Network 
+Current Power State: 4
+displays:
+Apple M5:
+Displays:
+Color LCD:
+Display Type: Built-in Liquid Retina Display
+Resolution: 2880 x 1864 Retina
+Main Display: Yes
+Connection Type: Internal
+U34G3G3R3:
+Resolution: 3440 x 1440 (UWQHD - Ultra-Wide Quad HD)
+UI Looks like: 3440 x 1440 @ 165.00Hz
+loadavg { 2.61 2.22 1.96 }
+top processes (%cpu):
+%CPU COMM
+ 29.0 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  5.2 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+  4.8 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper
+  3.8 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer)
+  2.2 claude
+  1.4 /usr/bin/powermetrics
+  0.8 claude
+  0.6 /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+check PASS: charger >= 35 W
+check PASS: battery current within +-100 mA
+check PASS: full wake (Graphics in systemstate)
+app build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty (mtime 2026-10-25T00:12:02.918094+00:00)
+args --strict --repeat 3 --label m5-e2-boss-compute --method compute --shape mandala --tier 2 --dots 20000,80000
+
+[2026-10-25T00:17:35.494913+00:00] repeat 0: loadavg { 2.61 2.22 1.96 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001735Z-m5-e2-boss-compute --entities 100 --shape mandala --tier 2 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method compute --dots 20000,80000 --label m5-e2-boss-compute_r0
+bench m5-e2-boss-compute_r0: 2 runs, method compute, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 compute E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.429 p95 0.559 ms  cpu 0.048  sim 0.001  wall 0.703 ms/frame  (5 passes)  thermal=fair
+run   2/2 compute E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.987 p95 1.183 ms  cpu 0.073  sim 0.001  wall 1.284 ms/frame  (3 passes)  thermal=fair
+summary: results/bench/20261025T001735Z-m5-e2-boss-compute/summary.csv
+[2026-10-25T00:17:38.742449+00:00] repeat 1: loadavg { 2.48 2.20 1.95 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001735Z-m5-e2-boss-compute --entities 100 --shape mandala --tier 2 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method compute --dots 20000,80000 --label m5-e2-boss-compute_r1
+bench m5-e2-boss-compute_r1: 2 runs, method compute, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 compute E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.430 p95 0.642 ms  cpu 0.068  sim 0.001  wall 0.717 ms/frame  (5 passes)  thermal=fair
+run   2/2 compute E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.987 p95 1.182 ms  cpu 0.074  sim 0.001  wall 1.285 ms/frame  (3 passes)  thermal=fair
+summary: results/bench/20261025T001735Z-m5-e2-boss-compute/summary.csv
+[2026-10-25T00:17:42.013202+00:00] repeat 2: loadavg { 2.36 2.18 1.95 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001735Z-m5-e2-boss-compute --entities 100 --shape mandala --tier 2 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method compute --dots 20000,80000 --label m5-e2-boss-compute_r2
+bench m5-e2-boss-compute_r2: 2 runs, method compute, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 compute E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.430 p95 0.643 ms  cpu 0.057  sim 0.001  wall 0.715 ms/frame  (5 passes)  thermal=fair
+run   2/2 compute E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.986 p95 1.180 ms  cpu 0.073  sim 0.001  wall 1.282 ms/frame  (3 passes)  thermal=fair
+summary: results/bench/20261025T001735Z-m5-e2-boss-compute/summary.csv
+results: results/bench/20261025T001735Z-m5-e2-boss-compute
+[07:17:55 WIB] --label m5-e2-assemble-cpu --method cpu --phase assemble --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## Mac17,4 (arm64) / Apple M5 / 1.0 (1) release / cpu x10 threads / phase assemble / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 20001 | 3 | 0.400 | 0.634 | 0.002 | 0.254 | 0.001 | 0.863 | 20.0 |
+| 80001 | 3 | 0.907 | 1.129 | 0.002 | 0.692 | 0.001 | 1.868 | 11.3 |
+
+fit: gpu p50 = 0.231 ms + 8.44 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 1947309, for 8 ms (half budget): 920261
+cpu fit: cpu p50 = 0.108 ms + 7.29 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Mac17,4 (arm64) | Apple M5 | cpu | 10 | assemble | ring | 0.034 | 1 | 1 | 0.231 | 8.44 | 1.000 | 920261 | 0.108 | 7.29 |
+
+written results/bench/20261025T001755Z-m5-e2-assemble-cpu/summary.md
+utc 2026-10-25T00:17:55.378026+00:00  wib 2026-10-25 07:17
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+hw.model Mac17,4  cpu Apple M5
+pmset -g ac:
+Wattage = 40W
+ Current = 2000mA
+ Voltage = 20000mV
+ AdapterID = 0
+ Family Code = 0xe000400a
+pmset -g batt:
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23920739)	80%; AC attached; not charging present: true
+battery InstantAmperage mA: 0
+pmset -g systemstate:
+Current System Capabilities are: CPU Graphics Audio Network 
+Current Power State: 4
+displays:
+Apple M5:
+Displays:
+Color LCD:
+Display Type: Built-in Liquid Retina Display
+Resolution: 2880 x 1864 Retina
+Main Display: Yes
+Connection Type: Internal
+U34G3G3R3:
+Resolution: 3440 x 1440 (UWQHD - Ultra-Wide Quad HD)
+UI Looks like: 3440 x 1440 @ 165.00Hz
+loadavg { 2.38 2.19 1.95 }
+top processes (%cpu):
+%CPU COMM
+ 33.9 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  3.5 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper
+  3.1 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+  2.7 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer)
+  1.2 /usr/bin/powermetrics
+  0.6 /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+  0.5 /usr/sbin/notifyd
+  0.4 /usr/libexec/logd
+check PASS: charger >= 35 W
+check PASS: battery current within +-100 mA
+check PASS: full wake (Graphics in systemstate)
+app build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty (mtime 2026-10-25T00:12:02.918094+00:00)
+args --strict --repeat 3 --label m5-e2-assemble-cpu --method cpu --phase assemble --dots 20000,80000
+
+[2026-10-25T00:17:55.843394+00:00] repeat 0: loadavg { 2.38 2.19 1.95 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001755Z-m5-e2-assemble-cpu --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 20000,80000 --label m5-e2-assemble-cpu_r0
+bench m5-e2-assemble-cpu_r0: 2 runs, method cpu, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.401 p95 0.622 ms  cpu 0.255  sim 0.000  wall 0.863 ms/frame  (8 passes)  thermal=nominal
+run   2/2 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.908 p95 1.152 ms  cpu 0.692  sim 0.001  wall 1.883 ms/frame  (4 passes)  thermal=nominal
+summary: results/bench/20261025T001755Z-m5-e2-assemble-cpu/summary.csv
+[2026-10-25T00:17:59.045377+00:00] repeat 1: loadavg { 2.19 2.15 1.94 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001755Z-m5-e2-assemble-cpu --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 20000,80000 --label m5-e2-assemble-cpu_r1
+bench m5-e2-assemble-cpu_r1: 2 runs, method cpu, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.398 p95 0.635 ms  cpu 0.253  sim 0.000  wall 0.860 ms/frame  (8 passes)  thermal=nominal
+run   2/2 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.906 p95 1.119 ms  cpu 0.691  sim 0.001  wall 1.868 ms/frame  (4 passes)  thermal=nominal
+summary: results/bench/20261025T001755Z-m5-e2-assemble-cpu/summary.csv
+[2026-10-25T00:18:02.235129+00:00] repeat 2: loadavg { 2.81 2.28 1.99 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001755Z-m5-e2-assemble-cpu --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 20000,80000 --label m5-e2-assemble-cpu_r2
+bench m5-e2-assemble-cpu_r2: 2 runs, method cpu, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.400 p95 0.634 ms  cpu 0.254  sim 0.000  wall 0.863 ms/frame  (8 passes)  thermal=nominal
+run   2/2 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.907 p95 1.129 ms  cpu 0.692  sim 0.001  wall 1.865 ms/frame  (4 passes)  thermal=nominal
+summary: results/bench/20261025T001755Z-m5-e2-assemble-cpu/summary.csv
+results: results/bench/20261025T001755Z-m5-e2-assemble-cpu
+[07:18:15 WIB] --label m5-e2-death-cpu --method cpu --phase death --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## Mac17,4 (arm64) / Apple M5 / 1.0 (1) release / cpu x10 threads / phase death / ring x200 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 21387 | 3 | 0.547 | 0.753 | 0.002 | 0.361 | 0.003 | 1.121 | 25.6 |
+| 81387 | 3 | 1.276 | 1.461 | 0.001 | 0.868 | 0.003 | 2.396 | 15.7 |
+
+fit: gpu p50 = 0.286 ms + 12.16 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 1346779, for 8 ms (half budget): 634079
+cpu fit: cpu p50 = 0.181 ms + 8.44 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Mac17,4 (arm64) | Apple M5 | cpu | 10 | death | ring | 0.034 | 1 | 1 | 0.286 | 12.16 | 1.000 | 634079 | 0.181 | 8.44 |
+
+written results/bench/20261025T001815Z-m5-e2-death-cpu/summary.md
+utc 2026-10-25T00:18:15.528497+00:00  wib 2026-10-25 07:18
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+hw.model Mac17,4  cpu Apple M5
+pmset -g ac:
+Wattage = 40W
+ Current = 2000mA
+ Voltage = 20000mV
+ AdapterID = 0
+ Family Code = 0xe000400a
+pmset -g batt:
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23920739)	80%; AC attached; not charging present: true
+battery InstantAmperage mA: 0
+pmset -g systemstate:
+Current System Capabilities are: CPU Graphics Audio Network 
+Current Power State: 4
+displays:
+Apple M5:
+Displays:
+Color LCD:
+Display Type: Built-in Liquid Retina Display
+Resolution: 2880 x 1864 Retina
+Main Display: Yes
+Connection Type: Internal
+U34G3G3R3:
+Resolution: 3440 x 1440 (UWQHD - Ultra-Wide Quad HD)
+UI Looks like: 3440 x 1440 @ 165.00Hz
+loadavg { 2.53 2.24 1.98 }
+top processes (%cpu):
+%CPU COMM
+ 32.6 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  3.4 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper
+  2.7 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer)
+  2.6 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+  2.2 /usr/bin/powermetrics
+  1.3 claude
+  0.6 /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+  0.5 /usr/libexec/logd
+check PASS: charger >= 35 W
+check PASS: battery current within +-100 mA
+check PASS: full wake (Graphics in systemstate)
+app build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty (mtime 2026-10-25T00:12:02.918094+00:00)
+args --strict --repeat 3 --label m5-e2-death-cpu --method cpu --phase death --dots 20000,80000
+
+[2026-10-25T00:18:16.060481+00:00] repeat 0: loadavg { 2.53 2.24 1.98 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001815Z-m5-e2-death-cpu --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase death --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 20000,80000 --label m5-e2-death-cpu_r0
+bench m5-e2-death-cpu_r0: 2 runs, method cpu, passes of 120 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase death, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 cpu E= 200 d= 200 dots=  21387 size=0.034 res=1.00 bloom=1  gpu p50 0.548 p95 0.753 ms  cpu 0.362  sim 0.003  wall 1.126 ms/frame  (8 passes)  thermal=nominal
+run   2/2 cpu E= 200 d= 800 dots=  81387 size=0.034 res=1.00 bloom=1  gpu p50 1.278 p95 1.462 ms  cpu 0.874  sim 0.003  wall 2.404 ms/frame  (4 passes)  thermal=nominal
+summary: results/bench/20261025T001815Z-m5-e2-death-cpu/summary.csv
+[2026-10-25T00:18:19.332637+00:00] repeat 1: loadavg { 2.32 2.20 1.96 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001815Z-m5-e2-death-cpu --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase death --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 20000,80000 --label m5-e2-death-cpu_r1
+bench m5-e2-death-cpu_r1: 2 runs, method cpu, passes of 120 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase death, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 cpu E= 200 d= 200 dots=  21387 size=0.034 res=1.00 bloom=1  gpu p50 0.546 p95 0.751 ms  cpu 0.361  sim 0.003  wall 1.121 ms/frame  (8 passes)  thermal=nominal
+run   2/2 cpu E= 200 d= 800 dots=  81387 size=0.034 res=1.00 bloom=1  gpu p50 1.276 p95 1.459 ms  cpu 0.864  sim 0.003  wall 2.393 ms/frame  (4 passes)  thermal=nominal
+summary: results/bench/20261025T001815Z-m5-e2-death-cpu/summary.csv
+[2026-10-25T00:18:22.595176+00:00] repeat 2: loadavg { 2.22 2.18 1.96 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001815Z-m5-e2-death-cpu --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase death --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 20000,80000 --label m5-e2-death-cpu_r2
+bench m5-e2-death-cpu_r2: 2 runs, method cpu, passes of 120 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase death, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 cpu E= 200 d= 200 dots=  21387 size=0.034 res=1.00 bloom=1  gpu p50 0.547 p95 0.754 ms  cpu 0.359  sim 0.003  wall 1.120 ms/frame  (8 passes)  thermal=nominal
+run   2/2 cpu E= 200 d= 800 dots=  81387 size=0.034 res=1.00 bloom=1  gpu p50 1.276 p95 1.461 ms  cpu 0.867  sim 0.003  wall 2.396 ms/frame  (4 passes)  thermal=nominal
+summary: results/bench/20261025T001815Z-m5-e2-death-cpu/summary.csv
+results: results/bench/20261025T001815Z-m5-e2-death-cpu
+[07:18:35 WIB] --label m5-e2-boss-cpu --method cpu --shape mandala --tier 2 --dots 20000,80000
+utc 2026-10-25T00:18:35.955448+00:00  wib 2026-10-25 07:18
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+hw.model Mac17,4  cpu Apple M5
+pmset -g ac:
+Wattage = 40W
+ Current = 2000mA
+ Voltage = 20000mV
+ AdapterID = 0
+ Family Code = 0xe000400a
+pmset -g batt:
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23920739)	80%; AC attached; not charging present: true
+battery InstantAmperage mA: -118
+pmset -g systemstate:
+Current System Capabilities are: CPU Graphics Audio Network 
+Current Power State: 4
+displays:
+Apple M5:
+Displays:
+Color LCD:
+Display Type: Built-in Liquid Retina Display
+Resolution: 2880 x 1864 Retina
+Main Display: Yes
+Connection Type: Internal
+U34G3G3R3:
+Resolution: 3440 x 1440 (UWQHD - Ultra-Wide Quad HD)
+UI Looks like: 3440 x 1440 @ 165.00Hz
+loadavg { 2.03 2.14 1.95 }
+top processes (%cpu):
+%CPU COMM
+ 33.1 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  3.6 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper
+  3.0 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer)
+  2.9 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+  2.4 /usr/bin/powermetrics
+  0.9 claude
+  0.6 /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+  0.4 /usr/sbin/notifyd
+check PASS: charger >= 35 W
+check FAIL: battery current within +-100 mA
+check PASS: full wake (Graphics in systemstate)
+app build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty (mtime 2026-10-25T00:12:02.918094+00:00)
+args --strict --repeat 3 --label m5-e2-boss-cpu --method cpu --shape mandala --tier 2 --dots 20000,80000
+
+lab precondition FAILED (see env.txt)
+FAILED: --label m5-e2-boss-cpu --method cpu --shape mandala --tier 2 --dots 20000,80000
+[07:18:46 WIB] mac eval2 sweeps done; powermetrics (if any) runs on to its fixed end (25 min after the trigger)
+rerun list:        4 sweeps
+[07:19:27 WIB] rerun (battery 0 mA) --label m5-e2-assemble-stateless --method stateless --phase assemble --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## Mac17,4 (arm64) / Apple M5 / 1.0 (1) release / stateless / phase assemble / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 20001 | 3 | 0.466 | 0.657 | 0.002 | 0.064 | 0.001 | 0.718 | 23.3 |
+| 80001 | 3 | 1.085 | 1.277 | 0.003 | 0.070 | 0.001 | 1.341 | 13.6 |
+
+fit: gpu p50 = 0.259 ms + 10.32 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 1590458, for 8 ms (half budget): 750206
+cpu fit: cpu p50 = 0.062 ms + 0.10 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Mac17,4 (arm64) | Apple M5 | stateless | 0 | assemble | ring | 0.034 | 1 | 1 | 0.259 | 10.32 | 1.000 | 750206 | 0.062 | 0.10 |
+
+written results/bench/20261025T001927Z-m5-e2-assemble-stateless/summary.md
+utc 2026-10-25T00:19:27.896833+00:00  wib 2026-10-25 07:19
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+hw.model Mac17,4  cpu Apple M5
+pmset -g ac:
+Wattage = 40W
+ Current = 2000mA
+ Voltage = 20000mV
+ AdapterID = 0
+ Family Code = 0xe000400a
+pmset -g batt:
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23920739)	80%; AC attached; not charging present: true
+battery InstantAmperage mA: 0
+pmset -g systemstate:
+Current System Capabilities are: CPU Graphics Audio Network 
+Current Power State: 4
+displays:
+Apple M5:
+Displays:
+Color LCD:
+Display Type: Built-in Liquid Retina Display
+Resolution: 2880 x 1864 Retina
+Main Display: Yes
+Connection Type: Internal
+U34G3G3R3:
+Resolution: 3440 x 1440 (UWQHD - Ultra-Wide Quad HD)
+UI Looks like: 3440 x 1440 @ 165.00Hz
+loadavg { 2.00 2.13 1.95 }
+top processes (%cpu):
+%CPU COMM
+ 35.2 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+ 10.0 /sbin/launchd
+  3.3 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper
+  2.2 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer)
+  2.1 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+  1.4 /usr/bin/powermetrics
+  0.8 /usr/libexec/corebrightnessd
+  0.6 /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+check PASS: charger >= 35 W
+check PASS: battery current within +-100 mA
+check PASS: full wake (Graphics in systemstate)
+app build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty (mtime 2026-10-25T00:12:02.918094+00:00)
+args --strict --repeat 3 --label m5-e2-assemble-stateless --method stateless --phase assemble --dots 20000,80000
+
+[2026-10-25T00:19:28.348035+00:00] repeat 0: loadavg { 2.00 2.13 1.95 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001927Z-m5-e2-assemble-stateless --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 20000,80000 --label m5-e2-assemble-stateless_r0
+bench m5-e2-assemble-stateless_r0: 2 runs, method stateless, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.465 p95 0.660 ms  cpu 0.064  sim 0.001  wall 0.716 ms/frame  (10 passes)  thermal=nominal
+run   2/2 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.087 p95 1.283 ms  cpu 0.070  sim 0.001  wall 1.347 ms/frame  (5 passes)  thermal=nominal
+summary: results/bench/20261025T001927Z-m5-e2-assemble-stateless/summary.csv
+[2026-10-25T00:19:31.468947+00:00] repeat 1: loadavg { 2.00 2.13 1.95 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001927Z-m5-e2-assemble-stateless --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 20000,80000 --label m5-e2-assemble-stateless_r1
+bench m5-e2-assemble-stateless_r1: 2 runs, method stateless, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.467 p95 0.657 ms  cpu 0.065  sim 0.001  wall 0.721 ms/frame  (10 passes)  thermal=nominal
+run   2/2 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.085 p95 1.277 ms  cpu 0.070  sim 0.001  wall 1.340 ms/frame  (5 passes)  thermal=nominal
+summary: results/bench/20261025T001927Z-m5-e2-assemble-stateless/summary.csv
+[2026-10-25T00:19:34.591284+00:00] repeat 2: loadavg { 2.08 2.14 1.96 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001927Z-m5-e2-assemble-stateless --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 20000,80000 --label m5-e2-assemble-stateless_r2
+bench m5-e2-assemble-stateless_r2: 2 runs, method stateless, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.465 p95 0.653 ms  cpu 0.063  sim 0.001  wall 0.718 ms/frame  (10 passes)  thermal=nominal
+run   2/2 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.084 p95 1.277 ms  cpu 0.070  sim 0.001  wall 1.341 ms/frame  (5 passes)  thermal=nominal
+summary: results/bench/20261025T001927Z-m5-e2-assemble-stateless/summary.csv
+results: results/bench/20261025T001927Z-m5-e2-assemble-stateless
+[07:19:47 WIB] rerun (battery 0 mA) --label m5-e2-boss-cpu --method cpu --shape mandala --tier 2 --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## Mac17,4 (arm64) / Apple M5 / 1.0 (1) release / cpu x10 threads / phase flow / mandala x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 20001 | 3 | 0.403 | 0.533 | 0.002 | 0.292 | 0.001 | 0.877 | 20.2 |
+| 80001 | 3 | 0.917 | 1.119 | 0.003 | 0.863 | 0.001 | 2.031 | 11.5 |
+
+fit: gpu p50 = 0.232 ms + 8.56 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 1919207, for 8 ms (half budget): 906947
+cpu fit: cpu p50 = 0.102 ms + 9.51 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Mac17,4 (arm64) | Apple M5 | cpu | 10 | flow | mandala | 0.034 | 1 | 1 | 0.232 | 8.56 | 1.000 | 906947 | 0.102 | 9.51 |
+
+written results/bench/20261025T001947Z-m5-e2-boss-cpu/summary.md
+utc 2026-10-25T00:19:47.837131+00:00  wib 2026-10-25 07:19
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+hw.model Mac17,4  cpu Apple M5
+pmset -g ac:
+Wattage = 40W
+ Current = 2000mA
+ Voltage = 20000mV
+ AdapterID = 0
+ Family Code = 0xe000400a
+pmset -g batt:
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23920739)	80%; AC attached; not charging present: true
+battery InstantAmperage mA: 0
+pmset -g systemstate:
+Current System Capabilities are: CPU Graphics Audio Network 
+Current Power State: 4
+displays:
+Apple M5:
+Displays:
+Color LCD:
+Display Type: Built-in Liquid Retina Display
+Resolution: 2880 x 1864 Retina
+Main Display: Yes
+Connection Type: Internal
+U34G3G3R3:
+Resolution: 3440 x 1440 (UWQHD - Ultra-Wide Quad HD)
+UI Looks like: 3440 x 1440 @ 165.00Hz
+loadavg { 2.00 2.12 1.95 }
+top processes (%cpu):
+%CPU COMM
+ 32.7 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  3.6 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper
+  2.5 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer)
+  1.9 claude
+  1.9 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+  1.3 /usr/bin/powermetrics
+  0.6 /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+  0.4 /usr/libexec/logd
+check PASS: charger >= 35 W
+check PASS: battery current within +-100 mA
+check PASS: full wake (Graphics in systemstate)
+app build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty (mtime 2026-10-25T00:12:02.918094+00:00)
+args --strict --repeat 3 --label m5-e2-boss-cpu --method cpu --shape mandala --tier 2 --dots 20000,80000
+
+[2026-10-25T00:19:48.364625+00:00] repeat 0: loadavg { 2.00 2.12 1.95 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001947Z-m5-e2-boss-cpu --entities 100 --shape mandala --tier 2 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 20000,80000 --label m5-e2-boss-cpu_r0
+bench m5-e2-boss-cpu_r0: 2 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.403 p95 0.538 ms  cpu 0.293  sim 0.000  wall 0.881 ms/frame  (4 passes)  thermal=nominal
+run   2/2 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.915 p95 1.119 ms  cpu 0.860  sim 0.001  wall 2.031 ms/frame  (2 passes)  thermal=nominal
+summary: results/bench/20261025T001947Z-m5-e2-boss-cpu/summary.csv
+[2026-10-25T00:19:51.677867+00:00] repeat 1: loadavg { 2.00 2.12 1.95 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001947Z-m5-e2-boss-cpu --entities 100 --shape mandala --tier 2 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 20000,80000 --label m5-e2-boss-cpu_r1
+bench m5-e2-boss-cpu_r1: 2 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.403 p95 0.515 ms  cpu 0.290  sim 0.000  wall 0.869 ms/frame  (4 passes)  thermal=nominal
+run   2/2 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.917 p95 1.119 ms  cpu 0.862  sim 0.001  wall 2.031 ms/frame  (2 passes)  thermal=nominal
+summary: results/bench/20261025T001947Z-m5-e2-boss-cpu/summary.csv
+[2026-10-25T00:19:54.978207+00:00] repeat 2: loadavg { 1.84 2.08 1.94 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001947Z-m5-e2-boss-cpu --entities 100 --shape mandala --tier 2 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 20000,80000 --label m5-e2-boss-cpu_r2
+bench m5-e2-boss-cpu_r2: 2 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.405 p95 0.534 ms  cpu 0.292  sim 0.000  wall 0.877 ms/frame  (4 passes)  thermal=nominal
+run   2/2 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.918 p95 1.123 ms  cpu 0.865  sim 0.001  wall 2.046 ms/frame  (2 passes)  thermal=nominal
+summary: results/bench/20261025T001947Z-m5-e2-boss-cpu/summary.csv
+results: results/bench/20261025T001947Z-m5-e2-boss-cpu
+[07:20:08 WIB] rerun (battery 0 mA) --label m5-e2-death-stateless --method stateless --phase death --dots 20000,80000
+# Bench summary (6 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## Mac17,4 (arm64) / Apple M5 / 1.0 (1) release / stateless / phase death / ring x200 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 21387 | 3 | 0.593 | 0.775 | 0.003 | 0.067 | 0.002 | 0.854 | 27.7 |
+| 81387 | 3 | 1.307 | 1.500 | 0.002 | 0.069 | 0.003 | 1.581 | 16.1 |
+
+fit: gpu p50 = 0.338 ms + 11.90 ns/dot x dots (R^2 1.000); dots for a 16.7 ms frame alone: 1372593, for 8 ms (half budget): 643919
+cpu fit: cpu p50 = 0.066 ms + 0.04 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Mac17,4 (arm64) | Apple M5 | stateless | 0 | death | ring | 0.034 | 1 | 1 | 0.338 | 11.90 | 1.000 | 643919 | 0.066 | 0.04 |
+
+written results/bench/20261025T002008Z-m5-e2-death-stateless/summary.md
+utc 2026-10-25T00:20:08.413410+00:00  wib 2026-10-25 07:20
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+hw.model Mac17,4  cpu Apple M5
+pmset -g ac:
+Wattage = 40W
+ Current = 2000mA
+ Voltage = 20000mV
+ AdapterID = 0
+ Family Code = 0xe000400a
+pmset -g batt:
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23920739)	80%; AC attached; not charging present: true
+battery InstantAmperage mA: 0
+pmset -g systemstate:
+Current System Capabilities are: CPU Graphics Audio Network 
+Current Power State: 4
+displays:
+Apple M5:
+Displays:
+Color LCD:
+Display Type: Built-in Liquid Retina Display
+Resolution: 2880 x 1864 Retina
+Main Display: Yes
+Connection Type: Internal
+U34G3G3R3:
+Resolution: 3440 x 1440 (UWQHD - Ultra-Wide Quad HD)
+UI Looks like: 3440 x 1440 @ 165.00Hz
+loadavg { 1.79 2.06 1.94 }
+top processes (%cpu):
+%CPU COMM
+ 33.3 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  3.7 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+  3.7 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper
+  3.2 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer)
+  2.4 claude
+  0.6 /usr/bin/powermetrics
+  0.6 /System/Library/PrivateFrameworks/TCC.framework/Support/tccd
+  0.6 /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers
+check PASS: charger >= 35 W
+check PASS: battery current within +-100 mA
+check PASS: full wake (Graphics in systemstate)
+app build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty (mtime 2026-10-25T00:12:02.918094+00:00)
+args --strict --repeat 3 --label m5-e2-death-stateless --method stateless --phase death --dots 20000,80000
+
+[2026-10-25T00:20:08.864856+00:00] repeat 0: loadavg { 1.79 2.06 1.94 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T002008Z-m5-e2-death-stateless --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase death --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 20000,80000 --label m5-e2-death-stateless_r0
+bench m5-e2-death-stateless_r0: 2 runs, method stateless, passes of 120 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase death, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 stateless E= 200 d= 200 dots=  21387 size=0.034 res=1.00 bloom=1  gpu p50 0.594 p95 0.785 ms  cpu 0.068  sim 0.002  wall 0.854 ms/frame  (10 passes)  thermal=nominal
+run   2/2 stateless E= 200 d= 800 dots=  81387 size=0.034 res=1.00 bloom=1  gpu p50 1.306 p95 1.502 ms  cpu 0.069  sim 0.003  wall 1.580 ms/frame  (6 passes)  thermal=nominal
+summary: results/bench/20261025T002008Z-m5-e2-death-stateless/summary.csv
+[2026-10-25T00:20:12.064238+00:00] repeat 1: loadavg { 1.81 2.06 1.94 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T002008Z-m5-e2-death-stateless --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase death --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 20000,80000 --label m5-e2-death-stateless_r1
+bench m5-e2-death-stateless_r1: 2 runs, method stateless, passes of 120 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase death, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 stateless E= 200 d= 200 dots=  21387 size=0.034 res=1.00 bloom=1  gpu p50 0.593 p95 0.775 ms  cpu 0.067  sim 0.002  wall 0.856 ms/frame  (10 passes)  thermal=nominal
+run   2/2 stateless E= 200 d= 800 dots=  81387 size=0.034 res=1.00 bloom=1  gpu p50 1.308 p95 1.500 ms  cpu 0.070  sim 0.002  wall 1.586 ms/frame  (6 passes)  thermal=nominal
+summary: results/bench/20261025T002008Z-m5-e2-death-stateless/summary.csv
+[2026-10-25T00:20:15.271927+00:00] repeat 2: loadavg { 1.81 2.06 1.94 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T002008Z-m5-e2-death-stateless --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase death --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 20000,80000 --label m5-e2-death-stateless_r2
+bench m5-e2-death-stateless_r2: 2 runs, method stateless, passes of 120 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase death, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 stateless E= 200 d= 200 dots=  21387 size=0.034 res=1.00 bloom=1  gpu p50 0.591 p95 0.770 ms  cpu 0.067  sim 0.002  wall 0.852 ms/frame  (10 passes)  thermal=nominal
+run   2/2 stateless E= 200 d= 800 dots=  81387 size=0.034 res=1.00 bloom=1  gpu p50 1.307 p95 1.500 ms  cpu 0.069  sim 0.003  wall 1.581 ms/frame  (6 passes)  thermal=nominal
+summary: results/bench/20261025T002008Z-m5-e2-death-stateless/summary.csv
+results: results/bench/20261025T002008Z-m5-e2-death-stateless
+[07:20:28 WIB] rerun (battery 0 mA) --label m5-e2-flow-cpu1 --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+# Bench summary (42 runs)
+
+gpuMs = isolated GPU time of one frame (inflight 1) or per-command-buffer time under pipelining (inflight 3, inflated);
+wall = ms per frame including CPU and synchronisation. Medians over repeats; the fit is gpuP50 = fixed + slope * dots.
+
+## Mac17,4 (arm64) / Apple M5 / 1.0 (1) release / cpu x1 threads / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 0 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 0.146 | 0.306 | 0.004 | 0.090 | 0.001 | 0.405 | 73.2 |
+| 5001 | 3 | 0.153 | 0.369 | 0.003 | 0.219 | 0.001 | 0.545 | 30.7 |
+| 10001 | 3 | 0.177 | 0.305 | 0.002 | 0.439 | 0.001 | 0.788 | 17.7 |
+| 20001 | 3 | 0.247 | 0.469 | 0.001 | 0.877 | 0.001 | 1.323 | 12.4 |
+| 40001 | 3 | 0.633 | 0.983 | 0.013 | 1.770 | 0.001 | 2.732 | 15.8 |
+| 80001 | 3 | 0.972 | 3.652 | 0.004 | 3.518 | 0.002 | 5.188 | 12.1 |
+| 102401 | 3 | 1.319 | 4.214 | 0.013 | 4.490 | 0.002 | 6.503 | 12.9 |
+
+fit: gpu p50 = 0.085 ms + 11.78 ns/dot x dots (R^2 0.987); dots for a 16.7 ms frame alone: 1408120, for 8 ms (half budget): 672015
+cpu fit: cpu p50 = 0.003 ms + 43.89 ns/dot x dots (R^2 1.000)
+
+## Mac17,4 (arm64) / Apple M5 / 1.0 (1) release / cpu x1 threads / phase flow / ring x101 / dotSize 0.034 / res 1 @ 1170x2532 / bloom 1 / inflight 1
+
+| dots | reps | gpu p50 ms | gpu p95 ms | spread p50 | cpu p50 ms | sim p50 ms | wall ms/frame | ns/dot (p50) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2001 | 3 | 0.261 | 0.482 | 0.005 | 0.113 | 0.001 | 0.560 | 130.3 |
+| 5001 | 3 | 0.282 | 0.503 | 0.001 | 0.241 | 0.001 | 0.718 | 56.4 |
+| 10001 | 3 | 0.319 | 0.541 | 0.001 | 0.464 | 0.001 | 1.003 | 31.9 |
+| 20001 | 3 | 0.404 | 0.540 | 0.002 | 0.907 | 0.001 | 1.517 | 20.2 |
+| 40001 | 3 | 0.849 | 1.114 | 0.006 | 1.795 | 0.001 | 3.029 | 21.2 |
+| 80001 | 3 | 1.143 | 3.458 | 0.006 | 3.537 | 0.002 | 5.247 | 14.3 |
+| 102401 | 3 | 1.329 | 4.095 | 0.028 | 4.513 | 0.002 | 6.559 | 13.0 |
+
+fit: gpu p50 = 0.242 ms + 11.14 ns/dot x dots (R^2 0.972); dots for a 16.7 ms frame alone: 1474422, for 8 ms (half budget): 696262
+cpu fit: cpu p50 = 0.028 ms + 43.86 ns/dot x dots (R^2 1.000)
+
+## Cost model per configuration
+
+| device | gpu | method | threads | phase | shape | dotSize | res | bloom | fixed ms | ns/dot | R^2 | dots @ 8 ms | cpu fixed ms | cpu ns/dot |
+|---|---|---|---:|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Mac17,4 (arm64) | Apple M5 | cpu | 1 | flow | ring | 0.034 | 1 | 0 | 0.085 | 11.78 | 0.987 | 672015 | 0.003 | 43.89 |
+| Mac17,4 (arm64) | Apple M5 | cpu | 1 | flow | ring | 0.034 | 1 | 1 | 0.242 | 11.14 | 0.972 | 696262 | 0.028 | 43.86 |
+
+written results/bench/20261025T002028Z-m5-e2-flow-cpu1/summary.md
+utc 2026-10-25T00:20:28.601839+00:00  wib 2026-10-25 07:20
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+hw.model Mac17,4  cpu Apple M5
+pmset -g ac:
+Wattage = 40W
+ Current = 2000mA
+ Voltage = 20000mV
+ AdapterID = 0
+ Family Code = 0xe000400a
+pmset -g batt:
+Now drawing from 'AC Power'
+ -InternalBattery-0 (id=23920739)	80%; AC attached; not charging present: true
+battery InstantAmperage mA: 0
+pmset -g systemstate:
+Current System Capabilities are: CPU Graphics Audio Network 
+Current Power State: 4
+displays:
+Apple M5:
+Displays:
+Color LCD:
+Display Type: Built-in Liquid Retina Display
+Resolution: 2880 x 1864 Retina
+Main Display: Yes
+Connection Type: Internal
+U34G3G3R3:
+Resolution: 3440 x 1440 (UWQHD - Ultra-Wide Quad HD)
+UI Looks like: 3440 x 1440 @ 165.00Hz
+loadavg { 1.86 2.06 1.94 }
+top processes (%cpu):
+%CPU COMM
+336.3 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/corespotlightd
+ 27.6 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+  3.6 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper
+  3.2 <other-app>/node_modules/electron/dist/Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer)
+  1.9 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+  1.1 /sbin/launchd
+  0.8 /usr/bin/powermetrics
+  0.4 /usr/sbin/bluetoothd
+check PASS: charger >= 35 W
+check PASS: battery current within +-100 mA
+check PASS: full wake (Graphics in systemstate)
+app build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty (mtime 2026-10-25T00:12:02.918094+00:00)
+args --strict --repeat 3 --label m5-e2-flow-cpu1 --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0
+
+[2026-10-25T00:20:29.113131+00:00] repeat 0: loadavg { 1.86 2.06 1.94 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T002028Z-m5-e2-flow-cpu1 --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1,0 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --label m5-e2-flow-cpu1_r0
+bench m5-e2-flow-cpu1_r0: 14 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/14 cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 0.257 p95 0.482 ms  cpu 0.113  sim 0.001  wall 0.548 ms/frame  (7 passes)  thermal=nominal
+run   2/14 cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 0.143 p95 0.255 ms  cpu 0.091  sim 0.000  wall 0.390 ms/frame  (9 passes)  thermal=nominal
+run   3/14 cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=1  gpu p50 0.282 p95 0.508 ms  cpu 0.241  sim 0.001  wall 0.709 ms/frame  (5 passes)  thermal=nominal
+run   4/14 cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=0  gpu p50 0.153 p95 0.368 ms  cpu 0.219  sim 0.000  wall 0.540 ms/frame  (7 passes)  thermal=nominal
+run   5/14 cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 0.318 p95 0.541 ms  cpu 0.462  sim 0.001  wall 1.000 ms/frame  (4 passes)  thermal=nominal
+run   6/14 cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=0  gpu p50 0.176 p95 0.306 ms  cpu 0.437  sim 0.001  wall 0.785 ms/frame  (5 passes)  thermal=nominal
+run   7/14 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.402 p95 0.541 ms  cpu 0.907  sim 0.001  wall 1.517 ms/frame  (3 passes)  thermal=nominal
+run   8/14 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 0.247 p95 0.469 ms  cpu 0.877  sim 0.001  wall 1.320 ms/frame  (3 passes)  thermal=nominal
+run   9/14 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.852 p95 1.114 ms  cpu 1.796  sim 0.001  wall 3.029 ms/frame  (2 passes)  thermal=nominal
+run  10/14 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=0  gpu p50 0.633 p95 1.014 ms  cpu 1.769  sim 0.001  wall 2.744 ms/frame  (2 passes)  thermal=nominal
+run  11/14 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.142 p95 3.458 ms  cpu 3.537  sim 0.002  wall 5.252 ms/frame  (1 passes)  thermal=nominal
+run  12/14 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=0  gpu p50 0.972 p95 3.652 ms  cpu 3.519  sim 0.001  wall 5.202 ms/frame  (1 passes)  thermal=nominal
+run  13/14 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.343 p95 4.095 ms  cpu 4.512  sim 0.002  wall 6.559 ms/frame  (1 passes)  thermal=nominal
+run  14/14 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=0  gpu p50 1.312 p95 4.237 ms  cpu 4.490  sim 0.002  wall 6.503 ms/frame  (1 passes)  thermal=nominal
+summary: results/bench/20261025T002028Z-m5-e2-flow-cpu1/summary.csv
+[2026-10-25T00:20:56.052444+00:00] repeat 1: loadavg { 2.12 2.10 1.95 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T002028Z-m5-e2-flow-cpu1 --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1,0 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --label m5-e2-flow-cpu1_r1
+bench m5-e2-flow-cpu1_r1: 14 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/14 cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 0.262 p95 0.481 ms  cpu 0.113  sim 0.001  wall 0.560 ms/frame  (6 passes)  thermal=nominal
+run   2/14 cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 0.146 p95 0.314 ms  cpu 0.090  sim 0.000  wall 0.405 ms/frame  (9 passes)  thermal=nominal
+run   3/14 cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=1  gpu p50 0.282 p95 0.502 ms  cpu 0.241  sim 0.000  wall 0.718 ms/frame  (5 passes)  thermal=nominal
+run   4/14 cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=0  gpu p50 0.154 p95 0.372 ms  cpu 0.219  sim 0.000  wall 0.545 ms/frame  (7 passes)  thermal=nominal
+run   5/14 cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 0.319 p95 0.541 ms  cpu 0.464  sim 0.001  wall 1.003 ms/frame  (4 passes)  thermal=nominal
+run   6/14 cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=0  gpu p50 0.177 p95 0.303 ms  cpu 0.439  sim 0.000  wall 0.789 ms/frame  (5 passes)  thermal=nominal
+run   7/14 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.405 p95 0.590 ms  cpu 0.906  sim 0.001  wall 1.517 ms/frame  (3 passes)  thermal=nominal
+run   8/14 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 0.248 p95 0.463 ms  cpu 0.877  sim 0.001  wall 1.322 ms/frame  (3 passes)  thermal=nominal
+run   9/14 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.847 p95 1.102 ms  cpu 1.794  sim 0.001  wall 3.014 ms/frame  (2 passes)  thermal=nominal
+run  10/14 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=0  gpu p50 0.641 p95 0.983 ms  cpu 1.770  sim 0.001  wall 2.732 ms/frame  (2 passes)  thermal=nominal
+run  11/14 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.148 p95 3.661 ms  cpu 3.536  sim 0.002  wall 5.247 ms/frame  (1 passes)  thermal=nominal
+run  12/14 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=0  gpu p50 0.969 p95 3.682 ms  cpu 3.518  sim 0.001  wall 5.188 ms/frame  (1 passes)  thermal=nominal
+run  13/14 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.315 p95 4.121 ms  cpu 4.513  sim 0.002  wall 6.522 ms/frame  (1 passes)  thermal=nominal
+run  14/14 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=0  gpu p50 1.319 p95 3.969 ms  cpu 4.492  sim 0.002  wall 6.379 ms/frame  (1 passes)  thermal=nominal
+summary: results/bench/20261025T002028Z-m5-e2-flow-cpu1/summary.csv
+[2026-10-25T00:21:22.873620+00:00] repeat 2: loadavg { 2.23 2.12 1.96 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T002028Z-m5-e2-flow-cpu1 --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1,0 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --label m5-e2-flow-cpu1_r2
+bench m5-e2-flow-cpu1_r2: 14 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/14 cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 0.261 p95 0.488 ms  cpu 0.113  sim 0.000  wall 0.562 ms/frame  (6 passes)  thermal=nominal
+run   2/14 cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 0.147 p95 0.306 ms  cpu 0.090  sim 0.000  wall 0.405 ms/frame  (9 passes)  thermal=nominal
+run   3/14 cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=1  gpu p50 0.283 p95 0.503 ms  cpu 0.241  sim 0.001  wall 0.722 ms/frame  (5 passes)  thermal=nominal
+run   4/14 cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=0  gpu p50 0.155 p95 0.369 ms  cpu 0.220  sim 0.000  wall 0.547 ms/frame  (7 passes)  thermal=nominal
+run   5/14 cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 0.320 p95 0.541 ms  cpu 0.464  sim 0.001  wall 1.005 ms/frame  (4 passes)  thermal=nominal
+run   6/14 cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=0  gpu p50 0.177 p95 0.312 ms  cpu 0.439  sim 0.001  wall 0.788 ms/frame  (5 passes)  thermal=nominal
+run   7/14 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.404 p95 0.538 ms  cpu 0.908  sim 0.001  wall 1.517 ms/frame  (3 passes)  thermal=nominal
+run   8/14 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 0.247 p95 0.502 ms  cpu 0.878  sim 0.001  wall 1.332 ms/frame  (3 passes)  thermal=nominal
+run   9/14 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.849 p95 1.121 ms  cpu 1.795  sim 0.001  wall 3.029 ms/frame  (2 passes)  thermal=nominal
+run  10/14 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=0  gpu p50 0.628 p95 0.970 ms  cpu 1.772  sim 0.001  wall 2.721 ms/frame  (2 passes)  thermal=nominal
+run  11/14 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.143 p95 2.186 ms  cpu 3.542  sim 0.001  wall 5.109 ms/frame  (1 passes)  thermal=nominal
+run  12/14 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=0  gpu p50 0.973 p95 3.554 ms  cpu 3.516  sim 0.001  wall 5.159 ms/frame  (1 passes)  thermal=nominal
+run  13/14 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.330 p95 4.079 ms  cpu 4.513  sim 0.002  wall 6.577 ms/frame  (1 passes)  thermal=nominal
+run  14/14 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=0  gpu p50 1.325 p95 4.214 ms  cpu 4.485  sim 0.002  wall 6.516 ms/frame  (1 passes)  thermal=nominal
+summary: results/bench/20261025T002028Z-m5-e2-flow-cpu1/summary.csv
+results: results/bench/20261025T002028Z-m5-e2-flow-cpu1
+[07:21:59 WIB] reruns done
+copied  82158307 bytes of powermetrics

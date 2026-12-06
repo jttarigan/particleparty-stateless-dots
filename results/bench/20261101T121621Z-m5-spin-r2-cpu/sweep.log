@@ -1,0 +1,25 @@
+[2026-11-01T12:16:21.596076+00:00] repeat 0: loadavg { 2.46 2.45 2.32 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261101T121621Z-m5-spin-r2-cpu --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 20000,40000,80000,102400 --label m5-spin-r2-cpu_r0
+bench m5-spin-r2-cpu_r0: 4 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/4 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.386 p95 0.396 ms  cpu 0.246  sim 0.000  wall 0.799 ms/frame  (5 passes)  thermal=nominal
+run   2/4 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.551 p95 0.560 ms  cpu 0.441  sim 0.001  wall 1.184 ms/frame  (3 passes)  thermal=nominal
+run   3/4 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.878 p95 0.893 ms  cpu 0.770  sim 0.001  wall 1.827 ms/frame  (2 passes)  thermal=nominal
+run   4/4 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.050 p95 1.077 ms  cpu 0.978  sim 0.001  wall 2.193 ms/frame  (2 passes)  thermal=nominal
+summary: results/bench/20261101T121621Z-m5-spin-r2-cpu/summary.csv
+[2026-11-01T12:16:28.316665+00:00] repeat 1: loadavg { 2.54 2.47 2.33 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261101T121621Z-m5-spin-r2-cpu --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 20000,40000,80000,102400 --label m5-spin-r2-cpu_r1
+bench m5-spin-r2-cpu_r1: 4 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/4 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.398 p95 0.416 ms  cpu 0.246  sim 0.000  wall 0.816 ms/frame  (5 passes)  thermal=nominal
+run   2/4 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.570 p95 0.578 ms  cpu 0.440  sim 0.001  wall 1.199 ms/frame  (3 passes)  thermal=nominal
+run   3/4 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.925 p95 0.941 ms  cpu 0.687  sim 0.001  wall 1.848 ms/frame  (2 passes)  thermal=nominal
+run   4/4 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.130 p95 1.143 ms  cpu 0.875  sim 0.001  wall 2.235 ms/frame  (2 passes)  thermal=nominal
+summary: results/bench/20261101T121621Z-m5-spin-r2-cpu/summary.csv
+[2026-11-01T12:16:35.117263+00:00] repeat 2: loadavg { 2.41 2.44 2.32 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261101T121621Z-m5-spin-r2-cpu --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method cpu --dots 20000,40000,80000,102400 --label m5-spin-r2-cpu_r2
+bench m5-spin-r2-cpu_r2: 4 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/4 cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.417 p95 0.422 ms  cpu 0.274  sim 0.000  wall 0.865 ms/frame  (4 passes)  thermal=nominal
+run   2/4 cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.596 p95 0.604 ms  cpu 0.442  sim 0.001  wall 1.233 ms/frame  (3 passes)  thermal=nominal
+run   3/4 cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.958 p95 0.979 ms  cpu 0.735  sim 0.001  wall 1.895 ms/frame  (2 passes)  thermal=nominal
+run   4/4 cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.203 p95 1.244 ms  cpu 0.946  sim 0.001  wall 2.317 ms/frame  (2 passes)  thermal=nominal
+summary: results/bench/20261101T121621Z-m5-spin-r2-cpu/summary.csv
+done in 20.2 s

@@ -1,0 +1,13 @@
+[2026-10-22T07:57:48.188811+00:00] repeat 0: loadavg { 1.99 2.02 1.76 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261022T075747Z-m5-dev-death --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase death --size 1170x2532 --min-ms 800 --warm-ms 500 --inflight 1 --seed 12345 --dots 20000,80000 --label m5-dev-death_r0
+bench m5-dev-death_r0: 2 runs, passes of 120 frames until 800 ms (warm-up 500 ms), inflight 1, 1170x2532, phase death, device Mac17,4 (arm64), gpu Apple M5
+run   1/2  E= 200 d= 200 dots=  21387 size=0.034 res=1.00 bloom=1  gpu p50 0.604 p95 1.141 ms  cpu 0.055  sim 0.002  wall 0.920 ms/frame  (8 passes)
+run   2/2  E= 200 d= 800 dots=  81387 size=0.034 res=1.00 bloom=1  gpu p50 1.308 p95 2.092 ms  cpu 0.063  sim 0.003  wall 1.634 ms/frame  (5 passes)
+summary: results/bench/20261022T075747Z-m5-dev-death/summary.csv
+[2026-10-22T07:57:51.118369+00:00] repeat 1: loadavg { 1.91 2.00 1.75 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261022T075747Z-m5-dev-death --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase death --size 1170x2532 --min-ms 800 --warm-ms 500 --inflight 1 --seed 12345 --dots 20000,80000 --label m5-dev-death_r1
+bench m5-dev-death_r1: 2 runs, passes of 120 frames until 800 ms (warm-up 500 ms), inflight 1, 1170x2532, phase death, device Mac17,4 (arm64), gpu Apple M5
+run   1/2  E= 200 d= 200 dots=  21387 size=0.034 res=1.00 bloom=1  gpu p50 0.595 p95 0.979 ms  cpu 0.066  sim 0.003  wall 0.887 ms/frame  (8 passes)
+run   2/2  E= 200 d= 800 dots=  81387 size=0.034 res=1.00 bloom=1  gpu p50 1.308 p95 2.108 ms  cpu 0.065  sim 0.003  wall 1.628 ms/frame  (5 passes)
+summary: results/bench/20261022T075747Z-m5-dev-death/summary.csv
+done in 5.8 s

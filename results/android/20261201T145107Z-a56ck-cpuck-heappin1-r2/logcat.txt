@@ -1,0 +1,14 @@
+--------- beginning of main
+12-01 21:51:12.082 13886 13901 D vulkan  : searching for layers in '/data/app/~~lqMBdxC--xiZpuKUUlYsaA==/com.josta.particleparty-nRfNPzA830MRb8sKBETAzw==/lib/arm64'
+12-01 21:51:12.082 13886 13901 D vulkan  : searching for layers in '/data/app/~~lqMBdxC--xiZpuKUUlYsaA==/com.josta.particleparty-nRfNPzA830MRb8sKBETAzw==/base.apk!/lib/arm64-v8a'
+12-01 21:51:12.094 13886 13904 I ParticleParty: launch args: --bench 20261201T145107Z-a56ck-cpuck-heappin1-r2 --label a56ck-cpuck-heappin1-r2 --method cpu --threads 1 --set cpuHeap=1 --set cpuPin=7 --dots 2000,10000,40000,102400 --bloom 1 --repeat 1 --shuffle 403 --cooldown-ms 2000 
+12-01 21:51:12.094 13886 13904 I ParticleParty: device samsung SM-A566B (soc s5e8855) | Android 15 (API 35) AP3A.240905.015.A2.A566BXXU1AYB7 | build 80bb530 20261201T1409Z
+12-01 21:51:12.095 13886 13904 I ParticleParty: lifecycle: RESUME during the run at 82227692 ms
+12-01 21:51:12.148 13886 13904 I ParticleParty: lifecycle: GAINED_FOCUS during the run at 82227745 ms
+12-01 21:51:12.372 13886 13905 I ParticleParty: bench a56ck-cpuck-heappin1-r2: 4 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device samsung SM-A566B (soc s5e8855), gpu Samsung Xclipse 540, driver Samsung Proprietary driver Driver version: 24.0.458, git hash: 03b3cb6cd1 
+12-01 21:51:40.998 13886 13905 I ParticleParty: run   1/4 (#2) cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 6.743 p95 7.232 ms  cpu 73.116  sim 0.005  wall 80.344 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.770 tempC=33.2
+12-01 21:51:52.309 13886 13905 I ParticleParty: run   2/4 (#1) cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 5.002 p95 5.090 ms  cpu 22.257  sim 0.002  wall 28.009 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.767 tempC=33.2
+12-01 21:51:59.093 13886 13905 I ParticleParty: run   3/4 (#0) cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 5.137 p95 5.432 ms  cpu 8.169  sim 0.002  wall 14.243 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.767 tempC=33.2
+12-01 21:53:06.379 13886 13905 I ParticleParty: run   4/4 (#3) cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 7.418 p95 8.077 ms  cpu 191.658  sim 0.005  wall 196.962 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.773 tempC=33.2
+12-01 21:53:06.379 13886 13905 I ParticleParty: summary: /storage/emulated/0/Android/data/com.josta.particleparty/files/bench/20261201T145107Z-a56ck-cpuck-heappin1-r2/summary.csv
+12-01 21:53:06.395 13886 13904 I ParticleParty: exit 0

@@ -1,0 +1,1 @@
+done capture x6p-fld-dart-d128-orig-r2.png validation-errors 0

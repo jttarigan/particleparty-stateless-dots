@@ -1,0 +1,1 @@
+done capture x6p-fld-cross-d512-sync-r0.png validation-errors 0

@@ -1,0 +1,265 @@
+[2026-10-31T17:42:48.543427+00:00] repeat 0: loadavg { 1.52 1.74 2.21 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261031T174248Z-m5-e1-flow --entities 100 --shape ring --tier 0 --dot-size 0.02,0.034,0.06 --res 0.5,1 --bloom 1,0 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --label m5-e1-flow_r0
+bench m5-e1-flow_r0: 84 runs, method stateless, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/84 stateless E= 101 d=  20 dots=   2001 size=0.020 res=0.50 bloom=1  gpu p50 0.160 p95 0.644 ms  cpu 0.044  sim 0.000  wall 0.612 ms/frame  (6 passes)  thermal=nominal
+run   2/84 stateless E= 101 d=  20 dots=   2001 size=0.020 res=0.50 bloom=0  gpu p50 0.105 p95 0.466 ms  cpu 0.014  sim 0.000  wall 0.379 ms/frame  (9 passes)  thermal=nominal
+run   3/84 stateless E= 101 d=  20 dots=   2001 size=0.020 res=1.00 bloom=1  gpu p50 0.252 p95 0.257 ms  cpu 0.035  sim 0.000  wall 0.458 ms/frame  (8 passes)  thermal=nominal
+run   4/84 stateless E= 101 d=  20 dots=   2001 size=0.020 res=1.00 bloom=0  gpu p50 0.142 p95 0.144 ms  cpu 0.014  sim 0.000  wall 0.331 ms/frame  (11 passes)  thermal=nominal
+run   5/84 stateless E= 101 d=  20 dots=   2001 size=0.034 res=0.50 bloom=1  gpu p50 0.146 p95 0.172 ms  cpu 0.035  sim 0.000  wall 0.361 ms/frame  (10 passes)  thermal=nominal
+run   6/84 stateless E= 101 d=  20 dots=   2001 size=0.034 res=0.50 bloom=0  gpu p50 0.105 p95 0.106 ms  cpu 0.014  sim 0.000  wall 0.291 ms/frame  (12 passes)  thermal=nominal
+run   7/84 stateless E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 0.256 p95 0.261 ms  cpu 0.034  sim 0.000  wall 0.464 ms/frame  (8 passes)  thermal=nominal
+run   8/84 stateless E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 0.143 p95 0.146 ms  cpu 0.014  sim 0.000  wall 0.332 ms/frame  (11 passes)  thermal=nominal
+run   9/84 stateless E= 101 d=  20 dots=   2001 size=0.060 res=0.50 bloom=1  gpu p50 0.150 p95 0.172 ms  cpu 0.035  sim 0.000  wall 0.365 ms/frame  (10 passes)  thermal=nominal
+run  10/84 stateless E= 101 d=  20 dots=   2001 size=0.060 res=0.50 bloom=0  gpu p50 0.105 p95 0.106 ms  cpu 0.014  sim 0.000  wall 0.291 ms/frame  (12 passes)  thermal=nominal
+run  11/84 stateless E= 101 d=  20 dots=   2001 size=0.060 res=1.00 bloom=1  gpu p50 0.264 p95 0.273 ms  cpu 0.035  sim 0.000  wall 0.468 ms/frame  (8 passes)  thermal=nominal
+run  12/84 stateless E= 101 d=  20 dots=   2001 size=0.060 res=1.00 bloom=0  gpu p50 0.145 p95 0.149 ms  cpu 0.014  sim 0.000  wall 0.332 ms/frame  (11 passes)  thermal=nominal
+run  13/84 stateless E= 101 d=  50 dots=   5001 size=0.020 res=0.50 bloom=1  gpu p50 0.157 p95 0.159 ms  cpu 0.035  sim 0.000  wall 0.364 ms/frame  (10 passes)  thermal=nominal
+run  14/84 stateless E= 101 d=  50 dots=   5001 size=0.020 res=0.50 bloom=0  gpu p50 0.114 p95 0.115 ms  cpu 0.014  sim 0.000  wall 0.296 ms/frame  (12 passes)  thermal=nominal
+run  15/84 stateless E= 101 d=  50 dots=   5001 size=0.020 res=1.00 bloom=1  gpu p50 0.268 p95 0.274 ms  cpu 0.034  sim 0.000  wall 0.482 ms/frame  (7 passes)  thermal=nominal
+run  16/84 stateless E= 101 d=  50 dots=   5001 size=0.020 res=1.00 bloom=0  gpu p50 0.152 p95 0.157 ms  cpu 0.014  sim 0.000  wall 0.338 ms/frame  (10 passes)  thermal=nominal
+run  17/84 stateless E= 101 d=  50 dots=   5001 size=0.034 res=0.50 bloom=1  gpu p50 0.162 p95 0.188 ms  cpu 0.034  sim 0.000  wall 0.368 ms/frame  (10 passes)  thermal=nominal
+run  18/84 stateless E= 101 d=  50 dots=   5001 size=0.034 res=0.50 bloom=0  gpu p50 0.116 p95 0.117 ms  cpu 0.014  sim 0.000  wall 0.301 ms/frame  (12 passes)  thermal=nominal
+run  19/84 stateless E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=1  gpu p50 0.282 p95 0.428 ms  cpu 0.035  sim 0.000  wall 0.529 ms/frame  (7 passes)  thermal=nominal
+run  20/84 stateless E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=0  gpu p50 0.152 p95 0.156 ms  cpu 0.014  sim 0.000  wall 0.339 ms/frame  (10 passes)  thermal=nominal
+run  21/84 stateless E= 101 d=  50 dots=   5001 size=0.060 res=0.50 bloom=1  gpu p50 0.716 p95 0.723 ms  cpu 0.246  sim 0.003  wall 1.282 ms/frame  (3 passes)  thermal=nominal
+run  22/84 stateless E= 101 d=  50 dots=   5001 size=0.060 res=0.50 bloom=0  gpu p50 0.120 p95 0.121 ms  cpu 0.014  sim 0.000  wall 0.304 ms/frame  (11 passes)  thermal=nominal
+run  23/84 stateless E= 101 d=  50 dots=   5001 size=0.060 res=1.00 bloom=1  gpu p50 0.304 p95 0.306 ms  cpu 0.035  sim 0.000  wall 0.506 ms/frame  (7 passes)  thermal=nominal
+run  24/84 stateless E= 101 d=  50 dots=   5001 size=0.060 res=1.00 bloom=0  gpu p50 0.160 p95 0.163 ms  cpu 0.014  sim 0.000  wall 0.347 ms/frame  (10 passes)  thermal=nominal
+run  25/84 stateless E= 101 d= 100 dots=  10001 size=0.020 res=0.50 bloom=1  gpu p50 0.183 p95 0.184 ms  cpu 0.035  sim 0.000  wall 0.391 ms/frame  (9 passes)  thermal=nominal
+run  26/84 stateless E= 101 d= 100 dots=  10001 size=0.020 res=0.50 bloom=0  gpu p50 0.136 p95 0.136 ms  cpu 0.014  sim 0.000  wall 0.322 ms/frame  (11 passes)  thermal=nominal
+run  27/84 stateless E= 101 d= 100 dots=  10001 size=0.020 res=1.00 bloom=1  gpu p50 0.301 p95 0.307 ms  cpu 0.035  sim 0.000  wall 0.500 ms/frame  (7 passes)  thermal=nominal
+run  28/84 stateless E= 101 d= 100 dots=  10001 size=0.020 res=1.00 bloom=0  gpu p50 0.165 p95 0.168 ms  cpu 0.014  sim 0.000  wall 0.358 ms/frame  (10 passes)  thermal=nominal
+run  29/84 stateless E= 101 d= 100 dots=  10001 size=0.034 res=0.50 bloom=1  gpu p50 0.190 p95 0.211 ms  cpu 0.035  sim 0.000  wall 0.402 ms/frame  (9 passes)  thermal=nominal
+run  30/84 stateless E= 101 d= 100 dots=  10001 size=0.034 res=0.50 bloom=0  gpu p50 0.139 p95 0.141 ms  cpu 0.014  sim 0.000  wall 0.325 ms/frame  (11 passes)  thermal=nominal
+run  31/84 stateless E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 0.322 p95 0.324 ms  cpu 0.035  sim 0.000  wall 0.526 ms/frame  (7 passes)  thermal=nominal
+run  32/84 stateless E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=0  gpu p50 0.178 p95 0.180 ms  cpu 0.014  sim 0.000  wall 0.365 ms/frame  (10 passes)  thermal=nominal
+run  33/84 stateless E= 101 d= 100 dots=  10001 size=0.060 res=0.50 bloom=1  gpu p50 0.199 p95 0.201 ms  cpu 0.035  sim 0.000  wall 0.407 ms/frame  (9 passes)  thermal=nominal
+run  34/84 stateless E= 101 d= 100 dots=  10001 size=0.060 res=0.50 bloom=0  gpu p50 0.145 p95 0.148 ms  cpu 0.014  sim 0.000  wall 0.333 ms/frame  (11 passes)  thermal=nominal
+run  35/84 stateless E= 101 d= 100 dots=  10001 size=0.060 res=1.00 bloom=1  gpu p50 0.372 p95 0.375 ms  cpu 0.040  sim 0.000  wall 0.586 ms/frame  (6 passes)  thermal=nominal
+run  36/84 stateless E= 101 d= 100 dots=  10001 size=0.060 res=1.00 bloom=0  gpu p50 0.210 p95 0.212 ms  cpu 0.018  sim 0.000  wall 0.391 ms/frame  (9 passes)  thermal=nominal
+run  37/84 stateless E= 101 d= 200 dots=  20001 size=0.020 res=0.50 bloom=1  gpu p50 0.235 p95 0.237 ms  cpu 0.040  sim 0.000  wall 0.450 ms/frame  (8 passes)  thermal=nominal
+run  38/84 stateless E= 101 d= 200 dots=  20001 size=0.020 res=0.50 bloom=0  gpu p50 0.183 p95 0.186 ms  cpu 0.014  sim 0.000  wall 0.364 ms/frame  (10 passes)  thermal=nominal
+run  39/84 stateless E= 101 d= 200 dots=  20001 size=0.020 res=1.00 bloom=1  gpu p50 0.370 p95 0.372 ms  cpu 0.040  sim 0.000  wall 0.580 ms/frame  (6 passes)  thermal=nominal
+run  40/84 stateless E= 101 d= 200 dots=  20001 size=0.020 res=1.00 bloom=0  gpu p50 0.226 p95 0.920 ms  cpu 0.014  sim 0.000  wall 0.491 ms/frame  (7 passes)  thermal=nominal
+run  41/84 stateless E= 101 d= 200 dots=  20001 size=0.034 res=0.50 bloom=1  gpu p50 0.242 p95 0.245 ms  cpu 0.040  sim 0.000  wall 0.456 ms/frame  (8 passes)  thermal=nominal
+run  42/84 stateless E= 101 d= 200 dots=  20001 size=0.034 res=0.50 bloom=0  gpu p50 0.190 p95 0.193 ms  cpu 0.014  sim 0.000  wall 0.374 ms/frame  (9 passes)  thermal=nominal
+run  43/84 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.410 p95 0.413 ms  cpu 0.040  sim 0.000  wall 0.646 ms/frame  (6 passes)  thermal=nominal
+run  44/84 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 0.251 p95 0.253 ms  cpu 0.018  sim 0.000  wall 0.435 ms/frame  (8 passes)  thermal=nominal
+run  45/84 stateless E= 101 d= 200 dots=  20001 size=0.060 res=0.50 bloom=1  gpu p50 0.255 p95 0.259 ms  cpu 0.040  sim 0.000  wall 0.471 ms/frame  (8 passes)  thermal=nominal
+run  46/84 stateless E= 101 d= 200 dots=  20001 size=0.060 res=0.50 bloom=0  gpu p50 0.202 p95 0.206 ms  cpu 0.018  sim 0.000  wall 0.384 ms/frame  (9 passes)  thermal=nominal
+run  47/84 stateless E= 101 d= 200 dots=  20001 size=0.060 res=1.00 bloom=1  gpu p50 0.475 p95 0.478 ms  cpu 0.067  sim 0.001  wall 0.759 ms/frame  (5 passes)  thermal=nominal
+run  48/84 stateless E= 101 d= 200 dots=  20001 size=0.060 res=1.00 bloom=0  gpu p50 0.304 p95 0.306 ms  cpu 0.018  sim 0.000  wall 0.493 ms/frame  (7 passes)  thermal=nominal
+run  49/84 stateless E= 101 d= 400 dots=  40001 size=0.020 res=0.50 bloom=1  gpu p50 0.343 p95 0.346 ms  cpu 0.040  sim 0.000  wall 0.559 ms/frame  (6 passes)  thermal=nominal
+run  50/84 stateless E= 101 d= 400 dots=  40001 size=0.020 res=0.50 bloom=0  gpu p50 0.290 p95 0.294 ms  cpu 0.018  sim 0.000  wall 0.478 ms/frame  (7 passes)  thermal=nominal
+run  51/84 stateless E= 101 d= 400 dots=  40001 size=0.020 res=1.00 bloom=1  gpu p50 0.535 p95 0.541 ms  cpu 0.067  sim 0.001  wall 0.811 ms/frame  (5 passes)  thermal=nominal
+run  52/84 stateless E= 101 d= 400 dots=  40001 size=0.020 res=1.00 bloom=0  gpu p50 0.385 p95 0.390 ms  cpu 0.018  sim 0.000  wall 0.592 ms/frame  (6 passes)  thermal=nominal
+run  53/84 stateless E= 101 d= 400 dots=  40001 size=0.034 res=0.50 bloom=1  gpu p50 0.356 p95 0.359 ms  cpu 0.040  sim 0.000  wall 0.567 ms/frame  (6 passes)  thermal=nominal
+run  54/84 stateless E= 101 d= 400 dots=  40001 size=0.034 res=0.50 bloom=0  gpu p50 0.300 p95 0.304 ms  cpu 0.018  sim 0.000  wall 0.493 ms/frame  (7 passes)  thermal=nominal
+run  55/84 stateless E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.581 p95 0.586 ms  cpu 0.067  sim 0.001  wall 0.857 ms/frame  (4 passes)  thermal=nominal
+run  56/84 stateless E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=0  gpu p50 0.423 p95 0.429 ms  cpu 0.047  sim 0.001  wall 0.672 ms/frame  (5 passes)  thermal=nominal
+run  57/84 stateless E= 101 d= 400 dots=  40001 size=0.060 res=0.50 bloom=1  gpu p50 0.382 p95 0.386 ms  cpu 0.040  sim 0.000  wall 0.600 ms/frame  (6 passes)  thermal=nominal
+run  58/84 stateless E= 101 d= 400 dots=  40001 size=0.060 res=0.50 bloom=0  gpu p50 0.326 p95 0.331 ms  cpu 0.018  sim 0.000  wall 0.514 ms/frame  (7 passes)  thermal=nominal
+run  59/84 stateless E= 101 d= 400 dots=  40001 size=0.060 res=1.00 bloom=1  gpu p50 0.684 p95 0.703 ms  cpu 0.068  sim 0.001  wall 0.970 ms/frame  (4 passes)  thermal=nominal
+run  60/84 stateless E= 101 d= 400 dots=  40001 size=0.060 res=1.00 bloom=0  gpu p50 0.511 p95 0.527 ms  cpu 0.048  sim 0.001  wall 0.768 ms/frame  (5 passes)  thermal=nominal
+run  61/84 stateless E= 101 d= 800 dots=  80001 size=0.020 res=0.50 bloom=1  gpu p50 0.566 p95 0.572 ms  cpu 0.067  sim 0.001  wall 0.840 ms/frame  (4 passes)  thermal=nominal
+run  62/84 stateless E= 101 d= 800 dots=  80001 size=0.020 res=0.50 bloom=0  gpu p50 0.513 p95 0.519 ms  cpu 0.048  sim 0.001  wall 0.759 ms/frame  (5 passes)  thermal=nominal
+run  63/84 stateless E= 101 d= 800 dots=  80001 size=0.020 res=1.00 bloom=1  gpu p50 0.838 p95 0.844 ms  cpu 0.069  sim 0.001  wall 1.119 ms/frame  (3 passes)  thermal=nominal
+run  64/84 stateless E= 101 d= 800 dots=  80001 size=0.020 res=1.00 bloom=0  gpu p50 0.670 p95 0.676 ms  cpu 0.048  sim 0.001  wall 0.923 ms/frame  (4 passes)  thermal=nominal
+run  65/84 stateless E= 101 d= 800 dots=  80001 size=0.034 res=0.50 bloom=1  gpu p50 0.589 p95 0.597 ms  cpu 0.067  sim 0.001  wall 0.861 ms/frame  (4 passes)  thermal=nominal
+run  66/84 stateless E= 101 d= 800 dots=  80001 size=0.034 res=0.50 bloom=0  gpu p50 0.533 p95 0.539 ms  cpu 0.047  sim 0.001  wall 0.779 ms/frame  (5 passes)  thermal=nominal
+run  67/84 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.902 p95 0.908 ms  cpu 0.069  sim 0.001  wall 1.184 ms/frame  (3 passes)  thermal=nominal
+run  68/84 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=0  gpu p50 0.734 p95 0.740 ms  cpu 0.047  sim 0.001  wall 0.987 ms/frame  (4 passes)  thermal=nominal
+run  69/84 stateless E= 101 d= 800 dots=  80001 size=0.060 res=0.50 bloom=1  gpu p50 0.644 p95 0.651 ms  cpu 0.067  sim 0.001  wall 0.918 ms/frame  (4 passes)  thermal=nominal
+run  70/84 stateless E= 101 d= 800 dots=  80001 size=0.060 res=0.50 bloom=0  gpu p50 0.588 p95 0.595 ms  cpu 0.048  sim 0.001  wall 0.832 ms/frame  (5 passes)  thermal=nominal
+run  71/84 stateless E= 101 d= 800 dots=  80001 size=0.060 res=1.00 bloom=1  gpu p50 1.118 p95 1.129 ms  cpu 0.070  sim 0.001  wall 1.393 ms/frame  (3 passes)  thermal=nominal
+run  72/84 stateless E= 101 d= 800 dots=  80001 size=0.060 res=1.00 bloom=0  gpu p50 0.946 p95 0.956 ms  cpu 0.048  sim 0.001  wall 1.200 ms/frame  (3 passes)  thermal=nominal
+run  73/84 stateless E= 101 d=1024 dots= 102401 size=0.020 res=0.50 bloom=1  gpu p50 0.686 p95 0.693 ms  cpu 0.068  sim 0.001  wall 0.961 ms/frame  (4 passes)  thermal=nominal
+run  74/84 stateless E= 101 d=1024 dots= 102401 size=0.020 res=0.50 bloom=0  gpu p50 0.634 p95 0.641 ms  cpu 0.048  sim 0.001  wall 0.875 ms/frame  (4 passes)  thermal=nominal
+run  75/84 stateless E= 101 d=1024 dots= 102401 size=0.020 res=1.00 bloom=1  gpu p50 0.977 p95 1.045 ms  cpu 0.069  sim 0.001  wall 1.263 ms/frame  (3 passes)  thermal=nominal
+run  76/84 stateless E= 101 d=1024 dots= 102401 size=0.020 res=1.00 bloom=0  gpu p50 0.807 p95 0.814 ms  cpu 0.047  sim 0.001  wall 1.057 ms/frame  (4 passes)  thermal=nominal
+run  77/84 stateless E= 101 d=1024 dots= 102401 size=0.034 res=0.50 bloom=1  gpu p50 0.716 p95 0.784 ms  cpu 0.067  sim 0.001  wall 0.998 ms/frame  (4 passes)  thermal=nominal
+run  78/84 stateless E= 101 d=1024 dots= 102401 size=0.034 res=0.50 bloom=0  gpu p50 0.661 p95 0.667 ms  cpu 0.047  sim 0.001  wall 0.905 ms/frame  (4 passes)  thermal=nominal
+run  79/84 stateless E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.060 p95 1.075 ms  cpu 0.070  sim 0.001  wall 1.333 ms/frame  (3 passes)  thermal=nominal
+run  80/84 stateless E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=0  gpu p50 0.889 p95 0.898 ms  cpu 0.048  sim 0.001  wall 1.143 ms/frame  (3 passes)  thermal=nominal
+run  81/84 stateless E= 101 d=1024 dots= 102401 size=0.060 res=0.50 bloom=1  gpu p50 0.785 p95 0.793 ms  cpu 0.067  sim 0.001  wall 1.057 ms/frame  (4 passes)  thermal=nominal
+run  82/84 stateless E= 101 d=1024 dots= 102401 size=0.060 res=0.50 bloom=0  gpu p50 0.729 p95 0.738 ms  cpu 0.048  sim 0.001  wall 0.975 ms/frame  (4 passes)  thermal=nominal
+run  83/84 stateless E= 101 d=1024 dots= 102401 size=0.060 res=1.00 bloom=1  gpu p50 1.356 p95 1.363 ms  cpu 0.070  sim 0.001  wall 1.626 ms/frame  (3 passes)  thermal=nominal
+run  84/84 stateless E= 101 d=1024 dots= 102401 size=0.060 res=1.00 bloom=0  gpu p50 1.183 p95 1.191 ms  cpu 0.048  sim 0.001  wall 1.434 ms/frame  (3 passes)  thermal=nominal
+summary: results/bench/20261031T174248Z-m5-e1-flow/summary.csv
+[2026-10-31T17:45:03.384694+00:00] repeat 1: loadavg { 2.00 1.86 2.18 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261031T174248Z-m5-e1-flow --entities 100 --shape ring --tier 0 --dot-size 0.02,0.034,0.06 --res 0.5,1 --bloom 1,0 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --label m5-e1-flow_r1
+bench m5-e1-flow_r1: 84 runs, method stateless, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/84 stateless E= 101 d=  20 dots=   2001 size=0.020 res=0.50 bloom=1  gpu p50 0.147 p95 0.641 ms  cpu 0.042  sim 0.001  wall 0.558 ms/frame  (6 passes)  thermal=nominal
+run   2/84 stateless E= 101 d=  20 dots=   2001 size=0.020 res=0.50 bloom=0  gpu p50 0.105 p95 0.106 ms  cpu 0.018  sim 0.000  wall 0.290 ms/frame  (12 passes)  thermal=nominal
+run   3/84 stateless E= 101 d=  20 dots=   2001 size=0.020 res=1.00 bloom=1  gpu p50 0.260 p95 0.266 ms  cpu 0.040  sim 0.000  wall 0.478 ms/frame  (7 passes)  thermal=nominal
+run   4/84 stateless E= 101 d=  20 dots=   2001 size=0.020 res=1.00 bloom=0  gpu p50 0.147 p95 0.151 ms  cpu 0.018  sim 0.000  wall 0.335 ms/frame  (10 passes)  thermal=nominal
+run   5/84 stateless E= 101 d=  20 dots=   2001 size=0.034 res=0.50 bloom=1  gpu p50 0.642 p95 0.654 ms  cpu 0.085  sim 0.001  wall 0.858 ms/frame  (4 passes)  thermal=nominal
+run   6/84 stateless E= 101 d=  20 dots=   2001 size=0.034 res=0.50 bloom=0  gpu p50 0.105 p95 0.106 ms  cpu 0.018  sim 0.000  wall 0.291 ms/frame  (12 passes)  thermal=nominal
+run   7/84 stateless E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 0.261 p95 0.267 ms  cpu 0.040  sim 0.000  wall 0.480 ms/frame  (7 passes)  thermal=nominal
+run   8/84 stateless E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 0.147 p95 0.152 ms  cpu 0.018  sim 0.000  wall 0.337 ms/frame  (10 passes)  thermal=nominal
+run   9/84 stateless E= 101 d=  20 dots=   2001 size=0.060 res=0.50 bloom=1  gpu p50 0.150 p95 0.151 ms  cpu 0.040  sim 0.000  wall 0.382 ms/frame  (9 passes)  thermal=nominal
+run  10/84 stateless E= 101 d=  20 dots=   2001 size=0.060 res=0.50 bloom=0  gpu p50 0.106 p95 0.107 ms  cpu 0.018  sim 0.000  wall 0.290 ms/frame  (12 passes)  thermal=nominal
+run  11/84 stateless E= 101 d=  20 dots=   2001 size=0.060 res=1.00 bloom=1  gpu p50 0.270 p95 0.278 ms  cpu 0.040  sim 0.000  wall 0.486 ms/frame  (7 passes)  thermal=nominal
+run  12/84 stateless E= 101 d=  20 dots=   2001 size=0.060 res=1.00 bloom=0  gpu p50 0.148 p95 0.153 ms  cpu 0.018  sim 0.000  wall 0.335 ms/frame  (10 passes)  thermal=nominal
+run  13/84 stateless E= 101 d=  50 dots=   5001 size=0.020 res=0.50 bloom=1  gpu p50 0.158 p95 0.182 ms  cpu 0.040  sim 0.000  wall 0.381 ms/frame  (9 passes)  thermal=nominal
+run  14/84 stateless E= 101 d=  50 dots=   5001 size=0.020 res=0.50 bloom=0  gpu p50 0.114 p95 0.115 ms  cpu 0.018  sim 0.000  wall 0.301 ms/frame  (12 passes)  thermal=nominal
+run  15/84 stateless E= 101 d=  50 dots=   5001 size=0.020 res=1.00 bloom=1  gpu p50 0.273 p95 0.279 ms  cpu 0.040  sim 0.000  wall 0.491 ms/frame  (7 passes)  thermal=nominal
+run  16/84 stateless E= 101 d=  50 dots=   5001 size=0.020 res=1.00 bloom=0  gpu p50 0.155 p95 0.161 ms  cpu 0.018  sim 0.000  wall 0.341 ms/frame  (10 passes)  thermal=nominal
+run  17/84 stateless E= 101 d=  50 dots=   5001 size=0.034 res=0.50 bloom=1  gpu p50 0.163 p95 0.163 ms  cpu 0.040  sim 0.000  wall 0.385 ms/frame  (9 passes)  thermal=nominal
+run  18/84 stateless E= 101 d=  50 dots=   5001 size=0.034 res=0.50 bloom=0  gpu p50 0.117 p95 0.118 ms  cpu 0.018  sim 0.000  wall 0.304 ms/frame  (11 passes)  thermal=nominal
+run  19/84 stateless E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=1  gpu p50 0.284 p95 0.293 ms  cpu 0.040  sim 0.000  wall 0.495 ms/frame  (7 passes)  thermal=nominal
+run  20/84 stateless E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=0  gpu p50 0.156 p95 0.160 ms  cpu 0.018  sim 0.000  wall 0.343 ms/frame  (10 passes)  thermal=nominal
+run  21/84 stateless E= 101 d=  50 dots=   5001 size=0.060 res=0.50 bloom=1  gpu p50 0.171 p95 0.172 ms  cpu 0.040  sim 0.000  wall 0.390 ms/frame  (9 passes)  thermal=nominal
+run  22/84 stateless E= 101 d=  50 dots=   5001 size=0.060 res=0.50 bloom=0  gpu p50 0.120 p95 0.123 ms  cpu 0.018  sim 0.000  wall 0.305 ms/frame  (11 passes)  thermal=nominal
+run  23/84 stateless E= 101 d=  50 dots=   5001 size=0.060 res=1.00 bloom=1  gpu p50 0.309 p95 0.316 ms  cpu 0.040  sim 0.000  wall 0.521 ms/frame  (7 passes)  thermal=nominal
+run  24/84 stateless E= 101 d=  50 dots=   5001 size=0.060 res=1.00 bloom=0  gpu p50 0.165 p95 0.167 ms  cpu 0.018  sim 0.000  wall 0.350 ms/frame  (10 passes)  thermal=nominal
+run  25/84 stateless E= 101 d= 100 dots=  10001 size=0.020 res=0.50 bloom=1  gpu p50 0.183 p95 0.212 ms  cpu 0.040  sim 0.000  wall 0.403 ms/frame  (9 passes)  thermal=nominal
+run  26/84 stateless E= 101 d= 100 dots=  10001 size=0.020 res=0.50 bloom=0  gpu p50 0.136 p95 0.138 ms  cpu 0.018  sim 0.000  wall 0.322 ms/frame  (11 passes)  thermal=nominal
+run  27/84 stateless E= 101 d= 100 dots=  10001 size=0.020 res=1.00 bloom=1  gpu p50 0.303 p95 0.309 ms  cpu 0.040  sim 0.000  wall 0.513 ms/frame  (7 passes)  thermal=nominal
+run  28/84 stateless E= 101 d= 100 dots=  10001 size=0.020 res=1.00 bloom=0  gpu p50 0.169 p95 0.173 ms  cpu 0.018  sim 0.000  wall 0.357 ms/frame  (10 passes)  thermal=nominal
+run  29/84 stateless E= 101 d= 100 dots=  10001 size=0.034 res=0.50 bloom=1  gpu p50 0.190 p95 0.191 ms  cpu 0.040  sim 0.000  wall 0.409 ms/frame  (9 passes)  thermal=nominal
+run  30/84 stateless E= 101 d= 100 dots=  10001 size=0.034 res=0.50 bloom=0  gpu p50 0.140 p95 0.144 ms  cpu 0.018  sim 0.000  wall 0.326 ms/frame  (11 passes)  thermal=nominal
+run  31/84 stateless E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 0.325 p95 0.337 ms  cpu 0.040  sim 0.000  wall 0.543 ms/frame  (7 passes)  thermal=nominal
+run  32/84 stateless E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=0  gpu p50 0.181 p95 0.184 ms  cpu 0.018  sim 0.000  wall 0.366 ms/frame  (10 passes)  thermal=nominal
+run  33/84 stateless E= 101 d= 100 dots=  10001 size=0.060 res=0.50 bloom=1  gpu p50 0.200 p95 0.201 ms  cpu 0.040  sim 0.000  wall 0.416 ms/frame  (9 passes)  thermal=nominal
+run  34/84 stateless E= 101 d= 100 dots=  10001 size=0.060 res=0.50 bloom=0  gpu p50 0.146 p95 0.150 ms  cpu 0.018  sim 0.000  wall 0.332 ms/frame  (11 passes)  thermal=nominal
+run  35/84 stateless E= 101 d= 100 dots=  10001 size=0.060 res=1.00 bloom=1  gpu p50 0.379 p95 0.384 ms  cpu 0.040  sim 0.000  wall 0.592 ms/frame  (6 passes)  thermal=nominal
+run  36/84 stateless E= 101 d= 100 dots=  10001 size=0.060 res=1.00 bloom=0  gpu p50 0.211 p95 0.215 ms  cpu 0.018  sim 0.000  wall 0.393 ms/frame  (9 passes)  thermal=nominal
+run  37/84 stateless E= 101 d= 200 dots=  20001 size=0.020 res=0.50 bloom=1  gpu p50 0.235 p95 0.239 ms  cpu 0.040  sim 0.000  wall 0.451 ms/frame  (8 passes)  thermal=nominal
+run  38/84 stateless E= 101 d= 200 dots=  20001 size=0.020 res=0.50 bloom=0  gpu p50 0.185 p95 0.189 ms  cpu 0.018  sim 0.000  wall 0.365 ms/frame  (10 passes)  thermal=nominal
+run  39/84 stateless E= 101 d= 200 dots=  20001 size=0.020 res=1.00 bloom=1  gpu p50 0.373 p95 0.387 ms  cpu 0.040  sim 0.000  wall 0.588 ms/frame  (6 passes)  thermal=nominal
+run  40/84 stateless E= 101 d= 200 dots=  20001 size=0.020 res=1.00 bloom=0  gpu p50 0.228 p95 0.231 ms  cpu 0.018  sim 0.000  wall 0.414 ms/frame  (9 passes)  thermal=nominal
+run  41/84 stateless E= 101 d= 200 dots=  20001 size=0.034 res=0.50 bloom=1  gpu p50 0.242 p95 0.245 ms  cpu 0.040  sim 0.000  wall 0.456 ms/frame  (8 passes)  thermal=nominal
+run  42/84 stateless E= 101 d= 200 dots=  20001 size=0.034 res=0.50 bloom=0  gpu p50 0.191 p95 0.196 ms  cpu 0.018  sim 0.000  wall 0.374 ms/frame  (9 passes)  thermal=nominal
+run  43/84 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.418 p95 0.424 ms  cpu 0.040  sim 0.000  wall 0.669 ms/frame  (5 passes)  thermal=nominal
+run  44/84 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 0.251 p95 0.260 ms  cpu 0.018  sim 0.000  wall 0.435 ms/frame  (8 passes)  thermal=nominal
+run  45/84 stateless E= 101 d= 200 dots=  20001 size=0.060 res=0.50 bloom=1  gpu p50 0.255 p95 0.263 ms  cpu 0.040  sim 0.000  wall 0.467 ms/frame  (8 passes)  thermal=nominal
+run  46/84 stateless E= 101 d= 200 dots=  20001 size=0.060 res=0.50 bloom=0  gpu p50 0.204 p95 0.209 ms  cpu 0.018  sim 0.000  wall 0.388 ms/frame  (9 passes)  thermal=nominal
+run  47/84 stateless E= 101 d= 200 dots=  20001 size=0.060 res=1.00 bloom=1  gpu p50 0.489 p95 0.494 ms  cpu 0.067  sim 0.001  wall 0.773 ms/frame  (5 passes)  thermal=nominal
+run  48/84 stateless E= 101 d= 200 dots=  20001 size=0.060 res=1.00 bloom=0  gpu p50 0.315 p95 0.318 ms  cpu 0.018  sim 0.000  wall 0.521 ms/frame  (7 passes)  thermal=nominal
+run  49/84 stateless E= 101 d= 400 dots=  40001 size=0.020 res=0.50 bloom=1  gpu p50 0.343 p95 0.346 ms  cpu 0.040  sim 0.000  wall 0.560 ms/frame  (6 passes)  thermal=nominal
+run  50/84 stateless E= 101 d= 400 dots=  40001 size=0.020 res=0.50 bloom=0  gpu p50 0.291 p95 0.296 ms  cpu 0.018  sim 0.000  wall 0.481 ms/frame  (7 passes)  thermal=nominal
+run  51/84 stateless E= 101 d= 400 dots=  40001 size=0.020 res=1.00 bloom=1  gpu p50 0.539 p95 0.552 ms  cpu 0.067  sim 0.001  wall 0.821 ms/frame  (5 passes)  thermal=nominal
+run  52/84 stateless E= 101 d= 400 dots=  40001 size=0.020 res=1.00 bloom=0  gpu p50 0.386 p95 0.390 ms  cpu 0.018  sim 0.000  wall 0.594 ms/frame  (6 passes)  thermal=nominal
+run  53/84 stateless E= 101 d= 400 dots=  40001 size=0.034 res=0.50 bloom=1  gpu p50 0.355 p95 0.359 ms  cpu 0.040  sim 0.000  wall 0.569 ms/frame  (6 passes)  thermal=nominal
+run  54/84 stateless E= 101 d= 400 dots=  40001 size=0.034 res=0.50 bloom=0  gpu p50 0.302 p95 0.307 ms  cpu 0.018  sim 0.000  wall 0.494 ms/frame  (7 passes)  thermal=nominal
+run  55/84 stateless E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.595 p95 0.602 ms  cpu 0.067  sim 0.001  wall 0.874 ms/frame  (4 passes)  thermal=nominal
+run  56/84 stateless E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=0  gpu p50 0.422 p95 0.434 ms  cpu 0.047  sim 0.001  wall 0.677 ms/frame  (5 passes)  thermal=nominal
+run  57/84 stateless E= 101 d= 400 dots=  40001 size=0.060 res=0.50 bloom=1  gpu p50 0.385 p95 0.401 ms  cpu 0.040  sim 0.000  wall 0.611 ms/frame  (6 passes)  thermal=nominal
+run  58/84 stateless E= 101 d= 400 dots=  40001 size=0.060 res=0.50 bloom=0  gpu p50 0.331 p95 0.342 ms  cpu 0.018  sim 0.000  wall 0.520 ms/frame  (7 passes)  thermal=nominal
+run  59/84 stateless E= 101 d= 400 dots=  40001 size=0.060 res=1.00 bloom=1  gpu p50 0.706 p95 0.711 ms  cpu 0.067  sim 0.001  wall 0.988 ms/frame  (4 passes)  thermal=nominal
+run  60/84 stateless E= 101 d= 400 dots=  40001 size=0.060 res=1.00 bloom=0  gpu p50 0.531 p95 0.538 ms  cpu 0.047  sim 0.001  wall 0.790 ms/frame  (5 passes)  thermal=nominal
+run  61/84 stateless E= 101 d= 800 dots=  80001 size=0.020 res=0.50 bloom=1  gpu p50 0.567 p95 0.573 ms  cpu 0.067  sim 0.001  wall 0.840 ms/frame  (4 passes)  thermal=nominal
+run  62/84 stateless E= 101 d= 800 dots=  80001 size=0.020 res=0.50 bloom=0  gpu p50 0.513 p95 0.520 ms  cpu 0.047  sim 0.001  wall 0.760 ms/frame  (5 passes)  thermal=nominal
+run  63/84 stateless E= 101 d= 800 dots=  80001 size=0.020 res=1.00 bloom=1  gpu p50 0.849 p95 0.864 ms  cpu 0.069  sim 0.001  wall 1.132 ms/frame  (3 passes)  thermal=nominal
+run  64/84 stateless E= 101 d= 800 dots=  80001 size=0.020 res=1.00 bloom=0  gpu p50 0.668 p95 0.674 ms  cpu 0.047  sim 0.001  wall 0.924 ms/frame  (4 passes)  thermal=nominal
+run  65/84 stateless E= 101 d= 800 dots=  80001 size=0.034 res=0.50 bloom=1  gpu p50 0.589 p95 0.594 ms  cpu 0.067  sim 0.001  wall 0.862 ms/frame  (4 passes)  thermal=nominal
+run  66/84 stateless E= 101 d= 800 dots=  80001 size=0.034 res=0.50 bloom=0  gpu p50 0.533 p95 0.540 ms  cpu 0.047  sim 0.001  wall 0.781 ms/frame  (5 passes)  thermal=nominal
+run  67/84 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.926 p95 0.936 ms  cpu 0.069  sim 0.001  wall 1.210 ms/frame  (3 passes)  thermal=nominal
+run  68/84 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=0  gpu p50 0.752 p95 0.759 ms  cpu 0.047  sim 0.001  wall 0.996 ms/frame  (4 passes)  thermal=nominal
+run  69/84 stateless E= 101 d= 800 dots=  80001 size=0.060 res=0.50 bloom=1  gpu p50 0.658 p95 0.671 ms  cpu 0.067  sim 0.001  wall 0.934 ms/frame  (4 passes)  thermal=nominal
+run  70/84 stateless E= 101 d= 800 dots=  80001 size=0.060 res=0.50 bloom=0  gpu p50 0.601 p95 0.614 ms  cpu 0.047  sim 0.001  wall 0.843 ms/frame  (4 passes)  thermal=nominal
+run  71/84 stateless E= 101 d= 800 dots=  80001 size=0.060 res=1.00 bloom=1  gpu p50 1.145 p95 1.167 ms  cpu 0.069  sim 0.001  wall 1.424 ms/frame  (3 passes)  thermal=nominal
+run  72/84 stateless E= 101 d= 800 dots=  80001 size=0.060 res=1.00 bloom=0  gpu p50 0.963 p95 0.986 ms  cpu 0.047  sim 0.001  wall 1.227 ms/frame  (3 passes)  thermal=nominal
+run  73/84 stateless E= 101 d=1024 dots= 102401 size=0.020 res=0.50 bloom=1  gpu p50 0.686 p95 0.692 ms  cpu 0.067  sim 0.001  wall 0.960 ms/frame  (4 passes)  thermal=nominal
+run  74/84 stateless E= 101 d=1024 dots= 102401 size=0.020 res=0.50 bloom=0  gpu p50 0.632 p95 0.639 ms  cpu 0.047  sim 0.001  wall 0.872 ms/frame  (4 passes)  thermal=nominal
+run  75/84 stateless E= 101 d=1024 dots= 102401 size=0.020 res=1.00 bloom=1  gpu p50 0.999 p95 1.009 ms  cpu 0.069  sim 0.001  wall 1.277 ms/frame  (3 passes)  thermal=nominal
+run  76/84 stateless E= 101 d=1024 dots= 102401 size=0.020 res=1.00 bloom=0  gpu p50 0.811 p95 0.830 ms  cpu 0.047  sim 0.001  wall 1.064 ms/frame  (4 passes)  thermal=nominal
+run  77/84 stateless E= 101 d=1024 dots= 102401 size=0.034 res=0.50 bloom=1  gpu p50 0.716 p95 0.737 ms  cpu 0.066  sim 0.001  wall 0.989 ms/frame  (4 passes)  thermal=nominal
+run  78/84 stateless E= 101 d=1024 dots= 102401 size=0.034 res=0.50 bloom=0  gpu p50 0.659 p95 0.668 ms  cpu 0.047  sim 0.001  wall 0.905 ms/frame  (4 passes)  thermal=nominal
+run  79/84 stateless E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.090 p95 1.099 ms  cpu 0.070  sim 0.001  wall 1.367 ms/frame  (3 passes)  thermal=nominal
+run  80/84 stateless E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=0  gpu p50 0.911 p95 0.921 ms  cpu 0.048  sim 0.001  wall 1.166 ms/frame  (3 passes)  thermal=nominal
+run  81/84 stateless E= 101 d=1024 dots= 102401 size=0.060 res=0.50 bloom=1  gpu p50 0.805 p95 0.815 ms  cpu 0.069  sim 0.001  wall 1.074 ms/frame  (4 passes)  thermal=nominal
+run  82/84 stateless E= 101 d=1024 dots= 102401 size=0.060 res=0.50 bloom=0  gpu p50 0.755 p95 0.764 ms  cpu 0.047  sim 0.001  wall 0.995 ms/frame  (4 passes)  thermal=nominal
+run  83/84 stateless E= 101 d=1024 dots= 102401 size=0.060 res=1.00 bloom=1  gpu p50 1.399 p95 1.415 ms  cpu 0.069  sim 0.001  wall 1.665 ms/frame  (3 passes)  thermal=nominal
+run  84/84 stateless E= 101 d=1024 dots= 102401 size=0.060 res=1.00 bloom=0  gpu p50 1.221 p95 1.234 ms  cpu 0.048  sim 0.001  wall 1.471 ms/frame  (3 passes)  thermal=nominal
+summary: results/bench/20261031T174248Z-m5-e1-flow/summary.csv
+[2026-10-31T17:47:17.492394+00:00] repeat 2: loadavg { 1.58 1.70 2.06 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261031T174248Z-m5-e1-flow --entities 100 --shape ring --tier 0 --dot-size 0.02,0.034,0.06 --res 0.5,1 --bloom 1,0 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --label m5-e1-flow_r2
+bench m5-e1-flow_r2: 84 runs, method stateless, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/84 stateless E= 101 d=  20 dots=   2001 size=0.020 res=0.50 bloom=1  gpu p50 0.150 p95 0.153 ms  cpu 0.041  sim 0.000  wall 0.356 ms/frame  (10 passes)  thermal=nominal
+run   2/84 stateless E= 101 d=  20 dots=   2001 size=0.020 res=0.50 bloom=0  gpu p50 0.108 p95 0.114 ms  cpu 0.019  sim 0.000  wall 0.302 ms/frame  (12 passes)  thermal=nominal
+run   3/84 stateless E= 101 d=  20 dots=   2001 size=0.020 res=1.00 bloom=1  gpu p50 0.260 p95 0.317 ms  cpu 0.040  sim 0.000  wall 0.479 ms/frame  (7 passes)  thermal=nominal
+run   4/84 stateless E= 101 d=  20 dots=   2001 size=0.020 res=1.00 bloom=0  gpu p50 0.147 p95 0.152 ms  cpu 0.018  sim 0.000  wall 0.336 ms/frame  (10 passes)  thermal=nominal
+run   5/84 stateless E= 101 d=  20 dots=   2001 size=0.034 res=0.50 bloom=1  gpu p50 0.147 p95 0.185 ms  cpu 0.040  sim 0.000  wall 0.374 ms/frame  (9 passes)  thermal=nominal
+run   6/84 stateless E= 101 d=  20 dots=   2001 size=0.034 res=0.50 bloom=0  gpu p50 0.106 p95 0.106 ms  cpu 0.018  sim 0.000  wall 0.299 ms/frame  (12 passes)  thermal=nominal
+run   7/84 stateless E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 0.261 p95 0.270 ms  cpu 0.040  sim 0.000  wall 0.474 ms/frame  (8 passes)  thermal=nominal
+run   8/84 stateless E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 0.148 p95 0.155 ms  cpu 0.018  sim 0.000  wall 0.342 ms/frame  (10 passes)  thermal=nominal
+run   9/84 stateless E= 101 d=  20 dots=   2001 size=0.060 res=0.50 bloom=1  gpu p50 0.150 p95 0.195 ms  cpu 0.040  sim 0.000  wall 0.381 ms/frame  (9 passes)  thermal=nominal
+run  10/84 stateless E= 101 d=  20 dots=   2001 size=0.060 res=0.50 bloom=0  gpu p50 0.106 p95 0.107 ms  cpu 0.018  sim 0.000  wall 0.290 ms/frame  (12 passes)  thermal=nominal
+run  11/84 stateless E= 101 d=  20 dots=   2001 size=0.060 res=1.00 bloom=1  gpu p50 0.271 p95 0.281 ms  cpu 0.040  sim 0.000  wall 0.484 ms/frame  (7 passes)  thermal=nominal
+run  12/84 stateless E= 101 d=  20 dots=   2001 size=0.060 res=1.00 bloom=0  gpu p50 0.149 p95 0.153 ms  cpu 0.018  sim 0.000  wall 0.334 ms/frame  (11 passes)  thermal=nominal
+run  13/84 stateless E= 101 d=  50 dots=   5001 size=0.020 res=0.50 bloom=1  gpu p50 0.158 p95 0.158 ms  cpu 0.040  sim 0.000  wall 0.349 ms/frame  (10 passes)  thermal=nominal
+run  14/84 stateless E= 101 d=  50 dots=   5001 size=0.020 res=0.50 bloom=0  gpu p50 0.115 p95 0.116 ms  cpu 0.018  sim 0.000  wall 0.327 ms/frame  (11 passes)  thermal=nominal
+run  15/84 stateless E= 101 d=  50 dots=   5001 size=0.020 res=1.00 bloom=1  gpu p50 0.273 p95 0.284 ms  cpu 0.040  sim 0.000  wall 0.489 ms/frame  (7 passes)  thermal=nominal
+run  16/84 stateless E= 101 d=  50 dots=   5001 size=0.020 res=1.00 bloom=0  gpu p50 0.156 p95 0.160 ms  cpu 0.018  sim 0.000  wall 0.341 ms/frame  (10 passes)  thermal=nominal
+run  17/84 stateless E= 101 d=  50 dots=   5001 size=0.034 res=0.50 bloom=1  gpu p50 0.163 p95 0.163 ms  cpu 0.040  sim 0.000  wall 0.378 ms/frame  (9 passes)  thermal=nominal
+run  18/84 stateless E= 101 d=  50 dots=   5001 size=0.034 res=0.50 bloom=0  gpu p50 0.117 p95 0.119 ms  cpu 0.018  sim 0.000  wall 0.304 ms/frame  (11 passes)  thermal=nominal
+run  19/84 stateless E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=1  gpu p50 0.284 p95 0.295 ms  cpu 0.040  sim 0.000  wall 0.496 ms/frame  (7 passes)  thermal=nominal
+run  20/84 stateless E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=0  gpu p50 0.156 p95 0.162 ms  cpu 0.018  sim 0.000  wall 0.345 ms/frame  (10 passes)  thermal=nominal
+run  21/84 stateless E= 101 d=  50 dots=   5001 size=0.060 res=0.50 bloom=1  gpu p50 0.171 p95 0.172 ms  cpu 0.040  sim 0.000  wall 0.385 ms/frame  (9 passes)  thermal=nominal
+run  22/84 stateless E= 101 d=  50 dots=   5001 size=0.060 res=0.50 bloom=0  gpu p50 0.121 p95 0.125 ms  cpu 0.018  sim 0.000  wall 0.305 ms/frame  (11 passes)  thermal=nominal
+run  23/84 stateless E= 101 d=  50 dots=   5001 size=0.060 res=1.00 bloom=1  gpu p50 0.312 p95 0.322 ms  cpu 0.040  sim 0.000  wall 0.515 ms/frame  (7 passes)  thermal=nominal
+run  24/84 stateless E= 101 d=  50 dots=   5001 size=0.060 res=1.00 bloom=0  gpu p50 0.166 p95 0.171 ms  cpu 0.019  sim 0.000  wall 0.379 ms/frame  (9 passes)  thermal=nominal
+run  25/84 stateless E= 101 d= 100 dots=  10001 size=0.020 res=0.50 bloom=1  gpu p50 0.189 p95 0.201 ms  cpu 0.041  sim 0.000  wall 0.388 ms/frame  (9 passes)  thermal=nominal
+run  26/84 stateless E= 101 d= 100 dots=  10001 size=0.020 res=0.50 bloom=0  gpu p50 0.137 p95 0.142 ms  cpu 0.019  sim 0.000  wall 0.348 ms/frame  (10 passes)  thermal=nominal
+run  27/84 stateless E= 101 d= 100 dots=  10001 size=0.020 res=1.00 bloom=1  gpu p50 0.311 p95 0.316 ms  cpu 0.041  sim 0.000  wall 0.517 ms/frame  (7 passes)  thermal=nominal
+run  28/84 stateless E= 101 d= 100 dots=  10001 size=0.020 res=1.00 bloom=0  gpu p50 0.171 p95 0.179 ms  cpu 0.019  sim 0.000  wall 0.387 ms/frame  (9 passes)  thermal=nominal
+run  29/84 stateless E= 101 d= 100 dots=  10001 size=0.034 res=0.50 bloom=1  gpu p50 0.196 p95 0.197 ms  cpu 0.041  sim 0.000  wall 0.386 ms/frame  (9 passes)  thermal=nominal
+run  30/84 stateless E= 101 d= 100 dots=  10001 size=0.034 res=0.50 bloom=0  gpu p50 0.142 p95 0.146 ms  cpu 0.018  sim 0.000  wall 0.328 ms/frame  (11 passes)  thermal=nominal
+run  31/84 stateless E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 0.329 p95 0.331 ms  cpu 0.040  sim 0.000  wall 0.543 ms/frame  (7 passes)  thermal=nominal
+run  32/84 stateless E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=0  gpu p50 0.182 p95 0.189 ms  cpu 0.018  sim 0.000  wall 0.372 ms/frame  (9 passes)  thermal=nominal
+run  33/84 stateless E= 101 d= 100 dots=  10001 size=0.060 res=0.50 bloom=1  gpu p50 0.203 p95 0.287 ms  cpu 0.040  sim 0.000  wall 0.422 ms/frame  (8 passes)  thermal=nominal
+run  34/84 stateless E= 101 d= 100 dots=  10001 size=0.060 res=0.50 bloom=0  gpu p50 0.150 p95 0.153 ms  cpu 0.018  sim 0.000  wall 0.357 ms/frame  (10 passes)  thermal=nominal
+run  35/84 stateless E= 101 d= 100 dots=  10001 size=0.060 res=1.00 bloom=1  gpu p50 0.420 p95 0.436 ms  cpu 0.041  sim 0.001  wall 0.659 ms/frame  (6 passes)  thermal=nominal
+run  36/84 stateless E= 101 d= 100 dots=  10001 size=0.060 res=1.00 bloom=0  gpu p50 0.226 p95 0.237 ms  cpu 0.019  sim 0.000  wall 0.447 ms/frame  (8 passes)  thermal=nominal
+run  37/84 stateless E= 101 d= 200 dots=  20001 size=0.020 res=0.50 bloom=1  gpu p50 0.256 p95 0.258 ms  cpu 0.041  sim 0.000  wall 0.455 ms/frame  (8 passes)  thermal=nominal
+run  38/84 stateless E= 101 d= 200 dots=  20001 size=0.020 res=0.50 bloom=0  gpu p50 0.201 p95 0.204 ms  cpu 0.019  sim 0.000  wall 0.412 ms/frame  (9 passes)  thermal=nominal
+run  39/84 stateless E= 101 d= 200 dots=  20001 size=0.020 res=1.00 bloom=1  gpu p50 0.424 p95 0.445 ms  cpu 0.047  sim 0.001  wall 0.677 ms/frame  (5 passes)  thermal=nominal
+run  40/84 stateless E= 101 d= 200 dots=  20001 size=0.020 res=1.00 bloom=0  gpu p50 0.246 p95 0.251 ms  cpu 0.019  sim 0.000  wall 0.454 ms/frame  (8 passes)  thermal=fair
+run  41/84 stateless E= 101 d= 200 dots=  20001 size=0.034 res=0.50 bloom=1  gpu p50 0.270 p95 0.281 ms  cpu 0.041  sim 0.000  wall 0.478 ms/frame  (7 passes)  thermal=fair
+run  42/84 stateless E= 101 d= 200 dots=  20001 size=0.034 res=0.50 bloom=0  gpu p50 0.208 p95 0.211 ms  cpu 0.019  sim 0.000  wall 0.428 ms/frame  (8 passes)  thermal=fair
+run  43/84 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.482 p95 0.514 ms  cpu 0.063  sim 0.001  wall 0.741 ms/frame  (5 passes)  thermal=fair
+run  44/84 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 0.274 p95 0.280 ms  cpu 0.018  sim 0.000  wall 0.497 ms/frame  (7 passes)  thermal=fair
+run  45/84 stateless E= 101 d= 200 dots=  20001 size=0.060 res=0.50 bloom=1  gpu p50 0.278 p95 0.288 ms  cpu 0.040  sim 0.000  wall 0.475 ms/frame  (8 passes)  thermal=fair
+run  46/84 stateless E= 101 d= 200 dots=  20001 size=0.060 res=0.50 bloom=0  gpu p50 0.220 p95 0.225 ms  cpu 0.018  sim 0.000  wall 0.444 ms/frame  (8 passes)  thermal=fair
+run  47/84 stateless E= 101 d= 200 dots=  20001 size=0.060 res=1.00 bloom=1  gpu p50 0.537 p95 0.568 ms  cpu 0.063  sim 0.001  wall 0.797 ms/frame  (5 passes)  thermal=fair
+run  48/84 stateless E= 101 d= 200 dots=  20001 size=0.060 res=1.00 bloom=0  gpu p50 0.336 p95 0.353 ms  cpu 0.018  sim 0.000  wall 0.565 ms/frame  (6 passes)  thermal=fair
+run  49/84 stateless E= 101 d= 400 dots=  40001 size=0.020 res=0.50 bloom=1  gpu p50 0.376 p95 0.385 ms  cpu 0.040  sim 0.000  wall 0.575 ms/frame  (6 passes)  thermal=fair
+run  50/84 stateless E= 101 d= 400 dots=  40001 size=0.020 res=0.50 bloom=0  gpu p50 0.310 p95 0.320 ms  cpu 0.018  sim 0.000  wall 0.522 ms/frame  (7 passes)  thermal=fair
+run  51/84 stateless E= 101 d= 400 dots=  40001 size=0.020 res=1.00 bloom=1  gpu p50 0.581 p95 0.597 ms  cpu 0.063  sim 0.001  wall 0.834 ms/frame  (4 passes)  thermal=fair
+run  52/84 stateless E= 101 d= 400 dots=  40001 size=0.020 res=1.00 bloom=0  gpu p50 0.412 p95 0.422 ms  cpu 0.042  sim 0.001  wall 0.661 ms/frame  (6 passes)  thermal=fair
+run  53/84 stateless E= 101 d= 400 dots=  40001 size=0.034 res=0.50 bloom=1  gpu p50 0.387 p95 0.395 ms  cpu 0.040  sim 0.000  wall 0.601 ms/frame  (6 passes)  thermal=fair
+run  54/84 stateless E= 101 d= 400 dots=  40001 size=0.034 res=0.50 bloom=0  gpu p50 0.326 p95 0.335 ms  cpu 0.018  sim 0.000  wall 0.549 ms/frame  (7 passes)  thermal=fair
+run  55/84 stateless E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.629 p95 0.652 ms  cpu 0.063  sim 0.001  wall 0.883 ms/frame  (4 passes)  thermal=fair
+run  56/84 stateless E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=0  gpu p50 0.453 p95 0.463 ms  cpu 0.043  sim 0.001  wall 0.701 ms/frame  (5 passes)  thermal=fair
+run  57/84 stateless E= 101 d= 400 dots=  40001 size=0.060 res=0.50 bloom=1  gpu p50 0.423 p95 0.433 ms  cpu 0.040  sim 0.000  wall 0.644 ms/frame  (6 passes)  thermal=fair
+run  58/84 stateless E= 101 d= 400 dots=  40001 size=0.060 res=0.50 bloom=0  gpu p50 0.355 p95 0.363 ms  cpu 0.018  sim 0.000  wall 0.584 ms/frame  (6 passes)  thermal=fair
+run  59/84 stateless E= 101 d= 400 dots=  40001 size=0.060 res=1.00 bloom=1  gpu p50 0.778 p95 0.819 ms  cpu 0.063  sim 0.001  wall 1.038 ms/frame  (4 passes)  thermal=fair
+run  60/84 stateless E= 101 d= 400 dots=  40001 size=0.060 res=1.00 bloom=0  gpu p50 0.577 p95 0.592 ms  cpu 0.045  sim 0.001  wall 0.823 ms/frame  (5 passes)  thermal=fair
+run  61/84 stateless E= 101 d= 800 dots=  80001 size=0.020 res=0.50 bloom=1  gpu p50 0.619 p95 0.633 ms  cpu 0.063  sim 0.001  wall 0.871 ms/frame  (4 passes)  thermal=fair
+run  62/84 stateless E= 101 d= 800 dots=  80001 size=0.020 res=0.50 bloom=0  gpu p50 0.549 p95 0.564 ms  cpu 0.043  sim 0.001  wall 0.783 ms/frame  (5 passes)  thermal=fair
+run  63/84 stateless E= 101 d= 800 dots=  80001 size=0.020 res=1.00 bloom=1  gpu p50 0.904 p95 0.922 ms  cpu 0.063  sim 0.001  wall 1.153 ms/frame  (3 passes)  thermal=fair
+run  64/84 stateless E= 101 d= 800 dots=  80001 size=0.020 res=1.00 bloom=0  gpu p50 0.724 p95 0.741 ms  cpu 0.042  sim 0.001  wall 0.969 ms/frame  (4 passes)  thermal=fair
+run  65/84 stateless E= 101 d= 800 dots=  80001 size=0.034 res=0.50 bloom=1  gpu p50 0.646 p95 0.662 ms  cpu 0.063  sim 0.001  wall 0.899 ms/frame  (4 passes)  thermal=fair
+run  66/84 stateless E= 101 d= 800 dots=  80001 size=0.034 res=0.50 bloom=0  gpu p50 0.579 p95 0.594 ms  cpu 0.043  sim 0.001  wall 0.818 ms/frame  (5 passes)  thermal=fair
+run  67/84 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 0.983 p95 1.010 ms  cpu 0.062  sim 0.001  wall 1.237 ms/frame  (3 passes)  thermal=fair
+run  68/84 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=0  gpu p50 0.803 p95 0.819 ms  cpu 0.042  sim 0.001  wall 1.042 ms/frame  (4 passes)  thermal=fair
+run  69/84 stateless E= 101 d= 800 dots=  80001 size=0.060 res=0.50 bloom=1  gpu p50 0.714 p95 0.729 ms  cpu 0.063  sim 0.001  wall 0.963 ms/frame  (4 passes)  thermal=fair
+run  70/84 stateless E= 101 d= 800 dots=  80001 size=0.060 res=0.50 bloom=0  gpu p50 0.649 p95 0.664 ms  cpu 0.044  sim 0.001  wall 0.883 ms/frame  (4 passes)  thermal=fair
+run  71/84 stateless E= 101 d= 800 dots=  80001 size=0.060 res=1.00 bloom=1  gpu p50 1.293 p95 1.340 ms  cpu 0.062  sim 0.001  wall 1.548 ms/frame  (3 passes)  thermal=fair
+run  72/84 stateless E= 101 d= 800 dots=  80001 size=0.060 res=1.00 bloom=0  gpu p50 1.080 p95 1.119 ms  cpu 0.042  sim 0.001  wall 1.325 ms/frame  (3 passes)  thermal=fair
+run  73/84 stateless E= 101 d=1024 dots= 102401 size=0.020 res=0.50 bloom=1  gpu p50 0.751 p95 0.770 ms  cpu 0.063  sim 0.001  wall 1.004 ms/frame  (4 passes)  thermal=fair
+run  74/84 stateless E= 101 d=1024 dots= 102401 size=0.020 res=0.50 bloom=0  gpu p50 0.691 p95 0.708 ms  cpu 0.042  sim 0.001  wall 0.926 ms/frame  (4 passes)  thermal=fair
+run  75/84 stateless E= 101 d=1024 dots= 102401 size=0.020 res=1.00 bloom=1  gpu p50 1.059 p95 1.081 ms  cpu 0.062  sim 0.001  wall 1.308 ms/frame  (3 passes)  thermal=fair
+run  76/84 stateless E= 101 d=1024 dots= 102401 size=0.020 res=1.00 bloom=0  gpu p50 0.877 p95 0.896 ms  cpu 0.042  sim 0.001  wall 1.118 ms/frame  (3 passes)  thermal=fair
+run  77/84 stateless E= 101 d=1024 dots= 102401 size=0.034 res=0.50 bloom=1  gpu p50 0.783 p95 0.804 ms  cpu 0.063  sim 0.001  wall 1.037 ms/frame  (4 passes)  thermal=fair
+run  78/84 stateless E= 101 d=1024 dots= 102401 size=0.034 res=0.50 bloom=0  gpu p50 0.718 p95 0.736 ms  cpu 0.042  sim 0.001  wall 0.955 ms/frame  (4 passes)  thermal=fair
+run  79/84 stateless E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.170 p95 1.204 ms  cpu 0.062  sim 0.001  wall 1.423 ms/frame  (3 passes)  thermal=fair
+run  80/84 stateless E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=0  gpu p50 0.977 p95 0.998 ms  cpu 0.041  sim 0.001  wall 1.216 ms/frame  (3 passes)  thermal=fair
+run  81/84 stateless E= 101 d=1024 dots= 102401 size=0.060 res=0.50 bloom=1  gpu p50 0.873 p95 0.892 ms  cpu 0.062  sim 0.001  wall 1.117 ms/frame  (3 passes)  thermal=fair
+run  82/84 stateless E= 101 d=1024 dots= 102401 size=0.060 res=0.50 bloom=0  gpu p50 0.808 p95 0.827 ms  cpu 0.042  sim 0.001  wall 1.044 ms/frame  (4 passes)  thermal=fair
+run  83/84 stateless E= 101 d=1024 dots= 102401 size=0.060 res=1.00 bloom=1  gpu p50 1.560 p95 1.598 ms  cpu 0.063  sim 0.001  wall 1.817 ms/frame  (2 passes)  thermal=fair
+run  84/84 stateless E= 101 d=1024 dots= 102401 size=0.060 res=1.00 bloom=0  gpu p50 1.363 p95 1.395 ms  cpu 0.046  sim 0.001  wall 1.606 ms/frame  (3 passes)  thermal=fair
+summary: results/bench/20261031T174248Z-m5-e1-flow/summary.csv
+done in 403.7 s

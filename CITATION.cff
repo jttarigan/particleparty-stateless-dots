@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this archive."
+title: "ParticleParty: stateless glowing-dot characters on mobile GPUs (code and data)"
+type: software
+authors:
+  - family-names: Tarigan
+    given-names: Jos Timanta
+    orcid: "https://orcid.org/0000-0001-9433-2265"
+    affiliation: "Universitas Sumatera Utara"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/jttarigan/particleparty-stateless-dots"
+keywords: [particle systems, GPU, mobile, real-time rendering, stateless, legibility, Metal, Vulkan]

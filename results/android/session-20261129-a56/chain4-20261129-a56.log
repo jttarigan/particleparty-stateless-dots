@@ -1,0 +1,125 @@
+[05:34:45 WIB] a56 evening chain: e2 e1t cap (PERFETTO=0); systemstate: Current System Capabilities are: CPU Graphics Audio Network  Current Power State: 4 
+runner nice 0 (Mac side; the timings are taken on the phone)
+[05:34:45 WIB] series a56 e2 on serial-<redacted>, deadline 2026-11-29 06:55 WIB (1795910145)
+apk: want ParticleParty.apk 3d3cf190dd95019b03ffe119e4246a91, installed 3d3cf190dd95019b03ffe119e4246a91
+screen: stay_on_while_plugged_in=15 screen_off_timeout=600000 ms
+gate ok: battery 100 %, thermal 0
+[05:34:46 WIB] bench a56-flow-stateless-r0: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T223446Z-a56-flow-stateless-r0: done 14 -> results/android/20261128T223446Z-a56-flow-stateless-r0
+gate ok: battery 100 %, thermal 0
+[05:36:31 WIB] bench a56-flow-compute-r0: --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T223631Z-a56-flow-compute-r0: done 14 -> results/android/20261128T223631Z-a56-flow-compute-r0
+gate ok: battery 100 %, thermal 0
+[05:38:19 WIB] bench a56-flow-cpu-r0: --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T223819Z-a56-flow-cpu-r0: done 14 -> results/android/20261128T223819Z-a56-flow-cpu-r0
+gate ok: battery 100 %, thermal 0
+[05:41:12 WIB] bench a56-flow-cpu1-r0: --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T224112Z-a56-flow-cpu1-r0: done 14 -> results/android/20261128T224112Z-a56-flow-cpu1-r0
+gate ok: battery 100 %, thermal 0
+[05:49:31 WIB] bench a56-assemble-stateless-r0: --method stateless --phase assemble --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T224931Z-a56-assemble-stateless-r0: done 2 -> results/android/20261128T224931Z-a56-assemble-stateless-r0
+gate ok: battery 100 %, thermal 0
+[05:50:18 WIB] bench a56-death-stateless-r0: --method stateless --phase death --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T225018Z-a56-death-stateless-r0: done 2 -> results/android/20261128T225018Z-a56-death-stateless-r0
+gate ok: battery 100 %, thermal 0
+[05:51:10 WIB] bench a56-boss-stateless-r0: --method stateless --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T225110Z-a56-boss-stateless-r0: done 2 -> results/android/20261128T225110Z-a56-boss-stateless-r0
+gate ok: battery 100 %, thermal 0
+[05:52:03 WIB] bench a56-assemble-compute-r0: --method compute --phase assemble --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T225203Z-a56-assemble-compute-r0: done 2 -> results/android/20261128T225203Z-a56-assemble-compute-r0
+gate ok: battery 100 %, thermal 0
+[05:52:50 WIB] bench a56-death-compute-r0: --method compute --phase death --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+FAIL: am start failed
+[05:52:54 WIB] FAILED: a56-death-compute-r0 (1 in a row)
+gate ok: battery 100 %, thermal 0
+[05:53:24 WIB] bench a56-boss-compute-r0: --method compute --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T225324Z-a56-boss-compute-r0: done 2 -> results/android/20261128T225324Z-a56-boss-compute-r0
+gate ok: battery 100 %, thermal 0
+[05:54:18 WIB] bench a56-assemble-cpu-r0: --method cpu --phase assemble --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T225418Z-a56-assemble-cpu-r0: done 2 -> results/android/20261128T225418Z-a56-assemble-cpu-r0
+gate ok: battery 100 %, thermal 0
+[05:55:16 WIB] bench a56-death-cpu-r0: --method cpu --phase death --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T225516Z-a56-death-cpu-r0: done 2 -> results/android/20261128T225516Z-a56-death-cpu-r0
+gate ok: battery 100 %, thermal 0
+[05:56:10 WIB] bench a56-boss-cpu-r0: --method cpu --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000
+20261128T225610Z-a56-boss-cpu-r0: done 2 -> results/android/20261128T225610Z-a56-boss-cpu-r0
+gate ok: battery 100 %, thermal 0
+[05:57:14 WIB] bench a56-flow-compute-r1: --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T225714Z-a56-flow-compute-r1: done 14 -> results/android/20261128T225714Z-a56-flow-compute-r1
+gate ok: battery 100 %, thermal 0
+[05:59:03 WIB] bench a56-flow-cpu-r1: --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T225903Z-a56-flow-cpu-r1: done 14 -> results/android/20261128T225903Z-a56-flow-cpu-r1
+gate ok: battery 100 %, thermal 0
+[06:01:54 WIB] bench a56-flow-cpu1-r1: --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T230154Z-a56-flow-cpu1-r1: done 14 -> results/android/20261128T230154Z-a56-flow-cpu1-r1
+gate ok: battery 100 %, thermal 0
+[06:10:11 WIB] bench a56-flow-stateless-r1: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T231011Z-a56-flow-stateless-r1: done 14 -> results/android/20261128T231011Z-a56-flow-stateless-r1
+gate ok: battery 100 %, thermal 0
+[06:11:55 WIB] bench a56-assemble-compute-r1: --method compute --phase assemble --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T231155Z-a56-assemble-compute-r1: done 2 -> results/android/20261128T231155Z-a56-assemble-compute-r1
+gate ok: battery 100 %, thermal 0
+[06:12:42 WIB] bench a56-death-compute-r1: --method compute --phase death --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T231242Z-a56-death-compute-r1: done 2 -> results/android/20261128T231242Z-a56-death-compute-r1
+gate ok: battery 100 %, thermal 0
+[06:13:31 WIB] bench a56-boss-compute-r1: --method compute --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T231331Z-a56-boss-compute-r1: done 2 -> results/android/20261128T231331Z-a56-boss-compute-r1
+gate ok: battery 100 %, thermal 0
+[06:14:23 WIB] bench a56-assemble-cpu-r1: --method cpu --phase assemble --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T231423Z-a56-assemble-cpu-r1: done 2 -> results/android/20261128T231423Z-a56-assemble-cpu-r1
+gate ok: battery 100 %, thermal 0
+[06:15:22 WIB] bench a56-death-cpu-r1: --method cpu --phase death --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T231522Z-a56-death-cpu-r1: done 2 -> results/android/20261128T231522Z-a56-death-cpu-r1
+gate ok: battery 100 %, thermal 0
+[06:16:15 WIB] bench a56-boss-cpu-r1: --method cpu --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T231615Z-a56-boss-cpu-r1: done 2 -> results/android/20261128T231615Z-a56-boss-cpu-r1
+gate ok: battery 100 %, thermal 0
+[06:17:19 WIB] bench a56-assemble-stateless-r1: --method stateless --phase assemble --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T231719Z-a56-assemble-stateless-r1: done 2 -> results/android/20261128T231719Z-a56-assemble-stateless-r1
+gate ok: battery 100 %, thermal 0
+[06:18:06 WIB] bench a56-death-stateless-r1: --method stateless --phase death --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T231806Z-a56-death-stateless-r1: done 2 -> results/android/20261128T231806Z-a56-death-stateless-r1
+gate ok: battery 100 %, thermal 0
+[06:18:54 WIB] bench a56-boss-stateless-r1: --method stateless --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 102 --cooldown-ms 2000
+20261128T231854Z-a56-boss-stateless-r1: done 2 -> results/android/20261128T231854Z-a56-boss-stateless-r1
+gate ok: battery 100 %, thermal 0
+[06:19:47 WIB] bench a56-flow-cpu-r2: --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T231947Z-a56-flow-cpu-r2: done 14 -> results/android/20261128T231947Z-a56-flow-cpu-r2
+gate ok: battery 100 %, thermal 0
+[06:22:36 WIB] bench a56-flow-cpu1-r2: --method cpu --threads 1 --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T232236Z-a56-flow-cpu1-r2: done 14 -> results/android/20261128T232236Z-a56-flow-cpu1-r2
+gate ok: battery 100 %, thermal 0
+[06:30:56 WIB] bench a56-flow-stateless-r2: --method stateless --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T233056Z-a56-flow-stateless-r2: done 14 -> results/android/20261128T233056Z-a56-flow-stateless-r2
+gate ok: battery 100 %, thermal 0
+[06:32:39 WIB] bench a56-flow-compute-r2: --method compute --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T233239Z-a56-flow-compute-r2: done 14 -> results/android/20261128T233239Z-a56-flow-compute-r2
+gate ok: battery 100 %, thermal 0
+[06:34:25 WIB] bench a56-assemble-cpu-r2: --method cpu --phase assemble --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T233425Z-a56-assemble-cpu-r2: done 2 -> results/android/20261128T233425Z-a56-assemble-cpu-r2
+gate ok: battery 100 %, thermal 0
+[06:35:24 WIB] bench a56-death-cpu-r2: --method cpu --phase death --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T233524Z-a56-death-cpu-r2: done 2 -> results/android/20261128T233524Z-a56-death-cpu-r2
+gate ok: battery 100 %, thermal 0
+[06:36:16 WIB] bench a56-boss-cpu-r2: --method cpu --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T233616Z-a56-boss-cpu-r2: done 2 -> results/android/20261128T233616Z-a56-boss-cpu-r2
+gate ok: battery 100 %, thermal 0
+[06:37:21 WIB] bench a56-assemble-stateless-r2: --method stateless --phase assemble --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T233721Z-a56-assemble-stateless-r2: done 2 -> results/android/20261128T233721Z-a56-assemble-stateless-r2
+gate ok: battery 100 %, thermal 0
+[06:38:08 WIB] bench a56-death-stateless-r2: --method stateless --phase death --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T233808Z-a56-death-stateless-r2: done 2 -> results/android/20261128T233808Z-a56-death-stateless-r2
+gate ok: battery 100 %, thermal 0
+[06:38:56 WIB] bench a56-boss-stateless-r2: --method stateless --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T233856Z-a56-boss-stateless-r2: done 2 -> results/android/20261128T233856Z-a56-boss-stateless-r2
+gate ok: battery 100 %, thermal 0
+[06:39:48 WIB] bench a56-assemble-compute-r2: --method compute --phase assemble --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T233948Z-a56-assemble-compute-r2: done 2 -> results/android/20261128T233948Z-a56-assemble-compute-r2
+gate ok: battery 100 %, thermal 0
+[06:40:41 WIB] bench a56-death-compute-r2: --method compute --phase death --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T234041Z-a56-death-compute-r2: done 2 -> results/android/20261128T234041Z-a56-death-compute-r2
+gate ok: battery 100 %, thermal 0
+[06:41:34 WIB] bench a56-boss-compute-r2: --method compute --shape mandala --tier 2 --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000
+20261128T234134Z-a56-boss-compute-r2: done 2 -> results/android/20261128T234134Z-a56-boss-compute-r2
+[06:42:26 WIB] e2 done: 39 planned launches, 1 not ok (failed, gated, skipped); stopped early: 0
+[06:42:28 WIB] series end (e2)

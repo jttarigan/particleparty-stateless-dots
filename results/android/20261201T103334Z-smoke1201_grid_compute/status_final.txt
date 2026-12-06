@@ -1,0 +1,1 @@
+done capture smoke1201_grid_compute.png validation-errors 0

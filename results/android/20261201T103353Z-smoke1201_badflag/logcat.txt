@@ -1,0 +1,8 @@
+--------- beginning of main
+12-01 17:33:56.847 22385 21530 I ParticleParty: launch args: --capture 20261201T103353Z-smoke1201_badflag/smoke1201_badflag.png --scene grid --tick 240 --compress off 
+12-01 17:33:56.847 22385 21530 I ParticleParty: device Xiaomi 2311DRK48G (POCO X6 Pro 5G; soc MT6897) | Android 16 (API 36) BP2A.250605.031.A3 | build 87d0220 20261201T1020Z
+12-01 17:33:56.850 22385 21534 I ParticleParty: unknown flag --compress
+12-01 17:33:56.856 22385 21530 I ParticleParty: exit 2
+12-01 17:33:57.595 21583 21583 E DEBUG   : failed to readlink /proc/21549/fd/148: No such file or directory
+12-01 17:33:57.595 21583 21583 E DEBUG   : failed to readlink /proc/21549/fd/150: No such file or directory
+12-01 17:33:57.595 21583 21583 E DEBUG   : failed to readlink /proc/21549/fd/153: No such file or directory

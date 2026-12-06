@@ -1,0 +1,10 @@
+--------- beginning of main
+11-28 17:12:38.063  9346 11320 I ParticleParty: launch args: --bench 20261128T101235Z-x6p-death-stateless-r0 --label x6p-death-stateless-r0 --method stateless --phase death --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000 
+11-28 17:12:38.064  9346 11320 I ParticleParty: device Xiaomi 2311DRK48G (POCO X6 Pro 5G; soc MT6897) | Android 16 (API 36) BP2A.250605.031.A3 | build 32b8559-dirty 20261128T0035Z
+11-28 17:12:38.081  9346 11322 D vulkan  : searching for layers in '/data/app/~~q5ec7sboQ3iKmEZJIS2mIQ==/com.josta.particleparty-TyOoN2CF3vM5pNFjl18pAg==/lib/arm64'
+11-28 17:12:38.081  9346 11322 D vulkan  : searching for layers in '/data/app/~~q5ec7sboQ3iKmEZJIS2mIQ==/com.josta.particleparty-TyOoN2CF3vM5pNFjl18pAg==/base.apk!/lib/arm64-v8a'
+11-28 17:12:38.417  9346 11322 I ParticleParty: bench x6p-death-stateless-r0: 2 runs, method stateless, passes of 120 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase death, device Xiaomi 2311DRK48G (POCO X6 Pro 5G; soc MT6897), gpu Mali-G615 MC6, driver Mali-G615 MC6 v1.r44p1-01eac0.999bbcba36b4ca04774e2b05d5802dc0
+11-28 17:12:42.412  9346 11322 I ParticleParty: run   1/2 (#1) stateless E= 200 d= 800 dots=  81387 size=0.034 res=1.00 bloom=1  gpu p50 11.023 p95 11.144 ms  cpu 0.151  sim 0.010  wall 12.345 ms/frame  (1 passes)  thermal=none battery=0.59 charging lowPower=0 headroom=0.753 tempC=39.6
+11-28 17:12:46.402  9346 11322 I ParticleParty: run   2/2 (#0) stateless E= 200 d= 200 dots=  21387 size=0.034 res=1.00 bloom=1  gpu p50 4.702 p95 5.215 ms  cpu 0.147  sim 0.010  wall 6.144 ms/frame  (2 passes)  thermal=none battery=0.59 charging lowPower=0 headroom=0.753 tempC=39.6
+11-28 17:12:46.402  9346 11322 I ParticleParty: summary: /storage/emulated/0/Android/data/com.josta.particleparty/files/bench/20261128T101235Z-x6p-death-stateless-r0/summary.csv
+11-28 17:12:46.479  9346 11320 I ParticleParty: exit 0

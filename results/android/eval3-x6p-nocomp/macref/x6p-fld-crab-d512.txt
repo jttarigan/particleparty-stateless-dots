@@ -1,0 +1,7 @@
+capture x6p-fld-crab-d512.png
+core 0.1.0 device Mac17,6 (arm64) os macOS 27.2.1
+seed 1 mode 0 tick 240 warm 0 method stateless simTime 4.0 size 1170x2532
+entities 3 dots 1025 stateHash 0b98e1507001953a
+score 0 absorbed 0 ammo 80 motes 0 enemies 2 hp 1.0
+simMs 0.01 gpuMs 1.277
+knobs dotScale=1.0 dotSize=0.034 intensity=1.5 trailDt=0.03 trailScale=0.25 scatterRadius=8.0 assembleDuration=0.9 delaySpread=2.0 swirl=0.6 flowMul=1.0 deviation=0.35 helixMul=1.2 helixSpeedMul=1.0 hitRadius=0.4 hitPush=0.9 burstSpeed=4.0 deathSpread=0.8 deathDecay=2.8 deathLinger=2.0 wander=0.6 shotBias=0.5 hitDirMix=0.7 hitFlinch=0.15 hitFlash=1.5 stray=0.15 strayDist=0.8 absorbRange=2.6 absorbRate=8.0 destroyFraction=0.3 moteSpeed=11.0 hitKnock=6.0 moteLife=5.0 fireRate=8.0 enemySpeedMul=1.0 bloomStrength=0.8 exposure=1.0 vignette=0.4 resolutionScale=1.0 palette=0.0 accent=1.0 bloom=1.0 dotOverride=512.0 method=0.0 cpuThreads=0.0 springK=400.0 springD=40.0

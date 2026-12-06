@@ -1,0 +1,15 @@
+--------- beginning of main
+11-28 06:41:30.568 29267 29279 D vulkan  : searching for layers in '/data/app/~~i16RGJhfD3JkNo1n4VsLDA==/com.josta.particleparty-bsj5EkM7kzh5nIAmVkGGeQ==/lib/arm64'
+11-28 06:41:30.572 29267 29279 D vulkan  : added global layer 'VK_LAYER_KHRONOS_validation' from library '/data/app/~~i16RGJhfD3JkNo1n4VsLDA==/com.josta.particleparty-bsj5EkM7kzh5nIAmVkGGeQ==/lib/arm64/libVkLayer_khronos_validation.so'
+11-28 06:41:30.573 29267 29279 D vulkan  : searching for layers in '/data/app/~~i16RGJhfD3JkNo1n4VsLDA==/com.josta.particleparty-bsj5EkM7kzh5nIAmVkGGeQ==/base.apk!/lib/arm64-v8a'
+11-28 06:41:30.590 29267 29282 I ParticleParty: launch args: --bench 20261127T234127Z-a56smoke_bench_compute --label a56smoke_bench_compute --method compute --dots 2000,20000 --bloom 1,0 --frames 30 --min-ms 200 --validate 
+11-28 06:41:30.591 29267 29282 I ParticleParty: device samsung SM-A566B (soc s5e8855) | Android 15 (API 35) AP3A.240905.015.A2.A566BXXU1AYB7 | build ea0b1f9-dirty 20261125T0737Z
+11-28 06:41:30.596 29267 29283 I vulkan  : Loaded layer VK_LAYER_KHRONOS_validation
+11-28 06:41:30.956 29267 29283 I ParticleParty: bench a56smoke_bench_compute: 4 runs, method compute, passes of 30 frames until 200 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device samsung SM-A566B (soc s5e8855), gpu Samsung Xclipse 540, driver Samsung Proprietary driver Driver version: 24.0.458, git hash: 03b3cb6cd1 
+11-28 06:41:31.830 29267 29283 I ParticleParty: run   1/4 (#0) compute E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 4.122 p95 4.168 ms  cpu 0.605  sim 0.005  wall 6.050 ms/frame  (2 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.783 tempC=30.0
+11-28 06:41:32.556 29267 29283 I ParticleParty: run   2/4 (#1) compute E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 1.479 p95 1.525 ms  cpu 0.747  sim 0.008  wall 3.573 ms/frame  (2 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.783 tempC=30.0
+11-28 06:41:33.365 29267 29283 I ParticleParty: run   3/4 (#2) compute E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 6.684 p95 7.715 ms  cpu 1.682  sim 0.010  wall 9.830 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.783 tempC=30.0
+11-28 06:41:34.127 29267 29283 I ParticleParty: run   4/4 (#3) compute E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 2.655 p95 2.740 ms  cpu 0.403  sim 0.004  wall 4.191 ms/frame  (2 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.783 tempC=30.0
+11-28 06:41:34.128 29267 29283 I ParticleParty: summary: /storage/emulated/0/Android/data/com.josta.particleparty/files/bench/20261127T234127Z-a56smoke_bench_compute/summary.csv
+11-28 06:41:34.128 29267 29283 I ParticleParty: validation: 0 errors, 0 warnings
+11-28 06:41:34.165 29267 29282 I ParticleParty: exit 0

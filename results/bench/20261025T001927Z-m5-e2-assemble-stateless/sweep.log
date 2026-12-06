@@ -1,0 +1,19 @@
+[2026-10-25T00:19:28.348035+00:00] repeat 0: loadavg { 2.00 2.13 1.95 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001927Z-m5-e2-assemble-stateless --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 20000,80000 --label m5-e2-assemble-stateless_r0
+bench m5-e2-assemble-stateless_r0: 2 runs, method stateless, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.465 p95 0.660 ms  cpu 0.064  sim 0.001  wall 0.716 ms/frame  (10 passes)  thermal=nominal
+run   2/2 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.087 p95 1.283 ms  cpu 0.070  sim 0.001  wall 1.347 ms/frame  (5 passes)  thermal=nominal
+summary: results/bench/20261025T001927Z-m5-e2-assemble-stateless/summary.csv
+[2026-10-25T00:19:31.468947+00:00] repeat 1: loadavg { 2.00 2.13 1.95 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001927Z-m5-e2-assemble-stateless --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 20000,80000 --label m5-e2-assemble-stateless_r1
+bench m5-e2-assemble-stateless_r1: 2 runs, method stateless, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.467 p95 0.657 ms  cpu 0.065  sim 0.001  wall 0.721 ms/frame  (10 passes)  thermal=nominal
+run   2/2 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.085 p95 1.277 ms  cpu 0.070  sim 0.001  wall 1.340 ms/frame  (5 passes)  thermal=nominal
+summary: results/bench/20261025T001927Z-m5-e2-assemble-stateless/summary.csv
+[2026-10-25T00:19:34.591284+00:00] repeat 2: loadavg { 2.08 2.14 1.96 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261025T001927Z-m5-e2-assemble-stateless --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase assemble --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 20000,80000 --label m5-e2-assemble-stateless_r2
+bench m5-e2-assemble-stateless_r2: 2 runs, method stateless, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Mac17,4 (arm64), gpu Apple M5
+run   1/2 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.465 p95 0.653 ms  cpu 0.063  sim 0.001  wall 0.718 ms/frame  (10 passes)  thermal=nominal
+run   2/2 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.084 p95 1.277 ms  cpu 0.070  sim 0.001  wall 1.341 ms/frame  (5 passes)  thermal=nominal
+summary: results/bench/20261025T001927Z-m5-e2-assemble-stateless/summary.csv
+done in 9.4 s

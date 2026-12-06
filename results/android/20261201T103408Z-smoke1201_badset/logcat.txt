@@ -1,0 +1,5 @@
+--------- beginning of main
+12-01 17:34:11.424 27578 21837 I ParticleParty: launch args: --capture 20261201T103408Z-smoke1201_badset/smoke1201_badset.png --scene grid --tick 240 --set dotSise=0.05 
+12-01 17:34:11.424 27578 21837 I ParticleParty: device Xiaomi 2311DRK48G (POCO X6 Pro 5G; soc MT6897) | Android 16 (API 36) BP2A.250605.031.A3 | build 87d0220 20261201T1020Z
+12-01 17:34:11.426 27578 21839 I ParticleParty: --set dotSise=0.05
+12-01 17:34:11.431 27578 21837 I ParticleParty: exit 2

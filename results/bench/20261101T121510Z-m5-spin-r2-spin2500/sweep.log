@@ -1,0 +1,25 @@
+[2026-11-01T12:15:10.962189+00:00] repeat 0: loadavg { 2.85 2.48 2.32 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261101T121510Z-m5-spin-r2-spin2500 --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --cpu-spin-us 2500 --dots 20000,40000,80000,102400 --label m5-spin-r2-spin2500_r0
+bench m5-spin-r2-spin2500_r0: 4 runs, method stateless, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/4 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.671 p95 1.943 ms  cpu 0.037  sim 0.001  wall 3.797 ms/frame  (1 passes)  thermal=nominal
+run   2/4 stateless E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.804 p95 2.582 ms  cpu 0.037  sim 0.001  wall 3.880 ms/frame  (1 passes)  thermal=nominal
+run   3/4 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.118 p95 1.471 ms  cpu 0.037  sim 0.001  wall 3.982 ms/frame  (1 passes)  thermal=nominal
+run   4/4 stateless E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.274 p95 1.629 ms  cpu 0.037  sim 0.001  wall 4.185 ms/frame  (1 passes)  thermal=nominal
+summary: results/bench/20261101T121510Z-m5-spin-r2-spin2500/summary.csv
+[2026-11-01T12:15:17.754508+00:00] repeat 1: loadavg { 2.86 2.49 2.32 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261101T121510Z-m5-spin-r2-spin2500 --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --cpu-spin-us 2500 --dots 20000,40000,80000,102400 --label m5-spin-r2-spin2500_r1
+bench m5-spin-r2-spin2500_r1: 4 runs, method stateless, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/4 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.714 p95 1.948 ms  cpu 0.036  sim 0.001  wall 3.829 ms/frame  (1 passes)  thermal=nominal
+run   2/4 stateless E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.813 p95 2.693 ms  cpu 0.036  sim 0.001  wall 3.930 ms/frame  (1 passes)  thermal=nominal
+run   3/4 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.079 p95 1.506 ms  cpu 0.036  sim 0.001  wall 4.010 ms/frame  (1 passes)  thermal=nominal
+run   4/4 stateless E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.255 p95 1.669 ms  cpu 0.036  sim 0.001  wall 4.211 ms/frame  (1 passes)  thermal=nominal
+summary: results/bench/20261101T121510Z-m5-spin-r2-spin2500/summary.csv
+[2026-11-01T12:15:24.590030+00:00] repeat 2: loadavg { 2.74 2.47 2.32 }
+  build/dd/Build/Products/Release/ParticleParty.app/Contents/MacOS/ParticleParty --bench results/bench/20261101T121510Z-m5-spin-r2-spin2500 --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --cpu-spin-us 2500 --dots 20000,40000,80000,102400 --label m5-spin-r2-spin2500_r2
+bench m5-spin-r2-spin2500_r2: 4 runs, method stateless, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Mac17,4 (arm64), gpu Apple M5
+run   1/4 stateless E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 0.684 p95 1.945 ms  cpu 0.036  sim 0.001  wall 3.800 ms/frame  (1 passes)  thermal=nominal
+run   2/4 stateless E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 0.814 p95 2.601 ms  cpu 0.036  sim 0.001  wall 3.858 ms/frame  (1 passes)  thermal=nominal
+run   3/4 stateless E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 1.134 p95 1.239 ms  cpu 0.036  sim 0.001  wall 4.033 ms/frame  (1 passes)  thermal=nominal
+run   4/4 stateless E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 1.276 p95 1.373 ms  cpu 0.036  sim 0.001  wall 4.211 ms/frame  (1 passes)  thermal=nominal
+summary: results/bench/20261101T121510Z-m5-spin-r2-spin2500/summary.csv
+done in 20.4 s

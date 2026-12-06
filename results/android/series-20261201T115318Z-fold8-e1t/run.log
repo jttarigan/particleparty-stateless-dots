@@ -1,0 +1,17 @@
+runner nice 0 (Mac side; the timings are taken on the phone)
+[18:53:18 WIB] series fold8 e1t on serial-<redacted>, deadline 2026-12-01 20:22 WIB (1796131347)
+apk dir: android/build
+apk: want ParticleParty.apk 0242c7448622198f8e1bd77e01734a90, installed 0242c7448622198f8e1bd77e01734a90
+screen: stay_on_while_plugged_in=15 screen_off_timeout=600000 ms
+note: keyguard state not reported by this OS (not gated)
+gate ok: battery 100 %, thermal 0
+[18:53:19 WIB] bench fold8-e1lite-r0: --method stateless --dots 2001,5000,10000,20001 --dot-size 0.02,0.034,0.06 --res 1 --bloom 1 --repeat 1 --shuffle 301 --cooldown-ms 2000
+20261201T115319Z-fold8-e1lite-r0: done 12 -> results/android/20261201T115319Z-fold8-e1lite-r0
+gate ok: battery 100 %, thermal 0
+[18:54:48 WIB] bench fold8-e1lite-r1: --method stateless --dots 2001,5000,10000,20001 --dot-size 0.02,0.034,0.06 --res 1 --bloom 1 --repeat 1 --shuffle 302 --cooldown-ms 2000
+20261201T115448Z-fold8-e1lite-r1: done 12 -> results/android/20261201T115448Z-fold8-e1lite-r1
+gate ok: battery 100 %, thermal 0
+[18:56:16 WIB] bench fold8-e1lite-r2: --method stateless --dots 2001,5000,10000,20001 --dot-size 0.02,0.034,0.06 --res 1 --bloom 1 --repeat 1 --shuffle 303 --cooldown-ms 2000
+20261201T115616Z-fold8-e1lite-r2: done 12 -> results/android/20261201T115616Z-fold8-e1lite-r2
+[18:57:43 WIB] e1t done: 3 planned launches, 0 not ok (failed, gated, skipped); stopped early: 0
+[18:57:44 WIB] series end (e1t)

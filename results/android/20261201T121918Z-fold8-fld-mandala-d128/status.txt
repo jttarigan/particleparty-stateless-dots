@@ -1,0 +1,1 @@
+done capture fold8-fld-mandala-d128.png validation-errors 0

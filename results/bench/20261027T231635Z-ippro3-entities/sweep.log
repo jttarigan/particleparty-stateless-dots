@@ -1,0 +1,4 @@
+[2026-10-27T23:16:36.105286+00:00] xcrun devicectl device process launch --terminate-existing --device <udid-ipadpro3> com.josta.particleparty --bench ippro3-entities --entities 40,100,400,1000 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 40000 --label ippro3-entities_r0
+[2026-10-27T23:17:07.464966+00:00] xcrun devicectl device process launch --terminate-existing --device <udid-ipadpro3> com.josta.particleparty --bench ippro3-entities --entities 40,100,400,1000 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 40000 --label ippro3-entities_r1
+pull Documents/bench/ippro3-entities -> results/bench/20261027T231635Z-ippro3-entities: rc 0 
+pull Documents/logs -> results/bench/20261027T231635Z-ippro3-entities/logs: rc 0 

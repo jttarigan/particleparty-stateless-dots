@@ -1,0 +1,4 @@
+WARNING: screen state unreadable (at the end, 11:02:04Z)
+WARNING: perfetto trace not pulled (left on the phone: /data/misc/perfetto-traces/pp_20261128T105916Z-x6p-e1flow-r1.pftrace)
+pull failed
+interrupted: 20261128T105916Z-x6p-e1flow-r1

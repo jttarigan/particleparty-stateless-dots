@@ -1,0 +1,12 @@
+--------- beginning of main
+12-01 18:47:02.635 31958 31976 D vulkan  : searching for layers in '/data/app/~~CEjBd7GK_yPyvRdeN5eqkQ==/com.josta.particleparty-hg_WyX1gJA2BP5DI9U18aw==/lib/arm64'
+12-01 18:47:02.635 31958 31976 D vulkan  : searching for layers in '/data/app/~~CEjBd7GK_yPyvRdeN5eqkQ==/com.josta.particleparty-hg_WyX1gJA2BP5DI9U18aw==/base.apk!/lib/arm64-v8a'
+12-01 18:47:02.638 31958 31979 I ParticleParty: launch args: --bench 20261201T114700Z-fold8-death-cpu-r2 --label fold8-death-cpu-r2 --method cpu --phase death --dots 20000,80000 --repeat 1 --shuffle 103 --cooldown-ms 2000 
+12-01 18:47:02.638 31958 31979 I ParticleParty: device samsung SM-F971B (soc SM8850) | Android 17 (API 37) CP2A.260605.016.F971BXXS2AZH7 | build 87d0220 20261201T1020Z
+12-01 18:47:02.640 31958 31979 I ParticleParty: lifecycle: RESUME during the run at 1475788985 ms
+12-01 18:47:02.669 31958 31979 I ParticleParty: lifecycle: GAINED_FOCUS during the run at 1475789015 ms
+12-01 18:47:02.775 31958 31982 I ParticleParty: bench fold8-death-cpu-r2: 2 runs, method cpu, passes of 120 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase death, device samsung SM-F971B (soc SM8850), gpu Adreno (TM) 840, driver Qualcomm Technologies Inc. Adreno Vulkan Driver Driver Build: 2e66171171, I1fac26e44e, 1777575019 Date: 05/01/26 Compiler Version: E031.50.19.27 Driver Branch:  
+12-01 18:47:07.536 31958 31982 I ParticleParty: run   1/2 (#1) cpu E= 200 d= 800 dots=  81387 size=0.034 res=1.00 bloom=1  gpu p50 13.056 p95 15.070 ms  cpu 4.675  sim 0.008  wall 18.619 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.617 tempC=32.2
+12-01 18:47:11.362 31958 31982 I ParticleParty: run   2/2 (#0) cpu E= 200 d= 200 dots=  21387 size=0.034 res=1.00 bloom=1  gpu p50 7.973 p95 9.343 ms  cpu 2.588  sim 0.007  wall 10.933 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.617 tempC=32.2
+12-01 18:47:11.363 31958 31982 I ParticleParty: summary: /storage/emulated/0/Android/data/com.josta.particleparty/files/bench/20261201T114700Z-fold8-death-cpu-r2/summary.csv
+12-01 18:47:11.395 31958 31979 I ParticleParty: exit 0

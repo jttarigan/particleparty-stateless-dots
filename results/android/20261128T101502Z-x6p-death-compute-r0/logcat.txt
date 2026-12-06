@@ -1,0 +1,14 @@
+--------- beginning of main
+11-28 17:15:04.941 11348 14183 I ParticleParty: launch args: --bench 20261128T101502Z-x6p-death-compute-r0 --label x6p-death-compute-r0 --method compute --phase death --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000 
+11-28 17:15:04.941 11348 14183 I ParticleParty: device Xiaomi 2311DRK48G (POCO X6 Pro 5G; soc MT6897) | Android 16 (API 36) BP2A.250605.031.A3 | build 32b8559-dirty 20261128T0035Z
+11-28 17:15:04.955 11348 14185 D vulkan  : searching for layers in '/data/app/~~q5ec7sboQ3iKmEZJIS2mIQ==/com.josta.particleparty-TyOoN2CF3vM5pNFjl18pAg==/lib/arm64'
+11-28 17:15:04.955 11348 14185 D vulkan  : searching for layers in '/data/app/~~q5ec7sboQ3iKmEZJIS2mIQ==/com.josta.particleparty-TyOoN2CF3vM5pNFjl18pAg==/base.apk!/lib/arm64-v8a'
+11-28 17:15:05.298 11348 14185 I ParticleParty: bench x6p-death-compute-r0: 2 runs, method compute, passes of 120 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase death, device Xiaomi 2311DRK48G (POCO X6 Pro 5G; soc MT6897), gpu Mali-G615 MC6, driver Mali-G615 MC6 v1.r44p1-01eac0.999bbcba36b4ca04774e2b05d5802dc0
+11-28 17:15:09.685 11348 14185 I ParticleParty: run   1/2 (#1) compute E= 200 d= 800 dots=  81387 size=0.034 res=1.00 bloom=1  gpu p50 6.213 p95 6.576 ms  cpu 0.167  sim 0.009  wall 7.801 ms/frame  (2 passes)  thermal=none battery=0.62 charging lowPower=0 headroom=0.773 tempC=40.0
+11-28 17:15:13.649 11348 14185 I ParticleParty: run   2/2 (#0) compute E= 200 d= 200 dots=  21387 size=0.034 res=1.00 bloom=1  gpu p50 4.440 p95 6.028 ms  cpu 0.168  sim 0.009  wall 6.048 ms/frame  (2 passes)  thermal=none battery=0.62 charging lowPower=0 headroom=0.773 tempC=40.0
+11-28 17:15:13.649 11348 14185 I ParticleParty: summary: /storage/emulated/0/Android/data/com.josta.particleparty/files/bench/20261128T101502Z-x6p-death-compute-r0/summary.csv
+11-28 17:15:13.759 11348 14183 I ParticleParty: exit 0
+11-28 17:15:14.287 14304 14304 E DEBUG   : failed to readlink /proc/14194/fd/143: No such file or directory
+11-28 17:15:14.287 14304 14304 E DEBUG   : failed to readlink /proc/14194/fd/144: No such file or directory
+11-28 17:15:14.287 14304 14304 E DEBUG   : failed to readlink /proc/14194/fd/146: No such file or directory
+11-28 17:15:14.287 14304 14304 E DEBUG   : failed to readlink /proc/14194/fd/154: No such file or directory

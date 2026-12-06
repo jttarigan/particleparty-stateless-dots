@@ -1,0 +1,1 @@
+done capture x6p-fld-cross-d32-nocomp-r0.png validation-errors 0

@@ -1,0 +1,89 @@
+app build/dd/Build/Products/Debug/ParticleParty.app/Contents/MacOS/ParticleParty
+capture a_swarm.png
+core 0.1.0 device Mac17,6 (arm64) os macOS 27.2.1
+seed 12345 mode 0 tick 600 warm 0 method stateless simTime 10.000001 size 1170x2532
+entities 25 dots 3777 stateHash b5f4be00934444a1
+score 0 absorbed 0 ammo 80 motes 0 enemies 24 hp 1.0
+simMs 0.31 gpuMs 0.842
+knobs dotScale=1.0 dotSize=0.034 intensity=1.5 trailDt=0.03 trailScale=0.25 scatterRadius=8.0 assembleDuration=0.9 delaySpread=2.0 swirl=0.6 flowMul=1.0 deviation=0.35 helixMul=1.2 helixSpeedMul=1.0 hitRadius=0.4 hitPush=0.9 burstSpeed=4.0 deathSpread=0.8 deathDecay=2.8 deathLinger=2.0 wander=0.6 shotBias=0.5 hitDirMix=0.7 hitFlinch=0.15 hitFlash=1.5 stray=0.15 strayDist=0.8 absorbRange=2.6 absorbRate=8.0 destroyFraction=0.3 moteSpeed=11.0 hitKnock=6.0 moteLife=5.0 fireRate=8.0 enemySpeedMul=1.0 bloomStrength=0.8 exposure=1.0 vignette=0.4 resolutionScale=1.0 palette=0.0 accent=1.0 bloom=1.0 dotOverride=0.0 method=0.0 cpuThreads=0.0 springK=400.0 springD=40.0
+
+capture g_11_3480.png
+core 0.1.0 device Mac17,6 (arm64) os macOS 27.2.1
+seed 11 mode 2 tick 3480 warm 0 method stateless simTime 58.000004 size 1170x2532
+entities 82 dots 4524 stateHash e5cd9646798019a5
+score 350 absorbed 2642 ammo 2278 motes 48 enemies 32 hp 0.9875
+simMs 46.98 gpuMs 1.052
+knobs dotScale=1.0 dotSize=0.034 intensity=1.5 trailDt=0.03 trailScale=0.25 scatterRadius=8.0 assembleDuration=0.9 delaySpread=2.0 swirl=0.6 flowMul=1.0 deviation=0.35 helixMul=1.2 helixSpeedMul=1.0 hitRadius=0.4 hitPush=0.9 burstSpeed=4.0 deathSpread=0.8 deathDecay=2.8 deathLinger=2.0 wander=0.6 shotBias=0.5 hitDirMix=0.7 hitFlinch=0.15 hitFlash=1.5 stray=0.15 strayDist=0.8 absorbRange=2.6 absorbRate=8.0 destroyFraction=0.3 moteSpeed=11.0 hitKnock=6.0 moteLife=5.0 fireRate=8.0 enemySpeedMul=1.0 bloomStrength=0.8 exposure=1.0 vignette=0.4 resolutionScale=1.0 palette=0.0 accent=1.0 bloom=1.0 dotOverride=0.0 method=0.0 cpuThreads=0.0 springK=400.0 springD=40.0
+
+capture g_3_3000.png
+core 0.1.0 device Mac17,6 (arm64) os macOS 27.2.1
+seed 3 mode 2 tick 3000 warm 0 method stateless simTime 50.000004 size 1170x2532
+entities 85 dots 4221 stateHash 92511242bdc35584
+score 320 absorbed 2003 ammo 1741 motes 57 enemies 26 hp 0.295834
+simMs 35.44 gpuMs 0.959
+knobs dotScale=1.0 dotSize=0.034 intensity=1.5 trailDt=0.03 trailScale=0.25 scatterRadius=8.0 assembleDuration=0.9 delaySpread=2.0 swirl=0.6 flowMul=1.0 deviation=0.35 helixMul=1.2 helixSpeedMul=1.0 hitRadius=0.4 hitPush=0.9 burstSpeed=4.0 deathSpread=0.8 deathDecay=2.8 deathLinger=2.0 wander=0.6 shotBias=0.5 hitDirMix=0.7 hitFlinch=0.15 hitFlash=1.5 stray=0.15 strayDist=0.8 absorbRange=2.6 absorbRate=8.0 destroyFraction=0.3 moteSpeed=11.0 hitKnock=6.0 moteLife=5.0 fireRate=8.0 enemySpeedMul=1.0 bloomStrength=0.8 exposure=1.0 vignette=0.4 resolutionScale=1.0 palette=0.0 accent=1.0 bloom=1.0 dotOverride=0.0 method=0.0 cpuThreads=0.0 springK=400.0 springD=40.0
+
+capture g_9_3000.png
+core 0.1.0 device Mac17,6 (arm64) os macOS 27.2.1
+seed 9 mode 2 tick 3000 warm 0 method stateless simTime 50.000004 size 1170x2532
+entities 96 dots 3987 stateHash 8c38fc7da4f1c4d5
+score 260 absorbed 1778 ammo 1473 motes 71 enemies 24 hp 0.7625002
+simMs 44.47 gpuMs 1.136
+knobs dotScale=1.0 dotSize=0.034 intensity=1.5 trailDt=0.03 trailScale=0.25 scatterRadius=8.0 assembleDuration=0.9 delaySpread=2.0 swirl=0.6 flowMul=1.0 deviation=0.35 helixMul=1.2 helixSpeedMul=1.0 hitRadius=0.4 hitPush=0.9 burstSpeed=4.0 deathSpread=0.8 deathDecay=2.8 deathLinger=2.0 wander=0.6 shotBias=0.5 hitDirMix=0.7 hitFlinch=0.15 hitFlash=1.5 stray=0.15 strayDist=0.8 absorbRange=2.6 absorbRate=8.0 destroyFraction=0.3 moteSpeed=11.0 hitKnock=6.0 moteLife=5.0 fireRate=8.0 enemySpeedMul=1.0 bloomStrength=0.8 exposure=1.0 vignette=0.4 resolutionScale=1.0 palette=0.0 accent=1.0 bloom=1.0 dotOverride=0.0 method=0.0 cpuThreads=0.0 springK=400.0 springD=40.0
+
+capture b_018.png
+core 0.1.0 device Mac17,6 (arm64) os macOS 27.2.1
+seed 12345 mode 0 tick 18 warm 0 method stateless simTime 0.3 size 1170x2532
+entities 3 dots 1665 stateHash 150907435cd1061f
+score 0 absorbed 0 ammo 80 motes 0 enemies 2 hp 1.0
+simMs 0.01 gpuMs 1.189
+knobs dotScale=1.0 dotSize=0.034 intensity=1.5 trailDt=0.03 trailScale=0.25 scatterRadius=8.0 assembleDuration=0.9 delaySpread=2.0 swirl=0.6 flowMul=1.0 deviation=0.35 helixMul=1.2 helixSpeedMul=1.0 hitRadius=0.4 hitPush=0.9 burstSpeed=4.0 deathSpread=0.8 deathDecay=2.8 deathLinger=2.0 wander=0.6 shotBias=0.5 hitDirMix=0.7 hitFlinch=0.15 hitFlash=1.5 stray=0.15 strayDist=0.8 absorbRange=2.6 absorbRate=8.0 destroyFraction=0.3 moteSpeed=11.0 hitKnock=6.0 moteLife=5.0 fireRate=8.0 enemySpeedMul=1.0 bloomStrength=0.8 exposure=1.0 vignette=0.4 resolutionScale=1.0 palette=0.0 accent=1.0 bloom=1.0 dotOverride=0.0 method=0.0 cpuThreads=0.0 springK=400.0 springD=40.0
+
+capture b_060.png
+core 0.1.0 device Mac17,6 (arm64) os macOS 27.2.1
+seed 12345 mode 0 tick 60 warm 0 method stateless simTime 1.0 size 1170x2532
+entities 3 dots 1665 stateHash 14ba79605dcef819
+score 0 absorbed 0 ammo 80 motes 0 enemies 2 hp 1.0
+simMs 0.02 gpuMs 1.230
+knobs dotScale=1.0 dotSize=0.034 intensity=1.5 trailDt=0.03 trailScale=0.25 scatterRadius=8.0 assembleDuration=0.9 delaySpread=2.0 swirl=0.6 flowMul=1.0 deviation=0.35 helixMul=1.2 helixSpeedMul=1.0 hitRadius=0.4 hitPush=0.9 burstSpeed=4.0 deathSpread=0.8 deathDecay=2.8 deathLinger=2.0 wander=0.6 shotBias=0.5 hitDirMix=0.7 hitFlinch=0.15 hitFlash=1.5 stray=0.15 strayDist=0.8 absorbRange=2.6 absorbRate=8.0 destroyFraction=0.3 moteSpeed=11.0 hitKnock=6.0 moteLife=5.0 fireRate=8.0 enemySpeedMul=1.0 bloomStrength=0.8 exposure=1.0 vignette=0.4 resolutionScale=1.0 palette=0.0 accent=1.0 bloom=1.0 dotOverride=0.0 method=0.0 cpuThreads=0.0 springK=400.0 springD=40.0
+
+capture b_180.png
+core 0.1.0 device Mac17,6 (arm64) os macOS 27.2.1
+seed 12345 mode 0 tick 180 warm 0 method stateless simTime 3.0000002 size 1170x2532
+entities 3 dots 1665 stateHash f076ff92b99a20e1
+score 0 absorbed 0 ammo 80 motes 0 enemies 2 hp 1.0
+simMs 0.04 gpuMs 1.125
+knobs dotScale=1.0 dotSize=0.034 intensity=1.5 trailDt=0.03 trailScale=0.25 scatterRadius=8.0 assembleDuration=0.9 delaySpread=2.0 swirl=0.6 flowMul=1.0 deviation=0.35 helixMul=1.2 helixSpeedMul=1.0 hitRadius=0.4 hitPush=0.9 burstSpeed=4.0 deathSpread=0.8 deathDecay=2.8 deathLinger=2.0 wander=0.6 shotBias=0.5 hitDirMix=0.7 hitFlinch=0.15 hitFlash=1.5 stray=0.15 strayDist=0.8 absorbRange=2.6 absorbRate=8.0 destroyFraction=0.3 moteSpeed=11.0 hitKnock=6.0 moteLife=5.0 fireRate=8.0 enemySpeedMul=1.0 bloomStrength=0.8 exposure=1.0 vignette=0.4 resolutionScale=1.0 palette=0.0 accent=1.0 bloom=1.0 dotOverride=0.0 method=0.0 cpuThreads=0.0 springK=400.0 springD=40.0
+
+capture b_204.png
+core 0.1.0 device Mac17,6 (arm64) os macOS 27.2.1
+seed 12345 mode 0 tick 204 warm 0 method stateless simTime 3.4 size 1170x2532
+entities 3 dots 1665 stateHash 44b713afe5347d44
+score 0 absorbed 0 ammo 80 motes 0 enemies 2 hp 1.0
+simMs 0.07 gpuMs 0.821
+knobs dotScale=1.0 dotSize=0.034 intensity=1.5 trailDt=0.03 trailScale=0.25 scatterRadius=8.0 assembleDuration=0.9 delaySpread=2.0 swirl=0.6 flowMul=1.0 deviation=0.35 helixMul=1.2 helixSpeedMul=1.0 hitRadius=0.4 hitPush=0.9 burstSpeed=4.0 deathSpread=0.8 deathDecay=2.8 deathLinger=2.0 wander=0.6 shotBias=0.5 hitDirMix=0.7 hitFlinch=0.15 hitFlash=1.5 stray=0.15 strayDist=0.8 absorbRange=2.6 absorbRate=8.0 destroyFraction=0.3 moteSpeed=11.0 hitKnock=6.0 moteLife=5.0 fireRate=8.0 enemySpeedMul=1.0 bloomStrength=0.8 exposure=1.0 vignette=0.4 resolutionScale=1.0 palette=0.0 accent=1.0 bloom=1.0 dotOverride=0.0 method=0.0 cpuThreads=0.0 springK=400.0 springD=40.0
+
+capture b_252.png
+core 0.1.0 device Mac17,6 (arm64) os macOS 27.2.1
+seed 12345 mode 0 tick 252 warm 0 method stateless simTime 4.2000003 size 1170x2532
+entities 5 dots 1693 stateHash 3e0e0b295532c254
+score 20 absorbed 0 ammo 80 motes 0 enemies 0 hp 1.0
+simMs 0.08 gpuMs 1.291
+knobs dotScale=1.0 dotSize=0.034 intensity=1.5 trailDt=0.03 trailScale=0.25 scatterRadius=8.0 assembleDuration=0.9 delaySpread=2.0 swirl=0.6 flowMul=1.0 deviation=0.35 helixMul=1.2 helixSpeedMul=1.0 hitRadius=0.4 hitPush=0.9 burstSpeed=4.0 deathSpread=0.8 deathDecay=2.8 deathLinger=2.0 wander=0.6 shotBias=0.5 hitDirMix=0.7 hitFlinch=0.15 hitFlash=1.5 stray=0.15 strayDist=0.8 absorbRange=2.6 absorbRate=8.0 destroyFraction=0.3 moteSpeed=11.0 hitKnock=6.0 moteLife=5.0 fireRate=8.0 enemySpeedMul=1.0 bloomStrength=0.8 exposure=1.0 vignette=0.4 resolutionScale=1.0 palette=0.0 accent=1.0 bloom=1.0 dotOverride=0.0 method=0.0 cpuThreads=0.0 springK=400.0 springD=40.0
+
+capture b_276.png
+core 0.1.0 device Mac17,6 (arm64) os macOS 27.2.1
+seed 12345 mode 0 tick 276 warm 0 method stateless simTime 4.6000004 size 1170x2532
+entities 5 dots 1693 stateHash 478b9bc321952e43
+score 20 absorbed 0 ammo 80 motes 0 enemies 0 hp 1.0
+simMs 0.09 gpuMs 0.852
+knobs dotScale=1.0 dotSize=0.034 intensity=1.5 trailDt=0.03 trailScale=0.25 scatterRadius=8.0 assembleDuration=0.9 delaySpread=2.0 swirl=0.6 flowMul=1.0 deviation=0.35 helixMul=1.2 helixSpeedMul=1.0 hitRadius=0.4 hitPush=0.9 burstSpeed=4.0 deathSpread=0.8 deathDecay=2.8 deathLinger=2.0 wander=0.6 shotBias=0.5 hitDirMix=0.7 hitFlinch=0.15 hitFlash=1.5 stray=0.15 strayDist=0.8 absorbRange=2.6 absorbRate=8.0 destroyFraction=0.3 moteSpeed=11.0 hitKnock=6.0 moteLife=5.0 fireRate=8.0 enemySpeedMul=1.0 bloomStrength=0.8 exposure=1.0 vignette=0.4 resolutionScale=1.0 palette=0.0 accent=1.0 bloom=1.0 dotOverride=0.0 method=0.0 cpuThreads=0.0 springK=400.0 springD=40.0
+
+capture b_330.png
+core 0.1.0 device Mac17,6 (arm64) os macOS 27.2.1
+seed 12345 mode 0 tick 330 warm 0 method stateless simTime 5.5000005 size 1170x2532
+entities 5 dots 1693 stateHash b96bcd4bb4f9ec61
+score 20 absorbed 0 ammo 80 motes 0 enemies 0 hp 1.0
+simMs 0.09 gpuMs 1.156
+knobs dotScale=1.0 dotSize=0.034 intensity=1.5 trailDt=0.03 trailScale=0.25 scatterRadius=8.0 assembleDuration=0.9 delaySpread=2.0 swirl=0.6 flowMul=1.0 deviation=0.35 helixMul=1.2 helixSpeedMul=1.0 hitRadius=0.4 hitPush=0.9 burstSpeed=4.0 deathSpread=0.8 deathDecay=2.8 deathLinger=2.0 wander=0.6 shotBias=0.5 hitDirMix=0.7 hitFlinch=0.15 hitFlash=1.5 stray=0.15 strayDist=0.8 absorbRange=2.6 absorbRate=8.0 destroyFraction=0.3 moteSpeed=11.0 hitKnock=6.0 moteLife=5.0 fireRate=8.0 enemySpeedMul=1.0 bloomStrength=0.8 exposure=1.0 vignette=0.4 resolutionScale=1.0 palette=0.0 accent=1.0 bloom=1.0 dotOverride=0.0 method=0.0 cpuThreads=0.0 springK=400.0 springD=40.0
+

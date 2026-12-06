@@ -1,0 +1,1 @@
+done capture x6p-fld-tri-d512.png validation-errors 0

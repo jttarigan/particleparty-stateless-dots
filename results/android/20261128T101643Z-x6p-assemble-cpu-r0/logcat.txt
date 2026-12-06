@@ -1,0 +1,10 @@
+--------- beginning of main
+11-28 17:16:46.138 13661 15292 I ParticleParty: launch args: --bench 20261128T101643Z-x6p-assemble-cpu-r0 --label x6p-assemble-cpu-r0 --method cpu --phase assemble --dots 20000,80000 --repeat 1 --shuffle 101 --cooldown-ms 2000 
+11-28 17:16:46.138 13661 15292 I ParticleParty: device Xiaomi 2311DRK48G (POCO X6 Pro 5G; soc MT6897) | Android 16 (API 36) BP2A.250605.031.A3 | build 32b8559-dirty 20261128T0035Z
+11-28 17:16:46.150 13661 15294 D vulkan  : searching for layers in '/data/app/~~q5ec7sboQ3iKmEZJIS2mIQ==/com.josta.particleparty-TyOoN2CF3vM5pNFjl18pAg==/lib/arm64'
+11-28 17:16:46.151 13661 15294 D vulkan  : searching for layers in '/data/app/~~q5ec7sboQ3iKmEZJIS2mIQ==/com.josta.particleparty-TyOoN2CF3vM5pNFjl18pAg==/base.apk!/lib/arm64-v8a'
+11-28 17:16:46.491 13661 15294 I ParticleParty: bench x6p-assemble-cpu-r0: 2 runs, method cpu, passes of 150 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase assemble, device Xiaomi 2311DRK48G (POCO X6 Pro 5G; soc MT6897), gpu Mali-G615 MC6, driver Mali-G615 MC6 v1.r44p1-01eac0.999bbcba36b4ca04774e2b05d5802dc0
+11-28 17:16:51.880 13661 15294 I ParticleParty: run   1/2 (#1) cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 6.838 p95 8.395 ms  cpu 7.341  sim 0.008  wall 18.743 ms/frame  (1 passes)  thermal=none battery=0.64 charging lowPower=0 headroom=0.773 tempC=40.1
+11-28 17:16:55.883 13661 15294 I ParticleParty: run   2/2 (#0) cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 6.007 p95 6.283 ms  cpu 2.507  sim 0.007  wall 9.930 ms/frame  (1 passes)  thermal=none battery=0.64 charging lowPower=0 headroom=0.771 tempC=40.1
+11-28 17:16:55.883 13661 15294 I ParticleParty: summary: /storage/emulated/0/Android/data/com.josta.particleparty/files/bench/20261128T101643Z-x6p-assemble-cpu-r0/summary.csv
+11-28 17:16:55.963 13661 15292 I ParticleParty: exit 0

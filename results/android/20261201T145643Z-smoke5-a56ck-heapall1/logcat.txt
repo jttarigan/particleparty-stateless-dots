@@ -1,0 +1,12 @@
+--------- beginning of main
+12-01 21:56:48.014 15052 15063 D vulkan  : searching for layers in '/data/app/~~JYDrFOL6Y2bgPJQG-qI9bg==/com.josta.particleparty-J5fnhu5rba77_EYQvGFEiQ==/lib/arm64'
+12-01 21:56:48.014 15052 15063 D vulkan  : searching for layers in '/data/app/~~JYDrFOL6Y2bgPJQG-qI9bg==/com.josta.particleparty-J5fnhu5rba77_EYQvGFEiQ==/base.apk!/lib/arm64-v8a'
+12-01 21:56:48.026 15052 15066 I ParticleParty: launch args: --bench 20261201T145643Z-smoke5-a56ck-heapall1 --label smoke5-a56ck-heapall1 --method cpu --threads 1 --set cpuHeap=2 --dots 2000,10000 --bloom 1 --frames 30 --min-ms 0 
+12-01 21:56:48.026 15052 15066 I ParticleParty: device samsung SM-A566B (soc s5e8855) | Android 15 (API 35) AP3A.240905.015.A2.A566BXXU1AYB7 | build c29fd44 20261201T1419Z
+12-01 21:56:48.028 15052 15066 I ParticleParty: lifecycle: RESUME during the run at 82563625 ms
+12-01 21:56:48.085 15052 15066 I ParticleParty: lifecycle: GAINED_FOCUS during the run at 82563682 ms
+12-01 21:56:48.303 15052 15067 I ParticleParty: bench smoke5-a56ck-heapall1: 2 runs, method cpu, passes of 30 frames until 0 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device samsung SM-A566B (soc s5e8855), gpu Samsung Xclipse 540, driver Samsung Proprietary driver Driver version: 24.0.458, git hash: 03b3cb6cd1 
+12-01 21:56:48.954 15052 15067 I ParticleParty: run   1/2 (#0) cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 3.413 p95 3.447 ms  cpu 0.348  sim 0.002  wall 4.770 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.740 tempC=33.2
+12-01 21:56:49.831 15052 15067 I ParticleParty: run   2/2 (#1) cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 4.499 p95 14.984 ms  cpu 4.139  sim 0.008  wall 11.881 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.740 tempC=33.2
+12-01 21:56:49.832 15052 15067 I ParticleParty: summary: /storage/emulated/0/Android/data/com.josta.particleparty/files/bench/20261201T145643Z-smoke5-a56ck-heapall1/summary.csv
+12-01 21:56:49.895 15052 15066 I ParticleParty: exit 0

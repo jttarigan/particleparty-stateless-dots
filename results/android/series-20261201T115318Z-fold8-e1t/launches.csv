@@ -1,0 +1,4 @@
+label,runid,start_epoch,end_epoch,status
+fold8-e1lite-r0,20261201T115319Z-fold8-e1lite-r0,1796125999,1796126057,ok
+fold8-e1lite-r1,20261201T115448Z-fold8-e1lite-r1,1796126088,1796126145,ok
+fold8-e1lite-r2,20261201T115616Z-fold8-e1lite-r2,1796126176,1796126233,ok

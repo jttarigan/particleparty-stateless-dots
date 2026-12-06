@@ -1,0 +1,54 @@
+--------- beginning of main
+12-05 20:05:18.373 13092 14478 I ParticleParty: launch args: --bench 20261205T130515Z-x6p-nck-cpu-def-r1 --label x6p-nck-cpu-def-r1 --method cpu --dots 2000,5000,10000,20000,40000,80000,102400 --bloom 1,0 --repeat 1 --shuffle 602 --cooldown-ms 2000 
+12-05 20:05:18.374 13092 14478 I ParticleParty: device Xiaomi 2311DRK48G (POCO X6 Pro 5G; soc MT6897) | Android 16 (API 36) BP2A.250605.031.A3 | build 7b1e618-dirty 20261201T2327Z
+12-05 20:05:18.378 13092 14478 I ParticleParty: lifecycle: RESUME during the run at 275836175 ms
+12-05 20:05:18.391 13092 14480 D vulkan  : searching for layers in '/data/app/~~sMg_s7i0DKNQdxQXBeHwlg==/com.josta.particleparty-soNdQkyne-RV9njL2Ru8Ow==/lib/arm64'
+12-05 20:05:18.392 13092 14480 D vulkan  : searching for layers in '/data/app/~~sMg_s7i0DKNQdxQXBeHwlg==/com.josta.particleparty-soNdQkyne-RV9njL2Ru8Ow==/base.apk!/lib/arm64-v8a'
+12-05 20:05:18.430 13092 14478 I ParticleParty: lifecycle: GAINED_FOCUS during the run at 275836228 ms
+12-05 20:05:18.749 13092 14480 I ParticleParty: bench x6p-nck-cpu-def-r1: 14 runs, method cpu, passes of 300 frames until 1000 ms (warm-up 500 ms), inflight 1, 1170x2532, phase flow, device Xiaomi 2311DRK48G (POCO X6 Pro 5G; soc MT6897), gpu Mali-G615 MC6, driver Mali-G615 MC6 v1.r44p1-01eac0.999bbcba36b4ca04774e2b05d5802dc0
+12-05 20:05:24.215 13092 14480 I ParticleParty: run   1/14 (#9) cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=0  gpu p50 4.457 p95 4.626 ms  cpu 3.919  sim 0.008  wall 9.836 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.675 tempC=36.6
+12-05 20:05:28.949 13092 14480 I ParticleParty: run   2/14 (#0) cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=1  gpu p50 5.071 p95 5.171 ms  cpu 1.098  sim 0.009  wall 7.388 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.690 tempC=36.6
+12-05 20:05:40.405 13092 14480 I ParticleParty: run   3/14 (#10) cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=1  gpu p50 11.318 p95 11.711 ms  cpu 12.641  sim 0.014  wall 28.511 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.695 tempC=36.6
+12-05 20:05:41.052 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/lib/arm64'
+12-05 20:05:41.056 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/base.apk!/lib/arm64-v8a'
+12-05 20:05:41.057 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_config.arm64_v8a.apk!/lib/arm64-v8a'
+12-05 20:05:41.057 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_config.xxhdpi.apk!/lib/arm64-v8a'
+12-05 20:05:41.058 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_dfpluginmigoo.apk!/lib/arm64-v8a'
+12-05 20:05:41.059 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_dfpluginmigoo.config.arm64_v8a.apk!/lib/arm64-v8a'
+12-05 20:05:41.060 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_dfpluginmigoo.config.xxhdpi.apk!/lib/arm64-v8a'
+12-05 20:05:41.060 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_dfpluginpquic.apk!/lib/arm64-v8a'
+12-05 20:05:41.060 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_dfpluginpquic.config.arm64_v8a.apk!/lib/arm64-v8a'
+12-05 20:05:41.061 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_dfpluginpquic.config.xxhdpi.apk!/lib/arm64-v8a'
+12-05 20:05:41.061 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_dfpluginshopee1.apk!/lib/arm64-v8a'
+12-05 20:05:41.061 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_dfpluginshopee1.config.xxhdpi.apk!/lib/arm64-v8a'
+12-05 20:05:41.061 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_dfpluginshopee3.apk!/lib/arm64-v8a'
+12-05 20:05:41.062 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_dfpluginshopee3.config.xxhdpi.apk!/lib/arm64-v8a'
+12-05 20:05:41.062 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_dfpluginshopee4.apk!/lib/arm64-v8a'
+12-05 20:05:41.062 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_dfpluginshopee4.config.xxhdpi.apk!/lib/arm64-v8a'
+12-05 20:05:41.062 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_dfpluginshopee5.apk!/lib/arm64-v8a'
+12-05 20:05:41.063 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_dfpluginshopee5.config.xxhdpi.apk!/lib/arm64-v8a'
+12-05 20:05:41.063 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_dfpluginshopee6.apk!/lib/arm64-v8a'
+12-05 20:05:41.063 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_dfpluginshopee6.config.xxhdpi.apk!/lib/arm64-v8a'
+12-05 20:05:41.076 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_dfpluginshopee7.apk!/lib/arm64-v8a'
+12-05 20:05:41.077 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_dfpluginshopee7.config.arm64_v8a.apk!/lib/arm64-v8a'
+12-05 20:05:41.078 13627 14680 D vulkan  : searching for layers in '/data/app/~~fYy1SiFAjw_r2914j-DMZw==/com.shopee.id-mMelCudbjrzFtUw7lBsajw==/split_dfpluginshopee7.config.xxhdpi.apk!/lib/arm64-v8a'
+12-05 20:05:41.084 13627 14680 E vulkan  : invalid vkGetInstanceProcAddr(VK_NULL_HANDLE, "vkDestroyInstance") call
+12-05 20:05:41.338 14939 14939 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 10325 <<<<<<
+12-05 20:05:41.373 14939 14939 I AndroidRuntime: Using default boot image
+12-05 20:05:41.373 14939 14939 I AndroidRuntime: Leaving lock profiling enabled
+12-05 20:05:44.428 14939 14939 D AndroidRuntime: Calling main entry com.shopee.shpssdk.vuuwuvwvu.vwvvuvwuw
+12-05 20:05:44.815 14939 14939 D AndroidRuntime: callMain: return with no error.
+12-05 20:05:44.816 14939 14939 D AndroidRuntime: Shutting down VM
+12-05 20:05:46.199 13092 14480 I ParticleParty: run   4/14 (#5) cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=0  gpu p50 2.967 p95 3.183 ms  cpu 4.689  sim 0.013  wall 10.911 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.695 tempC=36.6
+12-05 20:05:54.438 13092 14480 I ParticleParty: run   5/14 (#4) cpu E= 101 d= 100 dots=  10001 size=0.034 res=1.00 bloom=1  gpu p50 5.730 p95 6.098 ms  cpu 8.422  sim 0.033  wall 18.866 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.674 tempC=36.6
+12-05 20:06:02.253 13092 14480 I ParticleParty: run   6/14 (#7) cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=0  gpu p50 3.542 p95 3.770 ms  cpu 9.180  sim 0.033  wall 17.566 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.669 tempC=36.6
+12-05 20:06:12.577 13092 14480 I ParticleParty: run   7/14 (#12) cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=1  gpu p50 7.560 p95 9.021 ms  cpu 12.787  sim 0.012  wall 25.223 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.679 tempC=36.6
+12-05 20:06:22.177 13092 14480 I ParticleParty: run   8/14 (#11) cpu E= 101 d= 800 dots=  80001 size=0.034 res=1.00 bloom=0  gpu p50 5.855 p95 7.337 ms  cpu 12.831  sim 0.013  wall 23.013 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.677 tempC=36.6
+12-05 20:06:26.745 13092 14480 I ParticleParty: run   9/14 (#1) cpu E= 101 d=  20 dots=   2001 size=0.034 res=1.00 bloom=0  gpu p50 2.488 p95 2.525 ms  cpu 2.802  sim 0.026  wall 6.804 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.668 tempC=36.6
+12-05 20:06:36.699 13092 14480 I ParticleParty: run  10/14 (#13) cpu E= 101 d=1024 dots= 102401 size=0.034 res=1.00 bloom=0  gpu p50 6.146 p95 7.748 ms  cpu 12.803  sim 0.012  wall 23.995 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.674 tempC=36.6
+12-05 20:06:45.624 13092 14480 I ParticleParty: run  11/14 (#6) cpu E= 101 d= 200 dots=  20001 size=0.034 res=1.00 bloom=1  gpu p50 6.125 p95 6.626 ms  cpu 9.972  sim 0.035  wall 20.970 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.669 tempC=36.6
+12-05 20:06:51.537 13092 14480 I ParticleParty: run  12/14 (#3) cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=0  gpu p50 2.733 p95 2.807 ms  cpu 4.761  sim 0.028  wall 11.274 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.663 tempC=36.6
+12-05 20:06:58.404 13092 14480 I ParticleParty: run  13/14 (#2) cpu E= 101 d=  50 dots=   5001 size=0.034 res=1.00 bloom=1  gpu p50 5.372 p95 5.651 ms  cpu 5.335  sim 0.029  wall 14.493 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.660 tempC=36.6
+12-05 20:07:08.129 13092 14480 I ParticleParty: run  14/14 (#8) cpu E= 101 d= 400 dots=  40001 size=0.034 res=1.00 bloom=1  gpu p50 6.810 p95 7.652 ms  cpu 11.801  sim 0.016  wall 23.288 ms/frame  (1 passes)  thermal=none battery=1.00 full lowPower=0 headroom=0.664 tempC=36.6
+12-05 20:07:08.131 13092 14480 I ParticleParty: summary: /storage/emulated/0/Android/data/com.josta.particleparty/files/bench/20261205T130515Z-x6p-nck-cpu-def-r1/summary.csv
+12-05 20:07:08.239 13092 14478 I ParticleParty: exit 0

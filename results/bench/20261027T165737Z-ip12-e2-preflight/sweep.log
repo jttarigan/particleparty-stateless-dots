@@ -1,0 +1,3 @@
+[2026-10-27T16:57:38.393554+00:00] xcrun devicectl device process launch --terminate-existing --device <udid-iphone12> com.josta.particleparty --bench ip12-e2-preflight --entities 100 --shape ring --tier 0 --dot-size 0.034 --res 1 --bloom 1 --phase flow --size 1170x2532 --min-ms 1000 --warm-ms 500 --inflight 1 --seed 12345 --method stateless --dots 2000 --label ip12-e2-preflight_r0
+pull Documents/bench/ip12-e2-preflight -> results/bench/20261027T165737Z-ip12-e2-preflight: rc 0 
+pull Documents/logs -> results/bench/20261027T165737Z-ip12-e2-preflight/logs: rc 0 
