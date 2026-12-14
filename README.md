@@ -1,14 +1,14 @@
 # ParticleParty: stateless glowing-dot characters on mobile GPUs (code and data)
 
-Code and data for the article **"Stateless Particles on Mobile GPUs: Cost and Legibility"** (J. T. Tarigan, submitted
-to PeerJ Computer Science). ParticleParty is a small autofire game whose characters are clouds of glowing dots. Each
+Code and data for a research article by J. T. Tarigan on stateless glowing-dot characters on mobile GPUs.
+ParticleParty is a small autofire game whose characters are clouds of glowing dots. Each
 character is one 128-byte record; the vertex shader computes every dot as a pure function of the record, the dot index
 and time (assembly, flow on closed paths, strays, hits, death), so no per-dot state is stored. The repository holds the
 game, the stateful baselines it is compared with, the measurement and analysis tools, and every result the article
 reports.
 
-Code: MIT licence (`LICENSE`). Data (`results/`, `docs/data/`): CC BY 4.0 (`LICENSE-DATA`). Please cite the article
-and this archive (`CITATION.cff`).
+Code: MIT licence (`LICENSE`). Data (`results/`, `docs/data/`): CC BY 4.0 (`LICENSE-DATA`). Please cite this archive
+(`CITATION.cff`) and the article that uses it.
 
 ## Layout
 
@@ -19,7 +19,7 @@ and this archive (`CITATION.cff`).
 | `android/` | Android shell: C++ native activity with an offscreen Vulkan renderer linking the same core, the same methods and bench modes, GLSL shaders. `android/build.sh` builds the APK and the headless binary. |
 | `tools/bench/` | Device sweeps and gates (Mac, iPhone/iPad over devicectl, Android over adb), summaries and cost-model fits, method comparison, power windows, figures 3-5. |
 | `tools/legibility/` | Legibility proxy: ideal tracks (`ideal_track.cpp`), capture sweep, scoring (IoU, outline coverage, template recognition), analysis, sensitivity, cost per legible enemy (`pareto.py`), figures 6-7. |
-| `tools/peerj/` | Figure 1 (gameplay captures and enemy life strip) and Figure 2 (shape grid). |
+| `tools/figures/` | Figure 1 (gameplay captures and enemy life strip) and Figure 2 (shape grid). |
 | `results/bench/` | One folder per benchmark run (`<UTC stamp>-<device>-<evaluation>-<scene>-<method>`): `summary.csv` (per-configuration statistics), per-frame timings, `env.txt` (device, OS, power and thermal state, build), logs. Paced on-screen runs end in `-paced` (frame logs). |
 | `results/android/` | Android sessions and series: per-launch folders with timings, `launches.csv`, `env_before.txt`, Perfetto GPU-frequency traces, equivalence captures. |
 | `results/legibility/` | Legibility sweeps: captures (PNG), per-character scores, ideal tracks. |
@@ -35,8 +35,8 @@ network addresses were removed from the logs (`<device-name>`, `<udid-...>`, `<s
 
 | Article item | Data | Produced by |
 |---|---|---|
-| Fig. 1 | `results/fig1/20261206T070204Z/` | `tools/peerj/fig1.py` (Mac offscreen captures, `--game --evade 3:0.3`) |
-| Fig. 2 | `results/fig2/20261206T071946Z/track_strays.csv` | `tools/peerj/fig_shapes_grid.py <csv> 8` |
+| Fig. 1 | `results/fig1/20261206T070204Z/` | `tools/figures/fig1.py` (Mac offscreen captures, `--game --evade 3:0.3`) |
+| Fig. 2 | `results/fig2/20261206T071946Z/track_strays.csv` | `tools/figures/fig_shapes_grid.py <csv> 8` |
 | Fig. 3, Table S2 (evaluation 1 cost models) | `results/bench/*-e1-*`, `docs/data/eval1_*_costmodels.md` | `tools/bench/summarize.py`, `tools/bench/figures.py --e1` |
 | Fig. 4, Table 1 (evaluation 2, Apple devices) | `results/bench/*-e2-*`, `docs/data/eval2_*.md`, `docs/data/eval2_*_costmodels.md` | `tools/bench/compare_methods.py`, `tools/bench/figures.py --e2` |
 | Section 4.2 caveat (M5 power and clock windows) | `results/bench/*-m5-spin-*`, `*-m5-diag-*`, `docs/data/eval2_m5_power.md`, `docs/data/m5_spin_power.md` | `tools/bench/power_windows.py`, `tools/bench/mac_spin_control.sh` |

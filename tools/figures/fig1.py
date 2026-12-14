@@ -5,13 +5,13 @@ their debris is absorbed), d = the swarm scene (all enemy kinds, both tiers), al
 triangle enemy's life in seven tiles. Offscreen Mac captures at the game's
 native size (1170 x 2532, the paper's benchmark resolution). Replaces the 11-18 hand-made preview.
 
-  python3 tools/peerj/fig1.py [--app PATH]  -> results/fig1/<UTC>/ (captures + sidecars) and docs/figures/fig1.png
+  python3 tools/figures/fig1.py [--app PATH]  -> results/fig1/<UTC>/ (captures + sidecars) and docs/figures/fig1.png
 
 Untimed captures (no benchmark): the renderer is a pure function of seed, records and time, so the frames are
 reproducible. Panel b uses `--field 2`: the field puts its two enemies above and below the player, so the top enemy
 is framed without the player's glow (with `--field 1` the enemy sat on the player). The scripted hit (tick 200 =
 3.33 s) and kill (tick 240 = 4.0 s) apply to both enemies; only the top one is shown. Times are from spawn (tick 0).
-Output 3000 px wide (PeerJ: 900-3000 px in width and height); labels Helvetica ~2 mm at print size.
+Output 3000 px wide (the journal: 900-3000 px in width and height); labels Helvetica ~2 mm at print size.
 """
 import argparse
 import datetime

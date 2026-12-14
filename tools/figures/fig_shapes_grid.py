@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Fig. 2 for PeerJ: the nine ideal shape tracks as a 3 x 3 grid (same data and drawing as fig_shapes in
-tools/legibility/figures.py, which lays them out 1 x 9; PeerJ wants raster figures 900-3000 px in width AND height,
+"""Fig. 2: the nine ideal shape tracks as a 3 x 3 grid (same data and drawing as fig_shapes in
+tools/legibility/figures.py, which lays them out 1 x 9; the journal wants raster figures 900-3000 px in width AND height,
 and the strip is 6.7:1). Layout only.
 
-  python3 tools/peerj/fig_shapes_grid.py results/legibility/20261026T022425Z -> docs/figures/fig_shapes_grid.pdf/.png
-  python3 tools/peerj/fig_shapes_grid.py results/fig2/<UTC>/track_strays.csv 8   (12-06; every 8th sample = 2500 per shape, the author: dots with their strays,
+  python3 tools/figures/fig_shapes_grid.py results/legibility/20261026T022425Z -> docs/figures/fig_shapes_grid.pdf/.png
+  python3 tools/figures/fig_shapes_grid.py results/fig2/<UTC>/track_strays.csv 8   (12-06; every 8th sample = 2500 per shape, the author: dots with their strays,
       sampled from the same dot function with the game's stray values, so the shapes are not drawn as solid bands)
 """
 import collections, pathlib, sys
